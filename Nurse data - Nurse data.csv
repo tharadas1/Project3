@@ -1,0 +1,2001 @@
+job_id,specialty,state,contract_length,pay_rate,weekly_stipend,shift_type,hospital_type,bed_count,experience_years,certification,agency_rating,travel_experience,certification_rarity,filled
+0,Labor & Delivery,Georgia,26,78,1116,Rotating,Government,786,8,TNCC,3.595691834,1,0.172,0
+1,Labor & Delivery,Georgia,4,68,1434,Night,Government,913,7,PALS,4.080834712,1,0.1605,1
+2,Med-Surg,Georgia,4,54,808,Day,Community,889,19,CCRN,3.924148186,1,0.176,0
+3,Labor & Delivery,Georgia,13,82,1573,Rotating,Private,196,17,BLS,3.956735637,1,0.16,0
+4,ICU,Ohio,8,47,1896,Night,Teaching,624,12,ACLS,4.974420319,0,0.1645,0
+5,Labor & Delivery,Florida,8,60,2182,Rotating,Government,855,15,TNCC,4.46416612,1,0.172,1
+6,ICU,North Carolina,8,78,1022,Day,Private,372,8,CCRN,4.576514237,0,0.176,1
+7,ICU,California,8,58,2239,Rotating,Private,492,11,CCRN,4.964926456,1,0.176,1
+8,ER,New York,13,62,1352,Rotating,Teaching,886,11,PALS,4.065802674,0,0.1605,1
+9,Med-Surg,Georgia,8,50,2193,Rotating,Private,62,5,BLS,4.702760253,0,0.16,0
+10,Pediatrics,Texas,8,50,1515,Night,Teaching,992,18,CEN,4.151796445,1,0.167,0
+11,ICU,Georgia,26,63,2087,Night,Teaching,543,6,CCRN,4.804300508,1,0.176,1
+12,Med-Surg,Georgia,8,75,2141,Rotating,Teaching,750,2,ACLS,3.770986312,1,0.1645,1
+13,Pediatrics,Texas,26,79,1907,Rotating,Private,336,15,PALS,4.921529266,1,0.1605,1
+14,Labor & Delivery,Ohio,13,63,2141,Day,Private,769,17,CCRN,3.828157563,0,0.176,1
+15,Med-Surg,Texas,26,42,910,Rotating,Teaching,163,15,CCRN,3.98933076,0,0.176,0
+16,Med-Surg,Texas,4,61,1050,Day,Private,529,6,PALS,4.634288351,1,0.1605,0
+17,Med-Surg,Ohio,26,41,1182,Night,Teaching,71,3,PALS,4.090632712,0,0.1605,0
+18,Labor & Delivery,Texas,8,63,806,Rotating,Community,398,7,TNCC,4.412317065,1,0.172,0
+19,Labor & Delivery,California,26,83,1258,Day,Private,775,12,CCRN,4.166860252,1,0.176,0
+20,Med-Surg,Georgia,26,69,1907,Night,Private,732,12,CEN,4.613554906,1,0.167,1
+21,ER,Florida,13,77,1007,Day,Community,884,16,ACLS,3.842496879,1,0.1645,0
+22,ICU,Ohio,13,41,1699,Night,Community,615,16,BLS,3.587686981,1,0.16,0
+23,Labor & Delivery,New York,8,60,2213,Rotating,Community,955,4,BLS,3.949894096,1,0.16,1
+24,ER,Ohio,4,72,2137,Day,Teaching,859,5,CEN,4.211462997,0,0.167,1
+25,Labor & Delivery,Illinois,4,51,821,Rotating,Teaching,369,18,PALS,3.752030078,0,0.1605,0
+26,Med-Surg,New York,26,61,1209,Day,Government,175,12,PALS,4.032195934,1,0.1605,1
+27,ER,Illinois,4,83,1694,Night,Community,326,13,PALS,4.099974527,1,0.1605,1
+28,Pediatrics,North Carolina,13,64,1314,Day,Government,253,3,CCRN,3.586087766,1,0.176,0
+29,ICU,North Carolina,8,88,1950,Day,Teaching,243,6,PALS,4.374960872,1,0.1605,1
+30,ICU,Ohio,8,66,1608,Rotating,Private,730,7,PALS,4.826515142,0,0.1605,1
+31,Labor & Delivery,Illinois,13,81,1673,Rotating,Community,713,12,CCRN,3.727614369,1,0.176,1
+32,ICU,New York,8,67,813,Rotating,Private,596,5,CCRN,4.39671202,1,0.176,0
+33,Pediatrics,California,26,55,1770,Night,Teaching,745,5,CEN,4.497108807,0,0.167,0
+34,ER,Ohio,8,54,1777,Rotating,Community,335,2,TNCC,4.129002021,1,0.172,1
+35,ER,Ohio,4,86,1813,Day,Government,106,2,CCRN,4.551646381,0,0.176,1
+36,Med-Surg,Texas,8,83,1835,Night,Government,783,12,ACLS,4.116097315,1,0.1645,1
+37,ER,Ohio,8,42,886,Rotating,Teaching,352,1,PALS,4.256955932,1,0.1605,0
+38,Labor & Delivery,Georgia,13,76,2347,Day,Private,212,15,TNCC,3.511029567,1,0.172,1
+39,Pediatrics,North Carolina,13,46,1708,Day,Teaching,68,5,BLS,4.537580171,1,0.16,0
+40,Med-Surg,Georgia,4,60,2360,Night,Private,419,7,CEN,4.492014018,1,0.167,1
+41,Labor & Delivery,Ohio,13,48,2124,Day,Teaching,313,7,TNCC,3.557601316,1,0.172,0
+42,Labor & Delivery,North Carolina,4,78,2066,Rotating,Government,843,5,CCRN,4.052375161,1,0.176,1
+43,Labor & Delivery,North Carolina,26,57,921,Day,Private,162,13,PALS,4.968547761,1,0.1605,0
+44,ICU,California,4,43,1970,Rotating,Teaching,537,2,PALS,4.131104844,1,0.1605,0
+45,Labor & Delivery,Texas,8,64,2390,Rotating,Community,376,9,PALS,4.252918108,0,0.1605,1
+46,ICU,Florida,4,53,1549,Night,Government,591,2,TNCC,4.864895237,1,0.172,0
+47,ER,Illinois,26,89,2179,Day,Government,696,11,PALS,4.575892814,0,0.1605,1
+48,ICU,New York,8,48,1484,Night,Community,628,16,CCRN,4.373105197,0,0.176,0
+49,Labor & Delivery,Florida,4,65,2454,Night,Teaching,114,4,TNCC,4.696707022,1,0.172,1
+50,Pediatrics,Texas,13,41,1108,Night,Private,341,19,PALS,4.7965494,1,0.1605,0
+51,Pediatrics,Georgia,13,59,1494,Rotating,Government,74,8,BLS,4.185332108,0,0.16,0
+52,ER,Georgia,13,67,1087,Rotating,Teaching,598,19,BLS,4.212662547,1,0.16,1
+53,Labor & Delivery,Georgia,4,86,1106,Rotating,Community,50,6,ACLS,4.079076403,1,0.1645,1
+54,ICU,California,4,46,2417,Rotating,Private,960,3,PALS,4.95005921,1,0.1605,1
+55,Pediatrics,North Carolina,26,83,1713,Day,Teaching,598,12,PALS,4.545749381,0,0.1605,0
+56,Med-Surg,Georgia,8,47,1461,Day,Teaching,190,12,TNCC,3.624834599,1,0.172,0
+57,Labor & Delivery,New York,8,86,1348,Rotating,Government,793,9,TNCC,4.794439435,1,0.172,1
+58,Labor & Delivery,Illinois,8,74,2175,Rotating,Government,697,17,PALS,4.220839911,1,0.1605,1
+59,Med-Surg,Ohio,8,53,1111,Day,Private,950,16,ACLS,3.60313086,0,0.1645,0
+60,Pediatrics,Ohio,4,56,1672,Night,Teaching,237,19,PALS,4.324575883,0,0.1605,1
+61,Med-Surg,Florida,4,75,1882,Night,Community,177,19,CCRN,4.125746418,1,0.176,1
+62,ER,Illinois,26,89,2466,Rotating,Community,250,12,TNCC,4.816624107,1,0.172,1
+63,ICU,Texas,8,79,1723,Night,Private,176,16,PALS,3.805991905,0,0.1605,0
+64,ICU,Illinois,4,43,1554,Rotating,Teaching,306,3,TNCC,4.739696914,0,0.172,0
+65,Pediatrics,California,4,41,834,Rotating,Government,725,0,PALS,4.336533037,1,0.1605,0
+66,Med-Surg,Florida,4,45,1244,Rotating,Teaching,596,0,CEN,3.581915455,0,0.167,0
+67,Labor & Delivery,Florida,4,81,892,Day,Government,243,14,TNCC,4.957767952,1,0.172,1
+68,Labor & Delivery,California,8,43,2030,Night,Community,752,12,ACLS,4.268922866,0,0.1645,0
+69,Labor & Delivery,Illinois,8,68,1152,Day,Private,153,16,CEN,3.936315281,0,0.167,0
+70,ER,Georgia,4,57,1702,Night,Private,584,7,CCRN,4.204110263,1,0.176,1
+71,ER,California,13,65,2155,Day,Private,314,17,PALS,4.786786675,1,0.1605,1
+72,Labor & Delivery,Georgia,26,83,1661,Day,Government,851,12,CCRN,3.957354687,1,0.176,1
+73,Pediatrics,New York,8,73,958,Rotating,Community,991,13,TNCC,3.789014595,1,0.172,0
+74,ER,California,8,49,1756,Rotating,Community,433,7,CEN,3.69360687,1,0.167,0
+75,ER,Georgia,13,75,823,Day,Private,309,7,CCRN,3.946789098,1,0.176,0
+76,ICU,Illinois,8,53,1203,Night,Private,463,14,ACLS,4.670072131,0,0.1645,0
+77,ICU,Georgia,13,70,1604,Night,Government,407,12,TNCC,4.207439548,1,0.172,1
+78,Pediatrics,California,13,87,1315,Rotating,Government,124,6,CEN,3.841222406,1,0.167,0
+79,ER,Texas,4,54,1531,Rotating,Teaching,404,4,CCRN,3.749277499,1,0.176,0
+80,ER,Ohio,8,47,2187,Night,Government,633,16,CEN,3.999094215,0,0.167,0
+81,Med-Surg,California,26,53,2205,Night,Teaching,820,15,CEN,4.909886559,1,0.167,1
+82,Pediatrics,Ohio,13,62,1331,Night,Private,959,1,CCRN,4.014540069,1,0.176,0
+83,Pediatrics,California,26,79,1755,Rotating,Community,237,17,BLS,4.982186114,1,0.16,1
+84,Med-Surg,Illinois,4,60,951,Night,Government,734,16,PALS,4.227845684,0,0.1605,0
+85,Med-Surg,New York,8,55,2385,Rotating,Community,339,6,TNCC,3.768745877,0,0.172,0
+86,ICU,New York,4,84,1746,Day,Government,94,12,TNCC,4.836710138,1,0.172,1
+87,Pediatrics,Ohio,4,57,1407,Day,Government,622,17,TNCC,4.19053306,0,0.172,0
+88,Pediatrics,North Carolina,26,86,2440,Day,Teaching,132,13,CEN,4.564507015,1,0.167,1
+89,Med-Surg,North Carolina,26,63,1219,Night,Government,172,17,CCRN,4.975567375,1,0.176,1
+90,Labor & Delivery,Illinois,13,65,2073,Rotating,Private,407,12,PALS,3.575263025,0,0.1605,0
+91,Labor & Delivery,Georgia,8,64,1940,Night,Community,577,10,ACLS,3.64504184,1,0.1645,0
+92,ICU,Illinois,4,84,1665,Rotating,Government,115,15,TNCC,4.580685112,1,0.172,1
+93,Labor & Delivery,North Carolina,13,80,2335,Night,Community,985,16,CCRN,3.922737505,1,0.176,1
+94,Labor & Delivery,Illinois,13,68,1377,Day,Community,706,7,PALS,3.776452095,0,0.1605,0
+95,Labor & Delivery,Texas,4,54,1134,Rotating,Community,424,18,PALS,3.55904282,0,0.1605,0
+96,ER,Florida,4,84,2241,Night,Government,211,19,BLS,3.532770068,1,0.16,1
+97,ICU,North Carolina,13,40,1731,Rotating,Teaching,795,14,CCRN,4.661728405,0,0.176,0
+98,Med-Surg,North Carolina,4,64,1094,Rotating,Community,429,8,TNCC,3.701650141,1,0.172,0
+99,Labor & Delivery,California,4,46,1554,Night,Community,705,19,CEN,4.201580924,0,0.167,0
+100,ER,Illinois,26,48,2194,Night,Government,407,9,PALS,4.408845223,1,0.1605,0
+101,Labor & Delivery,Illinois,8,63,985,Rotating,Government,237,11,PALS,4.142527701,1,0.1605,1
+102,ER,Illinois,13,40,2069,Rotating,Private,371,19,ACLS,3.540659979,1,0.1645,0
+103,ICU,New York,4,83,1436,Day,Private,499,0,BLS,4.675252254,0,0.16,1
+104,Labor & Delivery,Illinois,13,47,2091,Rotating,Teaching,523,19,PALS,3.515769837,1,0.1605,0
+105,ER,North Carolina,8,63,2466,Day,Teaching,62,8,PALS,4.642834842,0,0.1605,0
+106,Pediatrics,California,13,50,2060,Day,Teaching,233,14,CEN,4.839956741,1,0.167,1
+107,Pediatrics,Georgia,13,56,1329,Day,Teaching,160,0,CEN,4.149259882,0,0.167,0
+108,ER,Georgia,13,47,2375,Rotating,Community,976,11,ACLS,4.30331371,1,0.1645,0
+109,Labor & Delivery,Illinois,26,74,820,Day,Government,557,2,CCRN,4.215475089,1,0.176,1
+110,Labor & Delivery,California,8,74,1710,Rotating,Private,339,10,ACLS,4.083812928,0,0.1645,1
+111,ICU,Texas,8,72,1666,Rotating,Community,344,1,ACLS,4.831136803,1,0.1645,1
+112,ICU,Georgia,13,44,1593,Night,Government,500,15,CEN,4.840900266,0,0.167,0
+113,Med-Surg,North Carolina,13,81,2343,Rotating,Government,953,8,CCRN,4.003724547,1,0.176,1
+114,ICU,Florida,8,78,899,Rotating,Community,264,14,CEN,4.422604631,1,0.167,0
+115,Labor & Delivery,New York,4,80,1551,Day,Community,681,11,BLS,4.890361343,1,0.16,1
+116,Med-Surg,California,26,67,1277,Rotating,Private,943,0,TNCC,4.943087748,1,0.172,0
+117,ICU,Georgia,8,46,2422,Rotating,Teaching,616,12,TNCC,4.263438561,0,0.172,0
+118,ER,Georgia,13,48,2121,Night,Teaching,76,13,BLS,4.179237208,1,0.16,0
+119,Pediatrics,Ohio,4,47,1739,Night,Private,679,7,TNCC,3.918041474,0,0.172,0
+120,ICU,Texas,4,51,1325,Day,Private,782,7,CCRN,4.93830781,1,0.176,0
+121,ICU,Florida,4,73,1133,Day,Teaching,280,11,CEN,3.714221457,1,0.167,0
+122,ER,Florida,26,72,801,Night,Community,614,0,TNCC,4.369744364,1,0.172,0
+123,Labor & Delivery,Florida,26,87,1174,Night,Teaching,856,10,CCRN,3.923825401,0,0.176,0
+124,ER,North Carolina,8,62,1092,Rotating,Government,370,7,CEN,3.918512436,1,0.167,0
+125,ICU,California,8,63,1636,Day,Government,962,9,CCRN,4.107452881,1,0.176,0
+126,Labor & Delivery,Texas,8,76,1804,Day,Private,282,18,BLS,4.998189404,1,0.16,1
+127,Med-Surg,Illinois,8,74,1352,Rotating,Teaching,719,10,ACLS,3.58244946,0,0.1645,0
+128,ICU,Ohio,13,83,1117,Rotating,Teaching,486,6,BLS,4.367812727,0,0.16,0
+129,ER,Texas,26,79,2325,Day,Government,830,10,TNCC,3.623858237,0,0.172,1
+130,Med-Surg,Texas,4,61,1180,Night,Teaching,582,16,CEN,3.731781245,1,0.167,0
+131,Pediatrics,Georgia,13,66,2446,Night,Private,452,0,CCRN,4.159344413,0,0.176,1
+132,Med-Surg,Texas,8,74,813,Rotating,Private,102,7,TNCC,4.265690197,1,0.172,1
+133,ER,California,8,40,1303,Day,Government,836,5,TNCC,3.888188613,0,0.172,0
+134,Med-Surg,Ohio,13,74,1030,Rotating,Teaching,362,17,ACLS,3.974685696,1,0.1645,0
+135,ER,California,4,76,1907,Night,Teaching,330,5,TNCC,3.63045053,1,0.172,1
+136,ICU,Ohio,26,86,929,Night,Government,775,4,ACLS,3.954829676,1,0.1645,0
+137,Labor & Delivery,Ohio,26,53,1637,Rotating,Community,80,12,CEN,4.949837659,1,0.167,1
+138,Pediatrics,Georgia,4,42,1968,Night,Community,386,18,CEN,4.917061073,0,0.167,0
+139,Labor & Delivery,California,26,40,1690,Day,Teaching,232,7,CCRN,4.002317435,0,0.176,0
+140,Labor & Delivery,Ohio,8,44,827,Rotating,Private,72,8,ACLS,4.356280904,0,0.1645,0
+141,Labor & Delivery,Texas,8,65,865,Rotating,Community,593,16,BLS,4.864393087,1,0.16,1
+142,ER,California,8,53,1986,Rotating,Teaching,495,2,CEN,3.509275734,1,0.167,0
+143,ER,Ohio,8,78,2052,Night,Community,123,18,CCRN,4.716025356,1,0.176,1
+144,Pediatrics,North Carolina,4,66,1060,Day,Government,59,10,BLS,4.922554329,1,0.16,0
+145,ER,Florida,26,48,2272,Rotating,Community,533,16,CEN,3.636988602,1,0.167,0
+146,ER,California,26,54,2247,Rotating,Community,505,18,CEN,3.742171529,1,0.167,0
+147,ER,Georgia,13,54,1259,Night,Government,615,1,CCRN,4.941119454,1,0.176,0
+148,ER,North Carolina,4,65,2499,Day,Private,613,7,CCRN,4.306310215,0,0.176,0
+149,ICU,North Carolina,26,81,1100,Rotating,Teaching,709,18,PALS,3.521294952,1,0.1605,0
+150,Pediatrics,New York,26,52,1718,Night,Private,209,6,TNCC,3.886447998,1,0.172,0
+151,ER,California,13,71,2126,Rotating,Private,931,16,TNCC,4.174915511,1,0.172,1
+152,Pediatrics,North Carolina,8,78,1086,Night,Community,63,5,BLS,4.539363367,1,0.16,1
+153,Med-Surg,California,26,88,2218,Day,Teaching,227,18,TNCC,4.599740567,1,0.172,1
+154,ICU,California,8,71,1833,Night,Community,461,5,BLS,4.993132269,0,0.16,0
+155,ER,Ohio,13,43,1429,Rotating,Government,927,1,CEN,3.931266799,1,0.167,0
+156,ICU,California,26,69,1069,Rotating,Private,102,5,PALS,4.307330153,1,0.1605,1
+157,ICU,New York,8,76,1391,Night,Private,457,4,PALS,4.299985322,0,0.1605,1
+158,Med-Surg,Illinois,4,62,2428,Day,Government,896,18,CEN,4.108467889,1,0.167,0
+159,Pediatrics,California,8,78,1643,Day,Teaching,71,19,CCRN,3.753742841,1,0.176,1
+160,ICU,Florida,8,84,1661,Rotating,Private,79,3,ACLS,4.966184845,1,0.1645,1
+161,Labor & Delivery,New York,8,54,2184,Rotating,Private,752,16,ACLS,4.77997578,0,0.1645,1
+162,Med-Surg,Illinois,8,82,2080,Night,Teaching,309,10,TNCC,4.247499542,1,0.172,1
+163,Labor & Delivery,Ohio,4,68,932,Night,Community,254,3,CCRN,4.404868134,1,0.176,0
+164,Med-Surg,California,13,75,2099,Night,Government,108,12,BLS,3.84089158,1,0.16,1
+165,Labor & Delivery,Illinois,8,52,1771,Day,Teaching,520,19,PALS,4.315680606,1,0.1605,1
+166,Labor & Delivery,Florida,8,71,1312,Day,Government,825,16,TNCC,4.5424552,1,0.172,1
+167,ICU,New York,26,46,1112,Rotating,Government,515,8,CEN,4.272750543,1,0.167,0
+168,ICU,New York,26,61,1375,Rotating,Private,61,3,CCRN,4.985427756,1,0.176,0
+169,Med-Surg,Ohio,4,67,1685,Rotating,Teaching,680,13,PALS,4.417012484,1,0.1605,0
+170,Pediatrics,Ohio,4,41,2107,Night,Government,976,18,BLS,4.056460569,1,0.16,0
+171,ICU,Ohio,4,81,1944,Day,Community,339,2,BLS,4.658228041,0,0.16,1
+172,ICU,Illinois,26,84,1930,Rotating,Government,899,13,ACLS,3.755693767,1,0.1645,1
+173,ER,California,8,45,1486,Rotating,Private,809,7,TNCC,4.076773721,1,0.172,0
+174,ICU,Texas,26,67,2027,Rotating,Community,403,0,CEN,4.020438426,1,0.167,1
+175,Pediatrics,North Carolina,13,67,964,Rotating,Community,688,9,PALS,4.147710643,0,0.1605,0
+176,ER,New York,4,83,1104,Rotating,Teaching,124,17,BLS,4.672669739,1,0.16,1
+177,Labor & Delivery,Texas,4,83,2320,Rotating,Community,922,15,PALS,4.226259548,0,0.1605,1
+178,Labor & Delivery,Georgia,4,59,2455,Day,Teaching,765,7,CEN,4.691021675,0,0.167,0
+179,ER,New York,13,69,2379,Rotating,Teaching,610,0,PALS,4.364733355,1,0.1605,1
+180,ER,North Carolina,8,50,955,Day,Community,640,11,TNCC,4.013104152,1,0.172,0
+181,ER,Ohio,8,67,2190,Night,Teaching,490,7,ACLS,4.714968116,1,0.1645,1
+182,Med-Surg,North Carolina,8,64,1419,Day,Teaching,290,15,PALS,3.857434506,0,0.1605,0
+183,Pediatrics,California,4,78,2074,Night,Community,910,17,CCRN,3.83657447,1,0.176,1
+184,Pediatrics,California,8,72,1756,Day,Private,203,3,ACLS,4.256754386,0,0.1645,1
+185,Labor & Delivery,New York,26,40,1133,Day,Government,835,5,CEN,3.891273869,1,0.167,0
+186,Labor & Delivery,Illinois,4,66,2465,Rotating,Teaching,145,11,ACLS,3.513630552,1,0.1645,0
+187,Labor & Delivery,Georgia,13,52,1768,Day,Teaching,775,8,PALS,4.472446291,1,0.1605,1
+188,ICU,North Carolina,13,80,1310,Day,Community,343,14,PALS,4.266640732,1,0.1605,1
+189,Labor & Delivery,Ohio,8,42,2116,Rotating,Government,258,15,CCRN,4.168276722,0,0.176,0
+190,ER,California,4,78,1843,Night,Government,392,11,BLS,4.950452772,1,0.16,1
+191,Labor & Delivery,Georgia,26,45,1081,Rotating,Teaching,137,13,CCRN,4.356798776,0,0.176,0
+192,ER,Georgia,26,47,1596,Rotating,Community,867,12,PALS,4.795147367,1,0.1605,0
+193,Med-Surg,California,4,66,1824,Rotating,Private,825,1,ACLS,3.709175354,1,0.1645,1
+194,ICU,Florida,8,48,918,Night,Government,986,2,CCRN,4.353809695,0,0.176,0
+195,ICU,North Carolina,13,76,1858,Day,Private,439,9,CCRN,4.80196944,1,0.176,1
+196,Pediatrics,Georgia,13,72,997,Day,Community,374,8,BLS,4.374658636,1,0.16,0
+197,Med-Surg,California,26,81,1284,Rotating,Private,989,19,PALS,4.577021267,0,0.1605,1
+198,ER,Florida,26,83,1882,Rotating,Community,938,7,PALS,4.058065352,0,0.1605,1
+199,Med-Surg,California,26,63,1636,Day,Teaching,881,9,CEN,3.638674276,0,0.167,1
+200,ICU,California,13,54,1984,Day,Private,206,18,BLS,4.186850443,1,0.16,1
+201,ER,Georgia,26,71,1808,Day,Teaching,717,2,CEN,4.091719086,1,0.167,1
+202,Med-Surg,Illinois,13,71,1490,Night,Teaching,700,4,CEN,4.800590274,0,0.167,1
+203,ICU,Illinois,13,63,2029,Night,Community,682,2,CEN,3.865992954,0,0.167,0
+204,ER,Ohio,8,80,1835,Rotating,Private,626,15,TNCC,4.950101341,1,0.172,1
+205,ER,North Carolina,8,88,1289,Night,Government,668,16,CEN,4.93720718,1,0.167,1
+206,ICU,California,8,88,1075,Rotating,Private,708,14,CCRN,3.871447465,1,0.176,0
+207,ER,North Carolina,26,51,1492,Day,Government,186,2,ACLS,4.022077933,1,0.1645,0
+208,ICU,Ohio,13,78,1041,Day,Teaching,972,11,CCRN,4.843333611,0,0.176,1
+209,Labor & Delivery,Ohio,26,41,2039,Rotating,Teaching,723,8,CCRN,4.949933331,1,0.176,1
+210,Labor & Delivery,Ohio,13,42,2074,Day,Community,477,11,PALS,4.165158654,1,0.1605,0
+211,ER,Ohio,8,88,925,Rotating,Government,501,14,TNCC,3.981495568,0,0.172,0
+212,ER,New York,8,76,1016,Rotating,Private,661,1,CEN,4.28914102,1,0.167,0
+213,ICU,Georgia,26,88,2129,Rotating,Community,899,17,PALS,4.53165381,1,0.1605,1
+214,ER,Georgia,13,56,2008,Night,Community,960,19,BLS,3.910211773,1,0.16,1
+215,Pediatrics,New York,26,88,1862,Rotating,Community,868,11,BLS,4.604709762,0,0.16,1
+216,Labor & Delivery,California,4,41,2046,Rotating,Private,190,3,PALS,3.577486036,1,0.1605,0
+217,ER,New York,26,41,2007,Rotating,Community,132,15,ACLS,3.573941739,1,0.1645,0
+218,ER,California,8,67,1294,Night,Private,226,15,PALS,4.079431558,1,0.1605,0
+219,Med-Surg,Illinois,13,62,1226,Day,Community,247,0,PALS,4.030209788,1,0.1605,0
+220,ER,Georgia,13,76,2001,Night,Government,673,1,TNCC,3.973449823,0,0.172,1
+221,Pediatrics,Texas,26,71,1718,Rotating,Teaching,617,2,BLS,4.236529644,0,0.16,1
+222,Labor & Delivery,Florida,8,72,2251,Night,Government,740,19,BLS,3.981100373,1,0.16,1
+223,Med-Surg,Georgia,4,40,2117,Day,Government,470,16,CEN,3.788386878,0,0.167,0
+224,ICU,New York,26,58,950,Day,Community,450,19,CCRN,3.964204324,1,0.176,0
+225,ICU,New York,13,41,1183,Rotating,Government,747,0,PALS,4.962356409,1,0.1605,0
+226,Labor & Delivery,Illinois,8,83,2461,Day,Government,520,19,PALS,4.116670125,1,0.1605,1
+227,ICU,New York,13,65,1107,Night,Government,267,5,ACLS,4.167069165,1,0.1645,1
+228,Pediatrics,California,13,71,2159,Night,Community,974,14,BLS,4.364817485,1,0.16,1
+229,ER,California,13,45,1545,Day,Private,978,13,ACLS,4.975011153,0,0.1645,0
+230,Labor & Delivery,Texas,13,71,1691,Rotating,Teaching,877,19,TNCC,3.862401915,1,0.172,1
+231,Med-Surg,Texas,4,43,1174,Rotating,Teaching,778,14,CEN,4.521923166,1,0.167,0
+232,ER,Georgia,8,50,1831,Night,Private,681,13,ACLS,4.57397704,1,0.1645,1
+233,ICU,Texas,26,56,2164,Day,Private,955,4,BLS,4.410986625,0,0.16,0
+234,ICU,California,8,77,928,Night,Government,224,5,TNCC,3.632867509,1,0.172,0
+235,Med-Surg,North Carolina,8,63,1814,Night,Teaching,72,16,PALS,4.515308414,0,0.1605,1
+236,Pediatrics,Ohio,8,44,1468,Night,Private,774,10,TNCC,3.596142067,0,0.172,0
+237,Med-Surg,Ohio,26,73,2175,Rotating,Government,966,15,CCRN,4.394213974,0,0.176,1
+238,Labor & Delivery,Texas,8,45,2181,Day,Teaching,284,11,ACLS,4.609371766,1,0.1645,1
+239,Med-Surg,Texas,26,61,1316,Day,Community,62,14,BLS,3.816454836,0,0.16,0
+240,ICU,California,26,50,2318,Rotating,Community,150,3,ACLS,4.762433011,0,0.1645,0
+241,Pediatrics,Illinois,4,87,885,Night,Teaching,978,17,PALS,3.545530708,0,0.1605,0
+242,Pediatrics,Georgia,13,55,1998,Night,Teaching,585,2,PALS,4.765719295,0,0.1605,0
+243,Med-Surg,New York,26,72,2016,Rotating,Community,925,7,BLS,4.190493576,1,0.16,1
+244,Labor & Delivery,Georgia,13,48,1110,Day,Community,572,2,CCRN,3.82638191,0,0.176,0
+245,ICU,Florida,8,45,1942,Rotating,Teaching,834,7,CEN,3.700667217,0,0.167,0
+246,ER,Ohio,13,55,2041,Day,Government,501,17,TNCC,4.929960751,1,0.172,1
+247,Pediatrics,North Carolina,13,68,1226,Day,Private,480,9,TNCC,3.608998381,1,0.172,0
+248,Med-Surg,Ohio,13,42,2237,Day,Private,842,19,PALS,3.79864013,1,0.1605,0
+249,Labor & Delivery,California,8,59,913,Night,Teaching,655,16,ACLS,4.021733521,1,0.1645,0
+250,Labor & Delivery,Georgia,8,75,1968,Night,Private,762,7,ACLS,4.430352273,0,0.1645,1
+251,ICU,North Carolina,26,58,2361,Rotating,Community,582,10,CCRN,4.317201628,1,0.176,1
+252,Pediatrics,California,26,65,2471,Rotating,Community,901,4,CEN,3.688465239,0,0.167,1
+253,ICU,Florida,4,42,1102,Night,Private,772,12,ACLS,3.934591976,1,0.1645,0
+254,ER,North Carolina,8,58,1543,Rotating,Teaching,701,4,TNCC,3.858127657,1,0.172,0
+255,ER,Georgia,4,59,1387,Night,Community,342,12,ACLS,3.820314282,0,0.1645,0
+256,ER,North Carolina,8,71,1786,Night,Government,859,5,CEN,4.116716505,1,0.167,1
+257,Labor & Delivery,Florida,13,46,1144,Day,Government,962,4,TNCC,4.556047179,1,0.172,0
+258,Pediatrics,Texas,4,80,1613,Day,Community,150,8,ACLS,3.826179398,1,0.1645,0
+259,ICU,Georgia,4,72,1600,Night,Community,551,15,TNCC,4.05001832,1,0.172,0
+260,ICU,Florida,4,79,1824,Day,Private,353,1,PALS,4.08637614,1,0.1605,1
+261,ER,New York,8,78,1970,Night,Teaching,920,0,PALS,4.964684794,0,0.1605,1
+262,Pediatrics,New York,26,57,2110,Day,Private,589,7,CCRN,4.931999535,0,0.176,1
+263,Pediatrics,Ohio,4,79,2477,Rotating,Teaching,602,18,PALS,4.700206374,1,0.1605,1
+264,Med-Surg,New York,26,40,1876,Rotating,Government,404,10,ACLS,3.862488381,1,0.1645,0
+265,Pediatrics,Georgia,8,50,2127,Night,Government,352,11,CEN,3.602055971,1,0.167,0
+266,Pediatrics,New York,4,67,1892,Night,Teaching,545,11,TNCC,3.975356207,1,0.172,0
+267,ICU,New York,8,64,1160,Day,Private,707,6,BLS,3.900191824,1,0.16,0
+268,Pediatrics,North Carolina,26,89,2425,Day,Community,817,12,PALS,4.2588887,1,0.1605,1
+269,Pediatrics,Texas,26,62,2043,Night,Teaching,276,7,PALS,4.666591865,1,0.1605,1
+270,ICU,Ohio,4,70,1809,Rotating,Private,285,8,BLS,4.787484408,1,0.16,1
+271,Pediatrics,California,26,69,1503,Rotating,Government,922,6,BLS,4.767296128,1,0.16,1
+272,ICU,Ohio,13,81,1374,Night,Community,941,14,ACLS,4.039513342,1,0.1645,0
+273,Med-Surg,Ohio,13,74,2408,Rotating,Government,504,1,TNCC,4.530851515,1,0.172,1
+274,Labor & Delivery,Ohio,4,46,1984,Night,Teaching,62,19,PALS,3.969251296,0,0.1605,0
+275,ICU,Florida,8,55,1912,Day,Government,259,11,CEN,3.591358315,1,0.167,0
+276,ICU,California,8,65,1487,Rotating,Government,790,0,ACLS,4.552347898,1,0.1645,0
+277,Pediatrics,Florida,8,87,1580,Rotating,Teaching,446,7,ACLS,3.514741329,1,0.1645,0
+278,ICU,Texas,13,88,1384,Day,Community,149,4,CEN,4.113773881,1,0.167,0
+279,ER,Texas,26,41,1388,Day,Teaching,80,14,CEN,3.994068904,1,0.167,0
+280,ER,Illinois,13,40,1982,Rotating,Private,947,0,CCRN,4.540066308,0,0.176,0
+281,Med-Surg,Illinois,26,87,1288,Rotating,Teaching,577,0,CEN,4.649368209,1,0.167,1
+282,ICU,North Carolina,13,51,1770,Night,Teaching,698,9,BLS,3.956141954,1,0.16,0
+283,Pediatrics,Texas,8,44,2147,Night,Community,378,9,PALS,4.717440522,1,0.1605,1
+284,Pediatrics,Texas,8,76,2433,Rotating,Private,215,14,CCRN,3.940875141,0,0.176,1
+285,Labor & Delivery,Florida,8,71,2204,Night,Government,508,16,BLS,4.16948954,1,0.16,1
+286,Med-Surg,North Carolina,4,48,1925,Day,Government,871,5,CCRN,4.590527791,1,0.176,1
+287,Pediatrics,Texas,4,80,1293,Night,Government,149,2,PALS,4.539380344,1,0.1605,1
+288,Labor & Delivery,Georgia,26,74,2467,Night,Government,670,12,CCRN,4.981052708,1,0.176,1
+289,Pediatrics,California,4,58,2437,Rotating,Community,904,15,BLS,3.837741536,1,0.16,0
+290,Labor & Delivery,Florida,13,87,818,Night,Private,222,7,TNCC,4.49347687,1,0.172,1
+291,ER,Texas,13,55,2277,Rotating,Community,798,14,PALS,4.414522862,1,0.1605,1
+292,ER,Florida,26,42,2305,Rotating,Teaching,211,16,ACLS,4.872647682,1,0.1645,1
+293,Pediatrics,Florida,26,59,2417,Rotating,Private,954,16,PALS,3.734543212,0,0.1605,0
+294,Med-Surg,New York,8,63,1196,Day,Private,777,12,PALS,4.627697245,1,0.1605,0
+295,ICU,North Carolina,4,72,1800,Night,Government,825,16,PALS,4.352402924,1,0.1605,1
+296,Med-Surg,Illinois,8,63,2102,Night,Government,312,5,TNCC,3.911998805,1,0.172,0
+297,Med-Surg,North Carolina,4,50,1650,Night,Government,853,16,BLS,4.211652371,1,0.16,1
+298,ICU,Florida,4,88,2188,Rotating,Government,323,15,ACLS,4.000664896,0,0.1645,1
+299,ER,North Carolina,26,47,2154,Day,Teaching,52,13,BLS,4.368970104,0,0.16,0
+300,ER,Ohio,8,75,2464,Rotating,Government,77,12,CCRN,4.833500916,1,0.176,1
+301,ICU,Georgia,8,77,2167,Night,Community,375,5,CCRN,4.353957477,0,0.176,1
+302,Labor & Delivery,Georgia,4,79,1621,Rotating,Private,989,2,CCRN,4.447583627,1,0.176,1
+303,Med-Surg,Florida,4,59,1254,Rotating,Teaching,198,13,BLS,4.278121771,1,0.16,0
+304,Pediatrics,Ohio,26,74,2424,Night,Teaching,589,13,CEN,3.57674826,1,0.167,1
+305,ER,Georgia,13,87,1524,Rotating,Private,537,14,TNCC,3.849287835,0,0.172,0
+306,Pediatrics,New York,8,64,2478,Rotating,Private,871,7,CEN,4.238002594,0,0.167,1
+307,ICU,Texas,8,74,1888,Day,Private,487,14,CCRN,3.965352926,1,0.176,1
+308,Pediatrics,Florida,26,64,1899,Rotating,Teaching,114,12,TNCC,3.772645397,1,0.172,0
+309,Pediatrics,New York,26,68,1510,Day,Community,405,16,BLS,4.256199263,1,0.16,0
+310,Med-Surg,North Carolina,8,57,942,Night,Community,582,2,CCRN,3.98421469,1,0.176,0
+311,ICU,California,8,85,1716,Day,Private,301,5,BLS,3.887161465,1,0.16,1
+312,Pediatrics,North Carolina,4,57,1627,Rotating,Teaching,284,4,TNCC,4.195978126,1,0.172,0
+313,ER,New York,13,41,1404,Night,Government,276,16,BLS,3.699926387,1,0.16,0
+314,ICU,Illinois,8,74,2296,Rotating,Teaching,574,1,BLS,4.8916186,1,0.16,1
+315,ER,Illinois,26,55,2240,Rotating,Private,362,14,ACLS,4.801553147,0,0.1645,1
+316,Labor & Delivery,Texas,4,80,1104,Day,Teaching,98,4,CEN,4.561430879,0,0.167,1
+317,Pediatrics,North Carolina,4,75,1535,Rotating,Teaching,167,19,CEN,3.659320741,1,0.167,0
+318,ICU,Ohio,26,72,2320,Day,Teaching,103,5,CEN,4.663815882,1,0.167,1
+319,ER,Texas,26,43,1090,Night,Government,699,5,PALS,4.711935992,0,0.1605,0
+320,Pediatrics,Georgia,4,72,901,Night,Private,614,17,ACLS,4.651646927,0,0.1645,1
+321,Med-Surg,Ohio,26,53,2090,Rotating,Private,93,17,CCRN,3.670948831,1,0.176,0
+322,ER,Ohio,4,60,1666,Day,Private,864,3,CCRN,4.465861936,0,0.176,1
+323,ER,Ohio,26,87,1767,Rotating,Community,102,16,CCRN,4.751487194,1,0.176,1
+324,Labor & Delivery,Ohio,4,59,2445,Rotating,Community,635,13,CEN,4.366030102,1,0.167,0
+325,Med-Surg,Illinois,8,47,1773,Rotating,Private,607,13,CEN,4.469611063,1,0.167,1
+326,Labor & Delivery,North Carolina,8,46,1641,Rotating,Teaching,574,12,ACLS,4.187545219,1,0.1645,1
+327,Med-Surg,Georgia,26,42,1761,Day,Teaching,726,6,BLS,4.29306098,1,0.16,0
+328,ER,Illinois,13,56,1741,Rotating,Private,151,11,CEN,3.551565288,1,0.167,0
+329,Labor & Delivery,Florida,8,72,1826,Night,Government,841,14,CCRN,4.458444533,1,0.176,1
+330,Pediatrics,Georgia,4,87,884,Day,Government,819,18,BLS,3.622170819,1,0.16,0
+331,Med-Surg,Illinois,13,51,1127,Rotating,Teaching,898,10,CEN,4.152521892,1,0.167,0
+332,ER,Texas,4,61,1615,Day,Teaching,917,14,TNCC,3.938982647,0,0.172,0
+333,ICU,Illinois,4,61,2273,Rotating,Community,447,11,PALS,4.318141925,0,0.1605,1
+334,Med-Surg,Georgia,8,85,1253,Night,Government,187,2,CEN,3.700124503,0,0.167,0
+335,Med-Surg,Georgia,26,69,1428,Night,Teaching,724,16,TNCC,4.537465103,0,0.172,1
+336,Pediatrics,Texas,26,77,2044,Night,Teaching,970,2,ACLS,4.692517305,1,0.1645,1
+337,Med-Surg,California,4,77,1977,Day,Private,436,18,TNCC,3.745031675,1,0.172,1
+338,Med-Surg,North Carolina,8,84,1464,Night,Community,160,19,ACLS,3.656469631,1,0.1645,0
+339,Pediatrics,Georgia,4,47,811,Rotating,Government,663,3,CEN,3.718273224,1,0.167,0
+340,Pediatrics,Illinois,13,66,1956,Rotating,Government,66,2,ACLS,4.815691343,1,0.1645,1
+341,Labor & Delivery,Texas,4,66,1103,Rotating,Community,829,15,TNCC,4.292283893,1,0.172,0
+342,ER,Ohio,8,73,2116,Day,Teaching,231,11,PALS,4.200891494,1,0.1605,1
+343,ER,North Carolina,4,60,1774,Day,Government,933,7,BLS,3.660067729,0,0.16,0
+344,Labor & Delivery,Georgia,8,69,2123,Night,Government,585,16,BLS,4.47433401,0,0.16,1
+345,ER,North Carolina,26,72,1582,Day,Government,590,6,PALS,4.801999388,1,0.1605,1
+346,Med-Surg,North Carolina,8,67,842,Rotating,Private,220,10,CCRN,4.742278804,1,0.176,1
+347,Labor & Delivery,New York,13,86,1743,Rotating,Community,458,17,BLS,4.439082063,0,0.16,1
+348,Labor & Delivery,North Carolina,8,72,1142,Rotating,Government,789,0,CEN,3.612918075,0,0.167,0
+349,ER,Ohio,13,44,2149,Day,Community,427,2,CCRN,3.668595541,1,0.176,0
+350,ICU,Florida,13,87,1297,Rotating,Teaching,237,3,CEN,3.573963481,0,0.167,0
+351,ER,North Carolina,4,58,1163,Night,Community,907,12,TNCC,3.886218825,1,0.172,0
+352,ICU,Georgia,13,43,1690,Day,Private,279,5,TNCC,3.703492201,1,0.172,0
+353,Labor & Delivery,Texas,8,74,1226,Rotating,Private,882,13,CCRN,3.89007206,1,0.176,0
+354,ICU,Ohio,26,88,1804,Rotating,Community,901,4,CCRN,4.077587084,1,0.176,1
+355,Med-Surg,Illinois,8,56,820,Day,Private,168,15,CCRN,4.914474176,1,0.176,0
+356,Pediatrics,Illinois,26,83,1206,Day,Government,205,14,CCRN,4.41556409,1,0.176,1
+357,ICU,Georgia,13,67,1418,Night,Private,833,14,ACLS,4.752460679,1,0.1645,1
+358,Pediatrics,California,4,69,1814,Day,Teaching,736,3,CCRN,4.565527251,1,0.176,1
+359,Med-Surg,New York,13,68,1135,Rotating,Community,514,7,CCRN,3.668754696,0,0.176,0
+360,Pediatrics,Georgia,13,85,1940,Night,Community,153,15,TNCC,4.60388061,1,0.172,1
+361,Med-Surg,Texas,26,45,1947,Rotating,Teaching,653,15,CEN,3.912648322,1,0.167,0
+362,Pediatrics,Ohio,8,74,1198,Rotating,Teaching,747,3,TNCC,4.45866177,1,0.172,1
+363,Pediatrics,New York,4,80,1592,Rotating,Teaching,844,12,BLS,4.01144296,1,0.16,0
+364,ER,California,4,76,1514,Day,Teaching,551,12,ACLS,4.996508395,1,0.1645,1
+365,ICU,Georgia,4,63,850,Day,Government,742,1,ACLS,3.895327219,0,0.1645,0
+366,Pediatrics,Florida,4,68,1123,Rotating,Private,731,2,CEN,3.918695706,1,0.167,1
+367,Labor & Delivery,New York,8,88,1588,Day,Private,748,7,CCRN,4.896008383,1,0.176,1
+368,ER,California,4,85,940,Rotating,Government,224,14,TNCC,3.536966607,1,0.172,0
+369,ICU,Georgia,26,70,1269,Day,Teaching,783,10,BLS,4.545033482,1,0.16,1
+370,ER,North Carolina,26,74,1586,Day,Community,794,8,TNCC,4.587989586,0,0.172,1
+371,ICU,Georgia,4,72,2157,Day,Community,723,6,CCRN,4.754567866,1,0.176,1
+372,Med-Surg,Texas,4,60,1763,Night,Community,470,12,CCRN,4.961658966,0,0.176,0
+373,Pediatrics,Georgia,8,71,1807,Day,Teaching,183,1,PALS,4.963402879,1,0.1605,1
+374,Labor & Delivery,Florida,8,62,1172,Night,Government,440,7,TNCC,3.597915136,1,0.172,0
+375,ER,Georgia,4,72,2387,Night,Government,785,6,CEN,4.732758984,0,0.167,1
+376,ER,Illinois,8,42,1293,Night,Government,550,11,TNCC,4.4694649,1,0.172,0
+377,ER,California,13,57,2362,Rotating,Private,714,18,ACLS,4.471013202,0,0.1645,0
+378,ER,North Carolina,4,64,2492,Day,Private,82,6,BLS,3.69252489,0,0.16,0
+379,Pediatrics,Illinois,8,81,1550,Rotating,Private,104,9,CEN,4.47528075,1,0.167,1
+380,ICU,Georgia,26,70,1979,Night,Private,568,15,PALS,4.973723871,1,0.1605,1
+381,Pediatrics,Florida,4,42,1090,Day,Community,805,2,BLS,4.867727854,1,0.16,0
+382,Med-Surg,California,4,79,2471,Rotating,Community,874,9,BLS,4.158695991,1,0.16,1
+383,Pediatrics,California,26,85,1967,Night,Government,687,5,ACLS,3.55992196,1,0.1645,1
+384,Pediatrics,Georgia,26,63,905,Rotating,Private,61,17,ACLS,4.043440235,1,0.1645,0
+385,Med-Surg,Florida,8,89,2243,Rotating,Government,577,17,ACLS,4.739585467,0,0.1645,1
+386,Pediatrics,Texas,26,71,1469,Day,Teaching,769,4,CEN,4.552248652,0,0.167,1
+387,ICU,North Carolina,13,86,2481,Day,Private,604,6,TNCC,4.189015483,1,0.172,1
+388,Labor & Delivery,California,4,61,801,Rotating,Private,422,1,BLS,3.582652303,1,0.16,0
+389,Med-Surg,North Carolina,13,62,1388,Day,Government,533,10,TNCC,4.140342092,1,0.172,0
+390,ER,Florida,8,41,1443,Day,Government,696,12,TNCC,4.20353741,1,0.172,0
+391,ICU,New York,26,66,889,Rotating,Teaching,277,4,ACLS,4.892833299,1,0.1645,0
+392,Labor & Delivery,Illinois,4,81,2168,Day,Government,672,5,TNCC,4.461629155,0,0.172,1
+393,ICU,California,26,41,1149,Day,Private,356,13,BLS,3.967479375,0,0.16,0
+394,ICU,New York,26,65,2282,Night,Community,506,11,BLS,4.287977397,1,0.16,0
+395,ER,California,8,56,2086,Day,Teaching,209,3,CCRN,3.599082962,1,0.176,0
+396,Labor & Delivery,Texas,8,79,2174,Night,Teaching,380,5,PALS,4.958852353,1,0.1605,1
+397,ICU,Georgia,8,72,1931,Rotating,Private,825,9,CEN,4.040089853,0,0.167,1
+398,ER,Florida,8,48,2409,Night,Community,274,17,TNCC,4.216801032,1,0.172,0
+399,Med-Surg,California,4,82,1862,Rotating,Government,778,14,CEN,4.032925961,0,0.167,1
+400,ER,Florida,13,87,1708,Day,Government,553,7,CEN,4.523767595,0,0.167,1
+401,Pediatrics,Ohio,13,78,958,Day,Community,505,8,CEN,4.493348237,1,0.167,0
+402,ER,California,4,68,2406,Night,Community,94,4,CCRN,4.572983466,0,0.176,1
+403,ER,Texas,26,81,1758,Rotating,Private,263,9,CEN,3.902214844,1,0.167,0
+404,ER,Texas,4,65,1111,Day,Government,108,19,CCRN,3.973502722,0,0.176,0
+405,ICU,Georgia,13,74,2064,Night,Private,693,5,BLS,3.687876847,1,0.16,1
+406,Labor & Delivery,Georgia,13,89,1244,Night,Government,665,15,TNCC,4.483264958,1,0.172,1
+407,ER,New York,4,64,1097,Night,Government,244,2,CCRN,3.559695691,1,0.176,0
+408,ER,Texas,8,63,1751,Day,Community,974,9,PALS,4.396523503,1,0.1605,1
+409,Pediatrics,Florida,26,52,835,Rotating,Private,538,10,CEN,4.804543827,0,0.167,0
+410,Pediatrics,Ohio,4,46,1907,Day,Community,206,10,PALS,4.836248222,1,0.1605,1
+411,Med-Surg,North Carolina,13,75,2275,Day,Private,659,16,BLS,4.173556641,1,0.16,1
+412,Med-Surg,Texas,8,84,2208,Rotating,Government,275,3,BLS,4.188955532,0,0.16,1
+413,Pediatrics,California,26,59,1995,Night,Teaching,461,3,ACLS,3.615453775,1,0.1645,0
+414,Labor & Delivery,North Carolina,13,40,2199,Day,Teaching,254,16,CEN,4.506147538,0,0.167,0
+415,Med-Surg,North Carolina,26,47,2185,Night,Private,128,8,ACLS,4.731889131,1,0.1645,1
+416,Labor & Delivery,Texas,8,85,1358,Night,Private,173,18,PALS,3.866982582,1,0.1605,0
+417,Pediatrics,Ohio,13,55,1690,Rotating,Community,520,4,TNCC,4.131951322,0,0.172,0
+418,Med-Surg,Florida,8,53,940,Rotating,Government,989,5,ACLS,4.758259005,1,0.1645,0
+419,ER,California,4,51,1686,Rotating,Teaching,267,2,BLS,4.815680701,1,0.16,1
+420,Pediatrics,New York,4,62,1941,Night,Community,565,0,CEN,3.86476997,1,0.167,0
+421,Med-Surg,New York,26,54,2100,Night,Private,651,19,PALS,4.325855952,1,0.1605,0
+422,Labor & Delivery,New York,8,67,1525,Day,Government,153,15,CCRN,3.788739726,1,0.176,0
+423,Labor & Delivery,Georgia,8,73,2043,Night,Community,442,10,BLS,3.652818146,1,0.16,1
+424,Med-Surg,California,26,41,1849,Rotating,Community,680,12,CCRN,4.866680752,1,0.176,1
+425,Labor & Delivery,North Carolina,26,71,1320,Rotating,Private,694,9,TNCC,4.730761256,0,0.172,1
+426,Med-Surg,New York,26,62,809,Rotating,Government,873,2,CEN,4.640052353,1,0.167,1
+427,Med-Surg,Georgia,4,61,1783,Rotating,Teaching,657,8,TNCC,3.573149478,1,0.172,0
+428,Labor & Delivery,Texas,26,64,1177,Night,Community,483,11,TNCC,4.765593189,1,0.172,0
+429,ICU,North Carolina,4,61,2456,Rotating,Private,380,13,CEN,4.157066114,1,0.167,0
+430,ER,California,26,61,2460,Day,Community,192,0,CEN,4.013592685,1,0.167,0
+431,Pediatrics,California,8,88,1481,Night,Private,849,17,CCRN,4.319714542,1,0.176,0
+432,ER,California,8,81,1383,Rotating,Private,589,16,TNCC,3.637029864,1,0.172,0
+433,Pediatrics,Illinois,26,45,951,Day,Private,327,8,PALS,4.634969824,1,0.1605,0
+434,Pediatrics,Georgia,26,54,1519,Rotating,Government,282,8,CCRN,4.373652615,1,0.176,0
+435,ER,North Carolina,4,82,1872,Night,Teaching,578,9,CEN,3.779885145,1,0.167,1
+436,Med-Surg,Florida,13,76,1977,Night,Government,620,18,BLS,3.7823483,1,0.16,1
+437,Labor & Delivery,Illinois,4,72,1658,Day,Teaching,139,14,CCRN,3.776372977,1,0.176,1
+438,ICU,Illinois,8,47,2116,Night,Private,541,4,ACLS,3.585503581,0,0.1645,0
+439,ICU,Illinois,26,83,2403,Day,Teaching,248,14,PALS,4.381697674,1,0.1605,1
+440,ICU,Florida,8,83,849,Rotating,Government,411,19,CCRN,4.760522266,1,0.176,1
+441,ER,Illinois,13,44,1463,Night,Community,490,1,CEN,3.526247321,0,0.167,0
+442,ER,New York,4,78,1330,Rotating,Government,75,12,CEN,3.573506967,0,0.167,0
+443,Med-Surg,California,8,43,2435,Rotating,Government,74,15,PALS,4.359155415,1,0.1605,1
+444,ICU,North Carolina,4,45,1883,Night,Government,443,14,ACLS,4.729243528,1,0.1645,1
+445,Med-Surg,North Carolina,26,84,1990,Rotating,Government,556,9,CCRN,3.990108336,1,0.176,1
+446,ICU,California,8,71,2025,Day,Government,350,13,CCRN,4.024421598,0,0.176,1
+447,ER,Georgia,13,69,1656,Day,Teaching,388,9,TNCC,4.394519746,0,0.172,1
+448,Labor & Delivery,Texas,4,86,945,Day,Teaching,316,13,BLS,3.911319334,1,0.16,0
+449,Labor & Delivery,Ohio,4,74,1714,Night,Community,510,8,CEN,3.539912549,1,0.167,1
+450,Labor & Delivery,New York,13,79,2499,Rotating,Government,742,13,CCRN,4.602842777,0,0.176,1
+451,Labor & Delivery,Florida,8,55,1792,Rotating,Government,505,2,CCRN,4.438474869,1,0.176,1
+452,Pediatrics,Ohio,8,52,2262,Rotating,Community,409,19,CCRN,4.371133999,1,0.176,1
+453,ICU,California,4,89,1041,Rotating,Community,117,15,ACLS,4.612526193,0,0.1645,1
+454,Labor & Delivery,Illinois,13,81,1380,Day,Private,912,1,BLS,4.512846256,0,0.16,1
+455,Pediatrics,North Carolina,4,69,1486,Night,Community,461,9,CCRN,3.808822982,0,0.176,0
+456,Pediatrics,Georgia,4,58,2384,Day,Community,540,2,PALS,4.02872157,1,0.1605,0
+457,Pediatrics,Georgia,26,56,1282,Day,Community,882,10,CEN,3.689165213,1,0.167,0
+458,Med-Surg,Texas,8,58,1931,Night,Private,98,10,TNCC,3.69478552,1,0.172,0
+459,Med-Surg,Texas,8,67,2049,Night,Teaching,736,12,PALS,4.51429362,1,0.1605,0
+460,Pediatrics,California,26,65,1472,Day,Private,613,6,CEN,4.78790016,1,0.167,0
+461,Labor & Delivery,New York,8,76,1430,Rotating,Teaching,151,16,ACLS,4.944098876,1,0.1645,1
+462,ICU,Georgia,8,65,1460,Night,Community,265,1,BLS,4.442520676,1,0.16,0
+463,ER,Ohio,8,62,1461,Night,Private,487,11,BLS,3.776151985,0,0.16,0
+464,Med-Surg,Texas,13,48,2255,Day,Private,749,9,CEN,3.658475518,1,0.167,0
+465,Labor & Delivery,North Carolina,26,51,1604,Rotating,Teaching,618,17,PALS,4.719276457,1,0.1605,0
+466,Labor & Delivery,North Carolina,4,40,2478,Night,Private,608,10,TNCC,4.368134715,1,0.172,0
+467,ER,California,13,40,1218,Day,Private,208,15,ACLS,4.427427532,1,0.1645,0
+468,ER,New York,4,86,1787,Night,Government,538,16,CEN,4.672193133,0,0.167,1
+469,Labor & Delivery,California,26,73,2278,Rotating,Teaching,735,18,ACLS,4.554915842,1,0.1645,1
+470,ER,California,26,71,1983,Day,Private,291,17,BLS,4.751687379,1,0.16,1
+471,Labor & Delivery,New York,26,87,2346,Day,Private,843,2,CCRN,3.584320858,1,0.176,1
+472,ER,New York,8,64,1449,Rotating,Community,802,15,CCRN,4.621280955,1,0.176,1
+473,ER,New York,13,79,1768,Day,Government,931,5,TNCC,4.776279136,1,0.172,1
+474,Labor & Delivery,North Carolina,26,84,1389,Rotating,Government,54,11,ACLS,3.929202564,1,0.1645,0
+475,Pediatrics,North Carolina,4,40,1900,Day,Community,645,10,CEN,4.460670911,1,0.167,1
+476,Labor & Delivery,California,8,55,1308,Rotating,Community,869,14,TNCC,3.971243096,1,0.172,0
+477,ICU,Texas,8,78,1240,Night,Community,410,14,PALS,4.9369566,1,0.1605,1
+478,ER,Florida,13,44,2077,Night,Community,508,15,CCRN,3.550135359,1,0.176,0
+479,Med-Surg,Florida,13,61,1720,Night,Government,297,9,CEN,4.369689266,1,0.167,0
+480,ER,California,13,68,1569,Day,Private,615,11,ACLS,3.749755321,1,0.1645,1
+481,ICU,California,8,42,2143,Rotating,Private,722,12,TNCC,4.568330308,0,0.172,1
+482,Med-Surg,Texas,26,51,1062,Rotating,Community,995,3,CEN,3.763835425,0,0.167,0
+483,Med-Surg,New York,4,65,2420,Night,Teaching,471,6,TNCC,3.853074893,1,0.172,0
+484,Labor & Delivery,California,26,55,2481,Night,Community,972,1,TNCC,4.241556217,1,0.172,1
+485,Pediatrics,Georgia,4,76,2377,Night,Private,787,14,TNCC,4.872252425,1,0.172,1
+486,Labor & Delivery,North Carolina,26,61,2197,Rotating,Teaching,64,7,ACLS,3.817571558,1,0.1645,0
+487,Med-Surg,Illinois,13,68,1436,Night,Community,785,6,CEN,3.716360032,0,0.167,0
+488,Med-Surg,New York,4,53,1990,Day,Teaching,622,14,BLS,4.638465248,1,0.16,1
+489,Pediatrics,Georgia,8,67,1258,Night,Community,171,13,BLS,4.250929299,1,0.16,0
+490,ER,North Carolina,4,44,1798,Night,Government,326,7,ACLS,4.867677669,1,0.1645,1
+491,Pediatrics,California,8,86,2103,Rotating,Private,607,11,ACLS,3.719921836,1,0.1645,1
+492,Labor & Delivery,Illinois,26,88,1499,Day,Community,502,12,CCRN,4.46889184,1,0.176,0
+493,ER,Georgia,13,69,1101,Rotating,Teaching,439,10,TNCC,3.849318719,0,0.172,0
+494,Labor & Delivery,Ohio,4,85,2354,Day,Private,343,16,CEN,3.735140643,1,0.167,1
+495,Pediatrics,Texas,8,44,2403,Day,Community,623,16,CEN,4.525144123,0,0.167,1
+496,ER,North Carolina,26,51,2041,Night,Community,647,3,PALS,4.39052693,1,0.1605,0
+497,Pediatrics,Illinois,13,55,1925,Night,Community,495,7,PALS,4.632241188,1,0.1605,1
+498,ICU,California,13,65,1353,Rotating,Community,259,4,BLS,3.964193865,1,0.16,0
+499,Med-Surg,Florida,13,65,1087,Rotating,Government,639,15,PALS,4.171957485,1,0.1605,0
+500,ER,Georgia,26,87,1990,Rotating,Private,763,3,PALS,4.108207514,1,0.1605,1
+501,Med-Surg,California,26,60,1420,Day,Government,351,14,BLS,4.976134196,1,0.16,0
+502,ICU,Florida,26,78,1805,Rotating,Private,958,11,CCRN,3.938373435,0,0.176,1
+503,ER,Texas,13,75,835,Day,Community,272,4,BLS,3.942225858,1,0.16,0
+504,Med-Surg,Texas,4,72,1543,Day,Private,783,15,PALS,4.031822313,1,0.1605,0
+505,Med-Surg,New York,8,69,1152,Day,Teaching,52,13,CEN,4.346891122,1,0.167,1
+506,ER,Georgia,26,76,2499,Day,Private,567,9,PALS,3.878484116,1,0.1605,1
+507,Med-Surg,New York,4,62,872,Day,Teaching,142,6,TNCC,4.872934911,0,0.172,0
+508,Med-Surg,Florida,8,49,1447,Night,Teaching,569,12,TNCC,3.898528347,0,0.172,0
+509,ER,Florida,13,44,2176,Day,Government,477,19,TNCC,4.843723597,1,0.172,1
+510,Med-Surg,Texas,4,75,1893,Day,Private,542,4,CCRN,3.655212595,1,0.176,1
+511,Med-Surg,Illinois,13,73,1224,Night,Community,284,2,ACLS,4.484844054,1,0.1645,1
+512,Labor & Delivery,Florida,8,70,1798,Night,Private,669,14,TNCC,4.860478278,1,0.172,0
+513,Labor & Delivery,Florida,26,49,1507,Night,Government,210,3,CEN,3.753124158,0,0.167,0
+514,ICU,Georgia,13,58,1360,Rotating,Teaching,770,14,CCRN,4.95249044,1,0.176,0
+515,Labor & Delivery,Illinois,4,71,1627,Rotating,Teaching,801,13,ACLS,4.179325041,0,0.1645,0
+516,Labor & Delivery,New York,26,40,2465,Day,Government,380,19,ACLS,4.918572663,1,0.1645,1
+517,ICU,New York,4,44,1755,Day,Government,382,18,TNCC,4.515230065,0,0.172,1
+518,Med-Surg,Florida,8,84,1316,Day,Private,99,12,PALS,3.952380305,1,0.1605,0
+519,Med-Surg,Georgia,8,43,1227,Day,Teaching,572,9,BLS,3.782453787,0,0.16,0
+520,Labor & Delivery,New York,26,55,2362,Night,Government,912,4,PALS,3.955602569,1,0.1605,0
+521,ICU,New York,4,63,959,Rotating,Private,717,19,PALS,3.639526114,1,0.1605,0
+522,Med-Surg,Ohio,4,55,948,Night,Private,541,19,ACLS,3.71580195,1,0.1645,0
+523,Pediatrics,Georgia,4,41,1575,Rotating,Community,631,5,ACLS,3.656990661,1,0.1645,0
+524,ER,New York,4,88,2053,Night,Teaching,730,3,CCRN,4.134415316,1,0.176,1
+525,ER,Texas,8,67,2385,Day,Private,321,1,CCRN,4.693367564,0,0.176,1
+526,ER,California,4,71,866,Rotating,Government,629,15,ACLS,3.712075331,1,0.1645,0
+527,Labor & Delivery,Florida,8,66,1813,Day,Teaching,916,17,CEN,3.69548065,1,0.167,1
+528,ER,North Carolina,4,59,1180,Rotating,Government,301,4,CEN,4.465143424,0,0.167,0
+529,ER,Florida,4,63,857,Rotating,Government,609,3,BLS,3.795774473,0,0.16,0
+530,Pediatrics,Texas,13,51,2082,Day,Private,745,12,ACLS,3.646415057,1,0.1645,0
+531,Med-Surg,North Carolina,13,89,1141,Day,Private,881,18,TNCC,3.750272867,1,0.172,0
+532,Pediatrics,California,4,74,1953,Day,Community,748,1,CCRN,4.885597094,1,0.176,1
+533,Labor & Delivery,California,8,72,1526,Night,Government,139,12,ACLS,4.732206879,1,0.1645,1
+534,ER,Texas,4,72,1995,Rotating,Private,495,10,CEN,4.031096844,0,0.167,1
+535,Med-Surg,Illinois,13,82,1569,Rotating,Community,381,3,ACLS,4.483731151,0,0.1645,1
+536,ER,Illinois,4,76,1413,Rotating,Teaching,188,19,CEN,4.305913511,1,0.167,0
+537,ER,California,13,51,2032,Day,Community,406,19,ACLS,4.515686395,0,0.1645,1
+538,Labor & Delivery,Illinois,4,42,1153,Rotating,Community,650,14,TNCC,4.524006729,1,0.172,0
+539,ER,Illinois,26,40,2294,Rotating,Government,323,3,BLS,4.443101023,1,0.16,1
+540,ICU,Illinois,4,72,915,Day,Teaching,68,8,TNCC,3.899152053,0,0.172,0
+541,Med-Surg,California,8,79,2087,Day,Government,360,6,CEN,3.558509631,1,0.167,1
+542,Med-Surg,North Carolina,13,49,1461,Rotating,Government,919,18,CCRN,4.183350173,0,0.176,0
+543,ICU,Illinois,26,82,2265,Night,Community,935,18,CCRN,4.836460827,1,0.176,1
+544,Labor & Delivery,North Carolina,13,83,2371,Day,Community,203,5,PALS,4.354245888,0,0.1605,1
+545,ER,Florida,13,68,1252,Night,Private,439,5,TNCC,4.748586563,1,0.172,1
+546,ER,Ohio,8,52,2300,Night,Community,309,19,ACLS,4.987436514,1,0.1645,1
+547,Med-Surg,California,4,51,1086,Night,Private,669,14,BLS,3.745424306,1,0.16,0
+548,Labor & Delivery,Texas,8,70,2126,Night,Government,932,14,ACLS,4.537666459,1,0.1645,1
+549,Labor & Delivery,Illinois,4,85,1816,Day,Community,846,19,ACLS,4.511440361,0,0.1645,0
+550,Labor & Delivery,New York,26,41,1110,Rotating,Teaching,620,8,TNCC,4.969933171,1,0.172,0
+551,ER,California,8,89,1007,Rotating,Teaching,174,3,BLS,4.978401101,1,0.16,1
+552,Labor & Delivery,Georgia,8,74,1417,Day,Government,403,17,PALS,4.530017918,1,0.1605,1
+553,ICU,Texas,13,62,1245,Day,Government,322,17,ACLS,3.865422188,0,0.1645,0
+554,Pediatrics,Ohio,8,56,1469,Night,Community,668,4,BLS,4.697833757,1,0.16,0
+555,Labor & Delivery,Florida,4,65,1432,Night,Private,860,19,PALS,3.660543701,0,0.1605,0
+556,Pediatrics,North Carolina,8,47,854,Day,Community,294,10,ACLS,4.671048956,1,0.1645,0
+557,ER,North Carolina,8,68,1711,Rotating,Private,897,4,BLS,4.865294186,0,0.16,0
+558,Labor & Delivery,Georgia,26,65,1835,Night,Community,499,3,TNCC,4.074250092,1,0.172,1
+559,Med-Surg,Texas,4,49,1456,Day,Teaching,979,11,CCRN,4.445952942,0,0.176,0
+560,ER,Illinois,13,65,2223,Day,Teaching,296,1,CCRN,4.145214098,1,0.176,1
+561,ICU,New York,4,73,2471,Day,Private,569,12,ACLS,4.156647582,1,0.1645,1
+562,ICU,Illinois,26,80,1779,Night,Community,190,9,ACLS,3.965556334,0,0.1645,1
+563,Pediatrics,Texas,4,46,1314,Day,Government,411,8,BLS,4.643194431,1,0.16,0
+564,Pediatrics,California,4,43,2479,Rotating,Private,57,9,CCRN,4.904264846,0,0.176,1
+565,Med-Surg,Georgia,8,89,2365,Day,Teaching,527,6,ACLS,4.911126289,1,0.1645,1
+566,Med-Surg,New York,8,84,1036,Night,Private,401,3,PALS,3.762171927,1,0.1605,0
+567,ICU,North Carolina,4,50,2102,Rotating,Community,544,18,ACLS,4.812115474,1,0.1645,1
+568,Labor & Delivery,Georgia,4,68,1147,Rotating,Government,655,9,CCRN,4.606147162,1,0.176,0
+569,ICU,Georgia,13,75,1426,Day,Government,882,2,CEN,3.879256101,0,0.167,1
+570,ICU,New York,26,64,1927,Day,Private,476,18,CCRN,3.600926919,1,0.176,1
+571,Med-Surg,North Carolina,8,60,1429,Rotating,Community,88,1,PALS,3.9019959,0,0.1605,0
+572,Pediatrics,North Carolina,8,75,2340,Day,Community,642,19,BLS,4.868312355,1,0.16,1
+573,Med-Surg,Texas,8,49,2071,Night,Government,236,9,PALS,4.449768012,1,0.1605,1
+574,Med-Surg,Ohio,8,76,1163,Rotating,Teaching,645,1,CEN,4.581581991,1,0.167,1
+575,Med-Surg,Ohio,4,48,1120,Day,Community,649,1,CEN,3.885728527,0,0.167,0
+576,ICU,Illinois,4,63,2456,Rotating,Government,803,16,ACLS,4.579082233,1,0.1645,1
+577,Labor & Delivery,Texas,13,74,1085,Day,Government,903,15,ACLS,3.542182259,1,0.1645,0
+578,ICU,New York,8,88,948,Day,Community,142,15,CCRN,4.062982019,0,0.176,0
+579,ER,Texas,8,74,1907,Night,Community,135,13,TNCC,4.440130023,1,0.172,1
+580,Med-Surg,New York,4,87,1205,Day,Private,93,6,PALS,3.719144848,1,0.1605,0
+581,Med-Surg,Georgia,13,75,1777,Day,Teaching,186,10,CCRN,4.734505362,1,0.176,1
+582,ER,Illinois,4,57,1255,Day,Private,470,0,TNCC,3.852546948,1,0.172,0
+583,Med-Surg,California,8,88,1599,Night,Private,123,10,CCRN,4.478421669,1,0.176,1
+584,Med-Surg,Georgia,8,78,1984,Day,Government,597,3,CEN,4.107795714,0,0.167,1
+585,Med-Surg,North Carolina,26,71,1812,Day,Government,662,6,ACLS,4.394065393,1,0.1645,1
+586,ER,California,26,63,1583,Day,Teaching,561,14,ACLS,3.661175829,0,0.1645,0
+587,ICU,Texas,26,62,1259,Rotating,Private,205,17,CCRN,3.5253692,1,0.176,0
+588,Med-Surg,New York,13,71,2373,Night,Private,987,11,ACLS,4.864346641,1,0.1645,1
+589,Labor & Delivery,California,4,76,2323,Rotating,Government,304,16,BLS,3.904445013,1,0.16,1
+590,ER,Georgia,8,51,1537,Night,Government,220,0,CCRN,4.729515504,1,0.176,0
+591,Pediatrics,New York,8,88,1308,Night,Community,777,10,CEN,4.999025451,0,0.167,1
+592,ER,Illinois,13,52,2477,Rotating,Private,219,0,CCRN,3.817146887,1,0.176,0
+593,ICU,Georgia,8,62,1280,Night,Teaching,813,14,CCRN,3.897756112,1,0.176,0
+594,ER,North Carolina,8,64,2486,Night,Private,921,9,ACLS,4.494289681,0,0.1645,0
+595,Pediatrics,Texas,4,74,913,Rotating,Government,371,6,CEN,4.948172952,1,0.167,1
+596,Labor & Delivery,New York,26,80,1548,Day,Community,616,1,CCRN,4.873721522,1,0.176,1
+597,Pediatrics,Texas,26,69,2401,Night,Private,505,9,ACLS,4.25431328,1,0.1645,0
+598,ER,New York,13,56,1160,Rotating,Teaching,993,3,PALS,4.692665424,0,0.1605,0
+599,Pediatrics,Georgia,26,88,1140,Night,Government,652,11,CEN,3.70361878,1,0.167,0
+600,ER,Ohio,26,59,1569,Rotating,Community,839,18,TNCC,4.966157276,0,0.172,0
+601,Labor & Delivery,Ohio,13,87,1560,Day,Private,662,10,BLS,4.946529851,0,0.16,1
+602,Labor & Delivery,New York,13,64,1768,Night,Teaching,204,7,TNCC,3.745593437,0,0.172,1
+603,ICU,Illinois,26,61,1248,Day,Government,938,17,CEN,3.949134687,0,0.167,0
+604,Labor & Delivery,Texas,4,52,1634,Day,Teaching,398,10,CCRN,3.650232496,0,0.176,0
+605,Med-Surg,North Carolina,13,58,2003,Rotating,Private,500,10,ACLS,3.907576398,1,0.1645,0
+606,Pediatrics,Florida,8,88,2230,Night,Government,925,12,CEN,4.723933684,1,0.167,1
+607,Pediatrics,New York,13,75,2489,Night,Private,702,2,BLS,4.067473411,0,0.16,1
+608,ER,New York,8,51,2019,Night,Community,222,11,CEN,3.632595451,0,0.167,0
+609,Labor & Delivery,Ohio,13,80,2289,Night,Private,59,2,ACLS,4.013338287,1,0.1645,1
+610,ICU,California,13,58,1110,Night,Community,789,9,TNCC,4.972075001,1,0.172,0
+611,ICU,Georgia,26,51,1061,Rotating,Private,314,16,PALS,4.444525393,0,0.1605,0
+612,ICU,Ohio,26,48,2242,Night,Teaching,487,1,TNCC,4.12424142,0,0.172,1
+613,Med-Surg,Texas,26,46,1205,Day,Teaching,809,16,ACLS,3.74980777,0,0.1645,0
+614,Labor & Delivery,Ohio,4,67,942,Day,Government,296,15,ACLS,4.979265196,0,0.1645,1
+615,ICU,Florida,26,53,1141,Night,Teaching,716,1,BLS,4.731273514,0,0.16,0
+616,Med-Surg,Illinois,26,70,2139,Rotating,Teaching,595,19,CEN,3.922215954,1,0.167,1
+617,Pediatrics,Georgia,13,58,1924,Rotating,Community,548,5,CEN,3.605103044,0,0.167,0
+618,ER,Florida,13,86,1043,Night,Teaching,178,9,TNCC,3.584938336,1,0.172,0
+619,Labor & Delivery,Illinois,4,55,1289,Day,Community,721,9,PALS,3.680567224,0,0.1605,0
+620,Labor & Delivery,Florida,8,44,811,Night,Community,650,7,PALS,4.371152875,1,0.1605,0
+621,Pediatrics,North Carolina,13,74,2062,Night,Community,654,0,BLS,4.893145132,1,0.16,1
+622,Labor & Delivery,Georgia,13,51,1360,Night,Private,376,12,ACLS,4.245115142,1,0.1645,0
+623,Labor & Delivery,Ohio,8,64,841,Rotating,Community,802,8,BLS,4.764418224,1,0.16,0
+624,Labor & Delivery,Florida,4,60,1477,Rotating,Private,884,9,CEN,4.16882993,1,0.167,0
+625,Labor & Delivery,Ohio,13,75,1393,Day,Community,453,14,CCRN,4.562875319,1,0.176,1
+626,Med-Surg,Georgia,26,62,2252,Day,Private,678,4,CCRN,4.597809106,1,0.176,1
+627,Med-Surg,Ohio,4,55,1981,Night,Government,655,15,CCRN,3.760945559,1,0.176,0
+628,ER,Texas,8,78,2039,Day,Government,724,12,ACLS,4.041824088,1,0.1645,1
+629,Labor & Delivery,Ohio,8,84,2493,Night,Private,660,19,BLS,4.455953235,1,0.16,1
+630,Pediatrics,California,26,81,2285,Day,Government,674,17,TNCC,3.606044912,1,0.172,1
+631,ICU,Florida,26,78,933,Night,Teaching,408,10,CEN,4.042310282,1,0.167,0
+632,ER,Georgia,26,53,1890,Rotating,Community,652,8,CCRN,4.302199199,0,0.176,0
+633,ICU,New York,4,70,1830,Night,Private,907,15,PALS,4.99433674,0,0.1605,1
+634,ICU,New York,8,44,1747,Rotating,Government,767,1,BLS,4.211800344,1,0.16,0
+635,Labor & Delivery,New York,26,74,2349,Rotating,Government,66,1,CEN,4.724085136,0,0.167,1
+636,Pediatrics,Georgia,26,62,872,Day,Teaching,323,11,CEN,4.148100928,1,0.167,0
+637,ICU,California,8,68,1198,Day,Community,734,7,PALS,4.694586084,0,0.1605,1
+638,ICU,Ohio,13,82,2228,Rotating,Teaching,165,8,PALS,4.393122202,1,0.1605,1
+639,ER,Florida,4,50,2498,Night,Private,910,11,PALS,4.829893162,1,0.1605,1
+640,Pediatrics,Illinois,13,57,1377,Night,Government,742,8,CCRN,4.116413829,1,0.176,0
+641,Pediatrics,Illinois,26,86,1658,Day,Government,140,9,CCRN,4.40645663,1,0.176,1
+642,ICU,Georgia,4,51,929,Night,Government,131,1,BLS,4.445028021,1,0.16,0
+643,Pediatrics,Texas,13,48,1730,Night,Teaching,373,15,PALS,4.126074413,1,0.1605,1
+644,ER,California,8,49,2289,Night,Teaching,163,19,TNCC,3.716468066,1,0.172,0
+645,ER,Florida,26,83,2029,Rotating,Community,818,6,CEN,3.64033911,0,0.167,1
+646,ER,Ohio,4,56,1065,Rotating,Private,107,1,PALS,3.525007326,1,0.1605,0
+647,Labor & Delivery,New York,4,77,2360,Night,Community,203,0,CEN,4.810301396,1,0.167,1
+648,ICU,California,4,46,1592,Day,Community,926,18,ACLS,3.854712368,1,0.1645,0
+649,Pediatrics,California,4,85,1052,Night,Government,453,3,ACLS,3.817260124,1,0.1645,0
+650,ER,Florida,26,52,1621,Day,Teaching,677,1,PALS,4.604053101,1,0.1605,0
+651,ICU,Georgia,26,79,2112,Rotating,Private,904,13,CEN,3.98002417,0,0.167,1
+652,ICU,Ohio,8,81,963,Night,Community,315,1,ACLS,4.259067039,0,0.1645,1
+653,Labor & Delivery,North Carolina,8,48,894,Night,Private,364,14,PALS,3.743766598,1,0.1605,0
+654,Pediatrics,North Carolina,8,89,1632,Day,Government,764,11,CEN,4.939618582,1,0.167,1
+655,Pediatrics,Georgia,13,66,1933,Day,Community,90,4,PALS,4.7773721,1,0.1605,1
+656,ER,Georgia,8,41,1135,Night,Teaching,154,19,CCRN,4.795684434,0,0.176,0
+657,ER,Texas,26,44,1621,Night,Community,950,6,CEN,4.110160623,1,0.167,0
+658,ICU,Georgia,13,68,1037,Day,Government,939,9,ACLS,4.643541821,1,0.1645,1
+659,Pediatrics,Ohio,26,76,1180,Rotating,Community,242,13,PALS,3.715814233,1,0.1605,0
+660,Pediatrics,Texas,13,77,2259,Day,Government,450,13,ACLS,3.512928504,0,0.1645,1
+661,ER,North Carolina,8,58,1698,Night,Community,327,4,PALS,3.529959399,0,0.1605,0
+662,Med-Surg,Texas,8,47,1282,Rotating,Private,403,17,BLS,4.379902606,0,0.16,0
+663,ICU,New York,8,87,1701,Rotating,Teaching,798,13,ACLS,4.183092358,0,0.1645,1
+664,Pediatrics,New York,13,84,1848,Rotating,Government,986,1,ACLS,4.277023023,0,0.1645,1
+665,Labor & Delivery,North Carolina,26,40,2476,Rotating,Private,782,11,TNCC,3.511194711,0,0.172,0
+666,Labor & Delivery,Florida,4,61,1940,Night,Government,629,5,CCRN,4.134029929,1,0.176,0
+667,Med-Surg,North Carolina,26,56,1281,Rotating,Community,758,3,ACLS,4.577102242,1,0.1645,0
+668,ER,Ohio,8,46,2215,Day,Government,305,12,CEN,4.164040553,1,0.167,1
+669,ER,Georgia,13,64,1716,Day,Government,700,3,PALS,4.598328809,0,0.1605,0
+670,ER,Texas,13,84,1793,Day,Teaching,873,13,BLS,3.849528447,1,0.16,1
+671,Labor & Delivery,Florida,8,43,1763,Night,Private,996,15,CEN,4.719713007,1,0.167,1
+672,ER,Texas,13,75,1336,Rotating,Community,710,3,CEN,4.382646861,0,0.167,1
+673,Labor & Delivery,California,8,45,1902,Day,Teaching,148,0,CEN,3.816144649,1,0.167,0
+674,Med-Surg,Illinois,26,70,2403,Day,Government,637,12,CEN,3.855080714,0,0.167,1
+675,ICU,Illinois,13,58,1996,Day,Teaching,331,3,BLS,4.442045697,1,0.16,1
+676,Pediatrics,Texas,4,83,1835,Rotating,Government,932,19,TNCC,4.74490939,1,0.172,1
+677,Med-Surg,Florida,13,78,927,Day,Community,452,17,CCRN,4.123441673,1,0.176,1
+678,Labor & Delivery,North Carolina,8,66,2431,Rotating,Government,158,5,ACLS,3.887450644,1,0.1645,0
+679,Med-Surg,New York,4,49,891,Rotating,Teaching,749,2,CEN,4.80051741,1,0.167,0
+680,Pediatrics,Ohio,8,65,2476,Rotating,Teaching,248,12,ACLS,4.503902438,1,0.1645,1
+681,ICU,Texas,13,58,1342,Night,Government,352,15,ACLS,4.172128231,1,0.1645,0
+682,Pediatrics,Texas,4,78,1645,Night,Private,376,4,CEN,4.231850293,0,0.167,1
+683,Labor & Delivery,Ohio,4,42,2355,Rotating,Teaching,203,3,TNCC,3.806384702,0,0.172,0
+684,Pediatrics,North Carolina,13,84,2481,Rotating,Private,601,7,ACLS,4.440203945,1,0.1645,1
+685,Med-Surg,Georgia,4,52,1788,Night,Private,694,18,PALS,4.038113766,1,0.1605,0
+686,ER,New York,26,89,1246,Night,Private,454,13,ACLS,4.993467765,1,0.1645,1
+687,Med-Surg,Texas,4,67,1189,Rotating,Private,511,6,CCRN,4.220275273,0,0.176,1
+688,Labor & Delivery,California,4,59,1471,Night,Teaching,181,13,CEN,4.228828409,1,0.167,0
+689,ICU,New York,26,67,842,Day,Teaching,840,5,BLS,4.348777681,0,0.16,1
+690,Pediatrics,California,8,47,1053,Rotating,Private,923,11,ACLS,4.875134005,1,0.1645,0
+691,ICU,Illinois,8,80,1953,Rotating,Teaching,133,15,TNCC,4.70122715,1,0.172,1
+692,Labor & Delivery,Ohio,26,78,1883,Night,Private,448,16,PALS,4.176695105,1,0.1605,1
+693,Pediatrics,New York,4,40,1462,Day,Private,803,12,PALS,4.578048899,0,0.1605,0
+694,Med-Surg,Georgia,13,42,1266,Night,Private,677,13,BLS,4.379353248,1,0.16,0
+695,Med-Surg,New York,26,52,1086,Day,Government,158,6,CCRN,4.238550573,1,0.176,0
+696,Labor & Delivery,Florida,13,67,1810,Day,Community,270,13,BLS,3.788473659,1,0.16,1
+697,Pediatrics,Florida,8,88,2340,Rotating,Teaching,953,14,CCRN,4.195904395,1,0.176,1
+698,Med-Surg,Ohio,26,64,2290,Day,Teaching,602,11,ACLS,3.868727881,1,0.1645,0
+699,Labor & Delivery,Georgia,13,72,1577,Rotating,Private,417,16,CEN,4.872263225,1,0.167,1
+700,Labor & Delivery,New York,4,77,1144,Day,Government,196,8,TNCC,4.00311022,1,0.172,0
+701,ICU,North Carolina,26,45,1441,Rotating,Government,161,14,PALS,4.928396022,0,0.1605,0
+702,Med-Surg,Illinois,13,83,1181,Day,Teaching,664,11,BLS,4.299582935,1,0.16,1
+703,Pediatrics,Georgia,26,84,1489,Night,Private,607,1,TNCC,4.447316568,1,0.172,0
+704,Med-Surg,Texas,26,71,2076,Day,Teaching,973,4,CCRN,4.314410667,0,0.176,1
+705,Med-Surg,Ohio,8,84,1879,Night,Private,543,12,CEN,3.694070925,0,0.167,1
+706,Med-Surg,North Carolina,8,86,2286,Day,Private,554,19,PALS,4.063731829,1,0.1605,1
+707,Labor & Delivery,Georgia,4,60,1256,Day,Community,524,7,PALS,3.648719168,0,0.1605,0
+708,ER,Ohio,8,55,1782,Rotating,Private,885,13,CCRN,4.434431066,1,0.176,0
+709,ER,Georgia,8,60,882,Day,Community,939,14,CEN,4.170311293,0,0.167,0
+710,ICU,Florida,8,50,1922,Day,Teaching,320,10,PALS,4.666977457,1,0.1605,1
+711,Med-Surg,Illinois,13,76,948,Day,Teaching,470,0,CEN,3.830705721,1,0.167,0
+712,ER,Ohio,26,75,2152,Night,Government,946,2,PALS,3.746849088,1,0.1605,1
+713,ICU,Illinois,8,74,1979,Rotating,Community,756,16,ACLS,4.109498346,1,0.1645,1
+714,Labor & Delivery,Ohio,13,58,989,Rotating,Teaching,416,18,CCRN,4.889878075,1,0.176,0
+715,Med-Surg,Florida,26,59,2317,Day,Community,329,13,CEN,4.565632723,1,0.167,1
+716,Pediatrics,Texas,8,57,1682,Day,Teaching,332,7,TNCC,4.128385437,0,0.172,0
+717,Labor & Delivery,North Carolina,8,86,1062,Night,Community,89,12,ACLS,4.275908255,0,0.1645,0
+718,ICU,Florida,26,80,1903,Day,Community,238,19,TNCC,3.626319517,0,0.172,1
+719,Labor & Delivery,Ohio,13,88,1199,Rotating,Private,213,2,CCRN,4.976863845,1,0.176,1
+720,Pediatrics,Illinois,13,53,1563,Rotating,Teaching,585,4,PALS,4.499610957,0,0.1605,0
+721,Labor & Delivery,California,4,54,1408,Night,Government,585,8,TNCC,3.928106103,0,0.172,0
+722,ICU,Florida,26,70,2083,Night,Private,53,5,ACLS,4.378712591,1,0.1645,1
+723,Pediatrics,Illinois,4,40,2438,Rotating,Government,884,1,CEN,3.664223549,1,0.167,0
+724,Pediatrics,Georgia,13,42,2375,Night,Community,339,12,BLS,4.948755003,1,0.16,1
+725,Labor & Delivery,Georgia,8,55,1584,Day,Private,482,4,TNCC,3.762177482,0,0.172,0
+726,Pediatrics,Florida,4,62,900,Day,Community,520,7,BLS,4.472045477,0,0.16,0
+727,Labor & Delivery,Ohio,13,50,2182,Night,Teaching,230,0,CCRN,3.868181694,1,0.176,0
+728,Med-Surg,Georgia,13,51,2203,Rotating,Teaching,297,19,TNCC,4.576342074,0,0.172,0
+729,Pediatrics,Illinois,8,49,1619,Night,Government,677,11,TNCC,4.665232051,1,0.172,0
+730,Labor & Delivery,North Carolina,26,71,2044,Rotating,Teaching,328,10,CEN,4.510129593,1,0.167,1
+731,Med-Surg,Texas,13,55,1619,Night,Government,926,6,PALS,4.42174919,1,0.1605,0
+732,Pediatrics,Illinois,4,47,1219,Night,Community,630,14,ACLS,4.838703641,0,0.1645,0
+733,Med-Surg,Georgia,8,77,923,Night,Private,912,10,ACLS,3.617940066,1,0.1645,0
+734,Pediatrics,Georgia,26,51,1221,Day,Teaching,303,15,ACLS,3.996372149,1,0.1645,0
+735,ICU,New York,26,63,2054,Day,Community,230,2,CCRN,3.872431219,1,0.176,0
+736,ICU,California,26,67,1886,Rotating,Private,879,19,PALS,4.982020943,1,0.1605,1
+737,Labor & Delivery,Ohio,13,47,2308,Night,Community,730,13,BLS,4.08408467,0,0.16,0
+738,ER,Illinois,26,67,2451,Day,Government,874,2,ACLS,4.598919049,0,0.1645,1
+739,ICU,Georgia,13,75,2397,Night,Community,558,0,BLS,4.527087746,1,0.16,1
+740,ER,Ohio,8,65,1567,Rotating,Government,810,14,PALS,3.818121856,1,0.1605,0
+741,Med-Surg,Florida,8,47,1282,Day,Government,749,0,CCRN,3.85849652,1,0.176,0
+742,Med-Surg,Florida,26,89,1318,Rotating,Teaching,615,16,PALS,3.921926845,1,0.1605,0
+743,ER,Illinois,8,67,954,Day,Government,375,1,CEN,4.116690917,1,0.167,0
+744,Labor & Delivery,New York,4,67,891,Night,Government,406,19,ACLS,3.851487598,1,0.1645,0
+745,Pediatrics,Georgia,4,76,1781,Rotating,Community,874,5,CCRN,3.529477224,1,0.176,1
+746,ER,Illinois,13,80,2349,Day,Government,699,7,CEN,4.819089585,0,0.167,1
+747,ER,Texas,26,75,1254,Day,Government,729,15,ACLS,4.948414747,1,0.1645,1
+748,ER,New York,13,66,1397,Night,Community,440,18,PALS,4.012355581,0,0.1605,1
+749,ER,Georgia,8,56,2468,Rotating,Private,664,0,PALS,4.007760319,1,0.1605,1
+750,ER,Georgia,26,48,1309,Rotating,Teaching,983,2,TNCC,3.510637719,1,0.172,0
+751,Labor & Delivery,Ohio,13,72,2006,Rotating,Community,134,2,TNCC,4.520376032,1,0.172,1
+752,ICU,Illinois,26,59,1185,Night,Government,366,4,PALS,4.738159844,0,0.1605,0
+753,Pediatrics,Georgia,26,52,2397,Day,Community,261,11,PALS,3.719912451,1,0.1605,0
+754,ICU,Ohio,13,67,1204,Day,Private,564,11,BLS,3.739499524,0,0.16,0
+755,ER,Georgia,26,87,1045,Rotating,Community,433,19,BLS,4.685124875,1,0.16,1
+756,ICU,California,8,68,1541,Day,Community,740,12,CEN,4.424436123,0,0.167,0
+757,Labor & Delivery,New York,4,52,2414,Rotating,Community,391,19,TNCC,3.567290836,1,0.172,0
+758,Med-Surg,Illinois,4,85,1460,Night,Community,864,8,TNCC,4.433820486,1,0.172,1
+759,ICU,California,26,74,1449,Night,Government,893,6,PALS,3.963376584,1,0.1605,0
+760,Pediatrics,Illinois,4,45,2294,Night,Community,87,3,PALS,4.053087733,1,0.1605,0
+761,Labor & Delivery,Texas,26,57,2246,Rotating,Private,560,18,CEN,4.654597127,0,0.167,0
+762,Med-Surg,Florida,13,44,1700,Day,Community,469,18,CCRN,4.716402789,0,0.176,0
+763,Labor & Delivery,North Carolina,8,86,864,Night,Community,800,5,CCRN,4.10053494,1,0.176,1
+764,ER,Ohio,4,64,1836,Rotating,Government,218,12,CCRN,4.920729404,1,0.176,1
+765,Med-Surg,Illinois,13,41,1012,Rotating,Government,958,10,TNCC,4.109694077,0,0.172,0
+766,Pediatrics,New York,8,49,1041,Night,Community,392,12,BLS,4.657754053,1,0.16,0
+767,Med-Surg,Illinois,4,69,1292,Night,Government,875,12,CCRN,4.225815897,1,0.176,0
+768,Pediatrics,Illinois,4,89,2036,Night,Government,355,19,ACLS,4.84629849,0,0.1645,1
+769,ER,Illinois,8,84,1137,Day,Community,591,14,CEN,4.861641865,0,0.167,1
+770,Pediatrics,North Carolina,13,44,972,Day,Government,751,12,CCRN,3.631125212,0,0.176,0
+771,Labor & Delivery,Georgia,13,72,1471,Rotating,Teaching,918,10,ACLS,4.904739997,1,0.1645,1
+772,ICU,Illinois,4,40,963,Night,Teaching,586,18,CCRN,4.738302262,1,0.176,0
+773,Labor & Delivery,Georgia,8,57,1264,Night,Teaching,161,7,BLS,4.686966071,1,0.16,0
+774,Labor & Delivery,New York,13,71,1794,Day,Government,460,19,BLS,3.80136701,1,0.16,1
+775,Med-Surg,New York,8,86,1296,Night,Teaching,996,7,CCRN,4.707678813,0,0.176,1
+776,ER,Illinois,8,88,1499,Rotating,Private,255,9,ACLS,4.775199102,1,0.1645,1
+777,ICU,Georgia,4,50,1194,Night,Teaching,234,15,CEN,3.933725502,1,0.167,0
+778,Pediatrics,Florida,8,60,1502,Day,Private,431,18,ACLS,4.928390118,0,0.1645,0
+779,Med-Surg,Illinois,8,65,1107,Rotating,Government,545,10,CEN,3.57479022,1,0.167,0
+780,ER,Ohio,26,64,982,Rotating,Teaching,428,12,CCRN,3.72486388,1,0.176,0
+781,ICU,Ohio,8,61,1428,Night,Private,96,8,CEN,4.306371707,1,0.167,0
+782,Labor & Delivery,New York,13,66,1309,Rotating,Government,935,19,PALS,4.363688707,1,0.1605,0
+783,ER,North Carolina,4,88,1345,Night,Teaching,789,18,TNCC,4.467725125,0,0.172,1
+784,ER,Ohio,4,52,2387,Night,Community,600,15,TNCC,3.525453694,0,0.172,0
+785,ER,Ohio,8,72,1423,Day,Teaching,577,6,BLS,4.940550162,1,0.16,0
+786,Labor & Delivery,Texas,8,73,1393,Rotating,Teaching,553,18,PALS,3.566882139,0,0.1605,0
+787,Pediatrics,Illinois,13,80,1543,Night,Teaching,71,11,TNCC,3.714592929,1,0.172,0
+788,Med-Surg,Illinois,26,74,2050,Night,Community,262,14,CCRN,3.521021776,1,0.176,1
+789,Pediatrics,Illinois,4,40,2259,Night,Private,359,13,CEN,4.35028765,1,0.167,0
+790,ICU,Illinois,26,60,2245,Rotating,Private,710,10,CEN,4.898400326,1,0.167,1
+791,Med-Surg,California,13,87,1353,Rotating,Community,802,9,ACLS,4.498920749,1,0.1645,1
+792,ICU,Illinois,4,45,820,Rotating,Teaching,321,10,ACLS,4.733986203,1,0.1645,0
+793,Labor & Delivery,North Carolina,13,67,1353,Night,Teaching,620,5,CEN,3.519921805,1,0.167,0
+794,Pediatrics,Georgia,8,56,1196,Rotating,Teaching,848,1,CCRN,4.313022948,0,0.176,0
+795,ER,New York,13,44,1424,Night,Private,987,10,CEN,4.189344466,0,0.167,0
+796,Med-Surg,Georgia,8,70,904,Rotating,Private,251,18,ACLS,4.248451916,1,0.1645,0
+797,ER,North Carolina,26,44,991,Rotating,Community,81,5,TNCC,3.608319778,0,0.172,0
+798,ICU,New York,4,77,816,Night,Government,492,13,BLS,4.526653042,0,0.16,1
+799,ER,California,4,42,1943,Rotating,Community,211,19,ACLS,4.254830622,0,0.1645,0
+800,ER,Illinois,26,62,1192,Night,Private,816,5,CCRN,4.647723275,1,0.176,0
+801,Labor & Delivery,Florida,8,76,1224,Rotating,Teaching,303,16,TNCC,4.227935951,1,0.172,1
+802,Labor & Delivery,Georgia,4,76,928,Rotating,Teaching,570,9,TNCC,3.724072454,0,0.172,0
+803,Pediatrics,Illinois,13,49,1953,Rotating,Teaching,700,0,TNCC,4.472385431,1,0.172,1
+804,ICU,New York,8,49,1371,Rotating,Teaching,529,2,PALS,3.758579543,1,0.1605,0
+805,Labor & Delivery,Georgia,4,58,2383,Day,Government,59,7,PALS,4.808591845,0,0.1605,1
+806,Labor & Delivery,Texas,13,56,828,Night,Community,775,7,TNCC,4.419674359,1,0.172,0
+807,Pediatrics,Ohio,13,60,1920,Day,Community,554,19,CCRN,3.735805825,1,0.176,0
+808,Med-Surg,Texas,4,53,1833,Rotating,Private,834,14,CEN,4.943507086,1,0.167,1
+809,Pediatrics,Florida,26,48,1041,Rotating,Community,885,6,CCRN,4.277548195,1,0.176,0
+810,ER,Illinois,26,85,1031,Night,Government,609,10,PALS,3.609347678,0,0.1605,0
+811,ER,California,4,40,1588,Night,Government,485,6,ACLS,4.440249357,1,0.1645,0
+812,Labor & Delivery,Illinois,13,84,2107,Night,Government,160,3,PALS,3.879798361,0,0.1605,1
+813,Labor & Delivery,Florida,26,52,1514,Night,Teaching,202,11,CEN,4.705540178,1,0.167,0
+814,Pediatrics,Florida,26,43,1558,Rotating,Private,684,5,BLS,4.72673311,1,0.16,0
+815,Pediatrics,Ohio,26,40,1601,Night,Government,966,13,PALS,4.968421034,1,0.1605,0
+816,ICU,Florida,8,88,1575,Day,Community,918,11,CCRN,4.252804297,0,0.176,1
+817,ER,Texas,26,79,1525,Night,Community,151,10,CCRN,4.18243532,1,0.176,0
+818,Pediatrics,Ohio,4,71,999,Night,Community,802,18,TNCC,4.630213408,1,0.172,1
+819,Med-Surg,Illinois,4,73,1744,Day,Government,882,4,TNCC,3.698705985,1,0.172,1
+820,ICU,Georgia,8,67,878,Day,Government,240,13,TNCC,4.320373271,1,0.172,1
+821,Pediatrics,Illinois,8,70,1755,Day,Community,778,15,BLS,4.3193714,1,0.16,1
+822,Labor & Delivery,California,4,47,1655,Day,Government,612,12,CEN,3.634209684,1,0.167,0
+823,Pediatrics,Florida,8,78,1996,Night,Community,853,19,ACLS,4.126976128,1,0.1645,1
+824,Labor & Delivery,Florida,26,65,1266,Day,Teaching,130,3,CCRN,4.779927198,1,0.176,1
+825,Labor & Delivery,New York,13,73,1380,Rotating,Government,538,10,CCRN,4.784230433,1,0.176,1
+826,ER,Ohio,13,42,2239,Night,Teaching,944,16,CEN,3.648856497,1,0.167,0
+827,ER,New York,13,89,1739,Rotating,Teaching,137,6,BLS,3.636081324,0,0.16,1
+828,Pediatrics,Ohio,4,51,1248,Night,Government,243,13,TNCC,3.894043216,1,0.172,0
+829,Pediatrics,Texas,8,40,886,Night,Community,153,10,CEN,4.812149094,1,0.167,0
+830,Med-Surg,Ohio,13,83,900,Rotating,Private,832,8,ACLS,3.693353878,0,0.1645,0
+831,ICU,Illinois,26,44,1831,Day,Teaching,145,12,TNCC,4.579995204,1,0.172,1
+832,ICU,California,26,69,1644,Day,Government,472,17,ACLS,3.651748429,1,0.1645,1
+833,Pediatrics,Georgia,26,69,2023,Rotating,Teaching,940,10,PALS,4.434706781,1,0.1605,1
+834,ER,Ohio,8,56,2328,Day,Community,247,14,ACLS,4.034100949,1,0.1645,0
+835,Med-Surg,Ohio,13,87,886,Night,Government,50,18,TNCC,4.683370944,0,0.172,1
+836,ICU,Ohio,26,86,842,Night,Private,456,0,PALS,3.850535673,0,0.1605,0
+837,Pediatrics,California,8,62,2208,Night,Government,427,3,TNCC,4.458802744,1,0.172,1
+838,ER,Florida,26,54,2444,Day,Teaching,216,13,CCRN,3.853523802,0,0.176,0
+839,ER,California,13,76,2258,Day,Government,558,13,TNCC,4.570490425,0,0.172,1
+840,ER,North Carolina,13,60,1207,Rotating,Government,687,2,PALS,4.810517052,1,0.1605,0
+841,Labor & Delivery,North Carolina,13,53,2306,Night,Teaching,362,16,ACLS,3.690202699,1,0.1645,0
+842,ER,North Carolina,13,41,1463,Rotating,Private,642,2,CCRN,4.799893533,1,0.176,0
+843,Pediatrics,Florida,13,50,1840,Day,Community,467,15,BLS,4.390362882,1,0.16,1
+844,Med-Surg,North Carolina,26,78,2468,Rotating,Government,812,13,BLS,3.690665736,0,0.16,1
+845,Pediatrics,Georgia,13,77,947,Day,Private,730,19,BLS,4.141312783,0,0.16,0
+846,ER,Illinois,26,73,1076,Night,Community,526,12,BLS,3.74129044,1,0.16,0
+847,Med-Surg,California,13,77,1031,Night,Teaching,122,14,CEN,4.550521833,1,0.167,1
+848,ICU,Florida,26,89,1165,Day,Private,190,13,BLS,4.638302202,0,0.16,1
+849,ICU,Illinois,13,73,2051,Day,Private,631,18,PALS,3.65869478,1,0.1605,1
+850,Pediatrics,Illinois,26,57,2474,Day,Government,311,5,BLS,4.259209779,0,0.16,0
+851,Med-Surg,Florida,13,69,1235,Night,Teaching,389,9,TNCC,4.721937584,1,0.172,1
+852,Pediatrics,North Carolina,8,54,1198,Day,Government,357,14,BLS,4.904244562,0,0.16,0
+853,Med-Surg,Florida,26,66,2034,Night,Teaching,294,19,ACLS,4.2702768,0,0.1645,1
+854,Med-Surg,Texas,8,73,2214,Rotating,Community,564,5,PALS,4.925418835,0,0.1605,1
+855,Pediatrics,Illinois,26,77,1298,Night,Government,386,9,PALS,4.303533456,1,0.1605,0
+856,Med-Surg,Florida,26,72,1339,Rotating,Teaching,624,6,CCRN,4.091285742,1,0.176,0
+857,ER,Illinois,26,63,1362,Night,Teaching,610,16,CEN,4.772304693,1,0.167,1
+858,Med-Surg,North Carolina,4,54,2314,Night,Private,125,17,TNCC,4.239474066,1,0.172,0
+859,Med-Surg,California,13,69,1241,Day,Government,929,16,PALS,4.207853766,1,0.1605,0
+860,Pediatrics,Georgia,8,81,2084,Night,Government,224,8,ACLS,4.235468734,0,0.1645,1
+861,ICU,New York,8,56,1572,Day,Community,158,9,BLS,4.770177503,1,0.16,0
+862,Labor & Delivery,North Carolina,26,44,1149,Day,Teaching,232,9,PALS,4.747912313,1,0.1605,0
+863,Med-Surg,New York,8,68,2175,Day,Private,241,6,ACLS,4.105279989,1,0.1645,0
+864,Labor & Delivery,Ohio,8,43,1319,Night,Teaching,114,15,BLS,3.99994979,0,0.16,0
+865,Med-Surg,Florida,8,49,2143,Day,Teaching,898,17,CEN,4.237892036,1,0.167,0
+866,Pediatrics,Florida,8,56,937,Rotating,Teaching,523,5,PALS,4.359158765,0,0.1605,0
+867,Pediatrics,North Carolina,4,49,2373,Rotating,Government,832,19,PALS,3.857505816,1,0.1605,0
+868,Med-Surg,Illinois,26,56,2446,Night,Teaching,149,0,ACLS,4.690932627,0,0.1645,1
+869,Pediatrics,North Carolina,8,59,1791,Day,Community,593,0,CCRN,4.229724149,1,0.176,1
+870,Pediatrics,Ohio,4,63,1167,Rotating,Private,913,11,TNCC,4.001068323,1,0.172,0
+871,Med-Surg,North Carolina,4,44,2043,Night,Private,177,1,CEN,3.660231489,1,0.167,0
+872,ICU,Florida,26,73,2160,Night,Teaching,501,3,TNCC,3.858267741,1,0.172,1
+873,Med-Surg,North Carolina,13,45,2046,Night,Private,963,16,PALS,4.923921758,1,0.1605,1
+874,ICU,Illinois,13,41,2471,Night,Teaching,418,3,TNCC,3.95764953,1,0.172,1
+875,Pediatrics,Florida,13,52,1159,Night,Government,900,10,BLS,3.753288934,1,0.16,0
+876,ICU,Illinois,8,82,1720,Day,Private,92,3,CEN,4.191009187,1,0.167,0
+877,Pediatrics,North Carolina,26,82,1128,Day,Government,933,0,TNCC,3.960631615,1,0.172,0
+878,ICU,Florida,13,87,1761,Day,Government,468,6,BLS,3.552738875,0,0.16,1
+879,ICU,Texas,8,50,1262,Day,Community,537,17,ACLS,3.984717826,1,0.1645,0
+880,Med-Surg,Georgia,26,86,1745,Night,Community,127,8,TNCC,4.316162936,1,0.172,1
+881,ICU,Illinois,8,62,1762,Night,Private,875,2,CEN,4.327568558,1,0.167,0
+882,Pediatrics,Georgia,13,55,2384,Rotating,Teaching,850,7,BLS,4.034838382,1,0.16,1
+883,Med-Surg,Texas,13,70,2205,Rotating,Teaching,319,18,TNCC,4.170954134,1,0.172,1
+884,ICU,Texas,4,50,1635,Day,Teaching,723,3,ACLS,4.948276877,0,0.1645,0
+885,Med-Surg,Texas,4,55,2413,Night,Teaching,750,17,TNCC,4.066022716,0,0.172,0
+886,Labor & Delivery,Texas,26,47,2440,Rotating,Community,808,19,BLS,3.88734022,0,0.16,0
+887,Med-Surg,California,8,43,968,Rotating,Teaching,949,10,TNCC,3.865200566,1,0.172,0
+888,Labor & Delivery,Georgia,8,79,1016,Rotating,Teaching,777,13,CEN,4.186646919,1,0.167,0
+889,Labor & Delivery,North Carolina,13,43,1177,Rotating,Government,364,17,PALS,4.639280223,1,0.1605,0
+890,Med-Surg,Ohio,13,64,918,Day,Teaching,974,15,BLS,3.808982276,1,0.16,0
+891,Pediatrics,North Carolina,26,42,989,Night,Teaching,900,2,BLS,4.563944191,0,0.16,0
+892,Pediatrics,North Carolina,4,71,1566,Day,Community,951,14,BLS,3.531724735,1,0.16,0
+893,Pediatrics,Georgia,13,42,1169,Rotating,Private,938,3,BLS,4.128399467,1,0.16,0
+894,ER,North Carolina,8,66,948,Rotating,Government,994,4,TNCC,4.663797598,1,0.172,1
+895,Labor & Delivery,New York,13,68,2499,Night,Government,217,16,CEN,4.008099434,1,0.167,0
+896,Med-Surg,California,4,71,1451,Night,Private,388,6,ACLS,4.345605652,1,0.1645,1
+897,Pediatrics,North Carolina,8,89,2311,Day,Government,242,15,CEN,3.807468849,1,0.167,1
+898,Pediatrics,Florida,4,58,1569,Night,Teaching,502,13,BLS,4.612993087,1,0.16,0
+899,Med-Surg,North Carolina,26,60,1173,Day,Teaching,332,15,CCRN,3.578418655,0,0.176,0
+900,Labor & Delivery,Florida,26,44,1580,Day,Private,385,6,TNCC,4.778813967,0,0.172,0
+901,Med-Surg,Ohio,4,57,959,Rotating,Community,439,8,CCRN,3.79729458,1,0.176,0
+902,ER,New York,8,67,1150,Day,Community,574,3,TNCC,4.811597048,1,0.172,1
+903,ER,New York,4,81,2111,Rotating,Government,289,10,BLS,4.028793862,1,0.16,1
+904,Med-Surg,New York,13,61,2111,Day,Community,881,1,TNCC,4.584025362,1,0.172,1
+905,Labor & Delivery,Texas,13,60,1691,Day,Community,532,11,BLS,3.978837947,1,0.16,0
+906,Pediatrics,California,4,45,2049,Night,Community,708,11,CEN,4.858867507,0,0.167,1
+907,ER,North Carolina,13,40,1322,Night,Community,765,3,PALS,3.689955688,1,0.1605,0
+908,ER,Florida,4,44,1321,Rotating,Community,641,17,TNCC,3.767779684,1,0.172,0
+909,Labor & Delivery,California,13,80,1582,Night,Community,940,6,BLS,4.239545188,0,0.16,0
+910,ER,California,4,51,1072,Day,Community,604,0,CCRN,3.622907659,1,0.176,0
+911,ER,California,13,65,1735,Rotating,Government,507,12,BLS,3.793970277,1,0.16,1
+912,Labor & Delivery,New York,8,85,2225,Rotating,Teaching,138,5,CCRN,4.915649573,1,0.176,1
+913,Med-Surg,Ohio,8,73,982,Rotating,Community,709,5,TNCC,4.964734492,1,0.172,1
+914,Pediatrics,Ohio,13,88,2488,Day,Teaching,144,11,ACLS,4.064388994,1,0.1645,1
+915,Pediatrics,New York,4,53,1287,Night,Private,501,7,CCRN,4.884929032,1,0.176,0
+916,ER,Florida,13,65,1645,Rotating,Teaching,477,18,BLS,4.317237014,1,0.16,0
+917,Pediatrics,Florida,26,84,923,Day,Private,200,4,TNCC,3.904613699,1,0.172,0
+918,Med-Surg,Florida,26,66,1784,Night,Government,563,17,BLS,4.553598082,0,0.16,1
+919,ER,North Carolina,4,48,2449,Night,Teaching,425,4,ACLS,4.48835271,1,0.1645,1
+920,Pediatrics,Ohio,13,65,1589,Rotating,Private,71,9,PALS,4.983687979,0,0.1605,1
+921,ICU,North Carolina,13,86,1213,Day,Teaching,932,0,ACLS,3.897570931,0,0.1645,0
+922,ICU,Ohio,8,61,1995,Night,Government,362,9,CEN,4.508089254,1,0.167,1
+923,ICU,California,4,86,2111,Day,Teaching,889,4,TNCC,3.578035633,0,0.172,1
+924,ICU,New York,26,69,2258,Night,Private,568,11,ACLS,3.670469058,1,0.1645,0
+925,ICU,Texas,26,82,1485,Rotating,Community,255,6,PALS,3.505877562,0,0.1605,0
+926,ER,California,4,87,912,Rotating,Community,424,8,BLS,4.999191022,1,0.16,1
+927,Labor & Delivery,Illinois,26,56,1687,Night,Community,500,11,TNCC,4.703410546,0,0.172,0
+928,Labor & Delivery,North Carolina,4,65,921,Day,Government,675,0,CCRN,4.680084522,0,0.176,0
+929,ER,Ohio,26,75,2367,Night,Community,833,10,ACLS,4.264589113,0,0.1645,1
+930,ER,California,26,40,2045,Day,Government,644,14,PALS,3.950100624,1,0.1605,0
+931,Med-Surg,New York,4,47,2454,Night,Community,228,1,ACLS,3.726896427,1,0.1645,0
+932,Labor & Delivery,Illinois,4,88,838,Rotating,Government,259,19,CEN,3.927012108,0,0.167,0
+933,ICU,Georgia,26,74,1296,Day,Government,549,6,TNCC,4.063956833,1,0.172,1
+934,ER,North Carolina,26,54,1579,Rotating,Teaching,513,11,BLS,4.634465145,1,0.16,0
+935,ICU,California,8,86,2056,Day,Community,889,17,PALS,4.309492683,1,0.1605,1
+936,Labor & Delivery,New York,13,61,1742,Night,Teaching,173,2,ACLS,3.61622544,1,0.1645,0
+937,Pediatrics,New York,4,53,2353,Rotating,Private,162,6,TNCC,3.527043513,1,0.172,0
+938,Pediatrics,Ohio,4,65,948,Rotating,Community,61,10,ACLS,3.653498269,0,0.1645,0
+939,ER,Texas,13,67,2220,Day,Community,175,17,TNCC,4.115748071,1,0.172,1
+940,Med-Surg,California,8,62,1821,Day,Community,614,11,CEN,4.899789376,1,0.167,1
+941,ICU,New York,26,53,1460,Day,Community,380,5,ACLS,4.456103722,1,0.1645,0
+942,ER,North Carolina,26,63,2461,Rotating,Teaching,950,4,CEN,4.70273885,0,0.167,1
+943,Med-Surg,Florida,8,41,1101,Night,Teaching,332,0,CCRN,4.199561892,0,0.176,0
+944,ICU,New York,8,84,2183,Day,Government,189,11,CCRN,4.042499125,1,0.176,1
+945,Labor & Delivery,Texas,13,65,1037,Night,Teaching,450,10,PALS,3.662600559,1,0.1605,0
+946,Pediatrics,New York,13,53,1446,Day,Government,951,3,CEN,4.813899533,1,0.167,0
+947,Med-Surg,Ohio,26,46,1462,Night,Private,146,17,TNCC,4.674740044,1,0.172,0
+948,ICU,Georgia,8,42,1035,Day,Teaching,566,3,PALS,3.752177146,0,0.1605,0
+949,ER,California,8,86,1002,Night,Government,618,16,ACLS,4.268390846,1,0.1645,1
+950,ICU,Ohio,26,62,1055,Rotating,Community,973,1,ACLS,4.231062212,1,0.1645,1
+951,ER,California,26,85,1397,Day,Private,895,1,TNCC,4.437637329,1,0.172,1
+952,Pediatrics,Illinois,26,82,1461,Day,Government,118,11,BLS,4.919280341,0,0.16,1
+953,Pediatrics,California,26,86,1034,Rotating,Private,167,5,BLS,4.369657163,1,0.16,0
+954,ICU,Illinois,26,84,2168,Day,Community,937,9,ACLS,4.3103259,1,0.1645,1
+955,ICU,Ohio,13,57,1333,Day,Community,108,15,TNCC,3.575484399,0,0.172,0
+956,ER,Florida,26,77,1659,Rotating,Government,82,13,BLS,3.594361214,1,0.16,0
+957,ER,North Carolina,8,74,2289,Rotating,Government,367,6,CEN,3.781020187,1,0.167,1
+958,Med-Surg,Texas,4,54,1569,Night,Community,99,18,ACLS,3.548706158,0,0.1645,0
+959,Med-Surg,Florida,13,64,1340,Rotating,Government,929,16,CCRN,4.615029343,1,0.176,0
+960,Med-Surg,North Carolina,8,76,1012,Rotating,Community,538,8,CEN,4.584995456,1,0.167,1
+961,ICU,Illinois,4,67,1262,Day,Teaching,68,12,TNCC,3.704084352,1,0.172,0
+962,Med-Surg,New York,13,49,1235,Rotating,Government,775,4,CCRN,4.754118351,1,0.176,0
+963,ICU,New York,26,78,1082,Day,Private,246,4,CEN,3.732179052,1,0.167,0
+964,Pediatrics,Florida,13,56,2385,Rotating,Community,940,9,BLS,3.95176338,0,0.16,0
+965,Labor & Delivery,New York,26,78,2430,Rotating,Teaching,499,9,BLS,3.873465349,1,0.16,1
+966,Pediatrics,Illinois,26,61,2286,Night,Government,608,6,CCRN,4.058460648,1,0.176,0
+967,ICU,Ohio,26,65,2230,Rotating,Community,728,14,PALS,3.881995649,1,0.1605,1
+968,ICU,Texas,4,83,887,Rotating,Teaching,501,6,ACLS,4.23342639,1,0.1645,0
+969,Labor & Delivery,Georgia,13,64,1867,Day,Government,338,14,CCRN,4.111111822,0,0.176,1
+970,ER,California,26,56,1260,Day,Community,190,2,TNCC,4.979854236,1,0.172,0
+971,ER,Illinois,8,52,1077,Night,Community,133,18,ACLS,3.583889525,1,0.1645,0
+972,ER,North Carolina,13,59,1220,Rotating,Community,743,9,CEN,3.713272065,0,0.167,0
+973,Med-Surg,Georgia,8,64,2176,Day,Government,440,14,TNCC,3.579238841,1,0.172,0
+974,ER,Illinois,4,43,1495,Rotating,Teaching,640,2,TNCC,4.438761792,1,0.172,0
+975,Med-Surg,California,4,49,1314,Night,Community,264,5,BLS,3.581763916,1,0.16,0
+976,Med-Surg,California,13,42,1502,Day,Teaching,575,11,CEN,4.754659606,0,0.167,0
+977,ER,Texas,4,80,2453,Day,Teaching,264,14,BLS,4.267907946,1,0.16,1
+978,ER,Texas,4,84,818,Night,Private,452,5,BLS,4.290511437,0,0.16,1
+979,Labor & Delivery,Texas,13,57,822,Rotating,Teaching,177,12,PALS,4.342391762,0,0.1605,0
+980,Labor & Delivery,New York,8,86,1212,Day,Teaching,871,18,BLS,3.756220559,1,0.16,0
+981,Med-Surg,North Carolina,26,75,1853,Day,Teaching,526,2,ACLS,3.796535455,0,0.1645,1
+982,Labor & Delivery,North Carolina,13,86,907,Night,Teaching,809,7,TNCC,3.978225984,0,0.172,0
+983,Med-Surg,Illinois,13,61,2190,Night,Teaching,453,7,BLS,4.390244624,0,0.16,1
+984,ICU,Ohio,26,73,2104,Night,Government,78,19,CCRN,3.815176664,0,0.176,1
+985,Med-Surg,California,8,86,1951,Rotating,Private,841,14,ACLS,3.674497591,0,0.1645,1
+986,Med-Surg,Illinois,26,47,2052,Rotating,Community,387,3,CEN,4.95517533,1,0.167,1
+987,Labor & Delivery,Georgia,26,79,1934,Rotating,Private,880,18,TNCC,3.532972722,0,0.172,1
+988,ICU,Illinois,8,88,935,Night,Private,763,2,CCRN,4.704046108,0,0.176,1
+989,Pediatrics,North Carolina,8,83,1161,Day,Community,410,12,CCRN,4.682052724,0,0.176,1
+990,Pediatrics,Texas,26,58,2009,Rotating,Teaching,618,7,CEN,3.945821171,1,0.167,0
+991,Pediatrics,Texas,26,81,2479,Night,Community,441,15,CCRN,3.703439924,1,0.176,1
+992,ICU,Illinois,13,80,2407,Rotating,Teaching,267,12,ACLS,3.71844297,1,0.1645,1
+993,ER,North Carolina,8,76,928,Day,Community,623,2,CEN,4.546147426,1,0.167,1
+994,ICU,North Carolina,4,45,2084,Day,Government,718,15,CCRN,4.464209887,1,0.176,1
+995,Labor & Delivery,North Carolina,8,65,1314,Night,Private,251,8,CEN,4.674118511,1,0.167,1
+996,Med-Surg,Texas,26,73,1248,Day,Teaching,66,13,CEN,4.906221759,0,0.167,1
+997,Med-Surg,North Carolina,26,84,1927,Night,Private,371,12,BLS,4.537891045,1,0.16,1
+998,Labor & Delivery,New York,26,45,2306,Night,Teaching,567,6,BLS,3.733777305,1,0.16,0
+999,Labor & Delivery,California,26,76,2047,Night,Community,619,14,BLS,3.865163925,1,0.16,1
+1000,Med-Surg,Georgia,4,72,1673,Night,Community,374,6,CCRN,4.763290596,0,0.176,1
+1001,ER,North Carolina,8,61,2314,Day,Community,461,5,TNCC,3.813959114,1,0.172,0
+1002,ER,Illinois,4,60,1272,Day,Government,367,1,ACLS,3.608783475,0,0.1645,0
+1003,ER,California,4,45,1833,Day,Community,730,8,CCRN,4.554920081,0,0.176,1
+1004,Labor & Delivery,New York,26,45,2228,Day,Community,131,16,BLS,4.103789533,1,0.16,1
+1005,Med-Surg,Georgia,4,87,1101,Night,Government,523,4,CEN,4.880060079,1,0.167,1
+1006,Med-Surg,Texas,26,43,1030,Night,Private,517,11,CCRN,4.475382607,1,0.176,0
+1007,Med-Surg,Florida,26,69,1722,Day,Private,474,0,CEN,3.635628467,1,0.167,0
+1008,ICU,New York,26,50,1889,Rotating,Teaching,994,9,CEN,4.921784851,0,0.167,0
+1009,ICU,Florida,4,69,1736,Rotating,Private,780,10,CEN,3.887835895,0,0.167,1
+1010,Pediatrics,California,26,70,911,Rotating,Teaching,738,15,PALS,4.005818736,0,0.1605,0
+1011,ICU,Illinois,4,63,1836,Day,Teaching,253,13,TNCC,4.103390621,1,0.172,0
+1012,ER,Georgia,8,48,2216,Night,Private,632,7,ACLS,3.576836445,0,0.1645,0
+1013,ER,Texas,26,42,1299,Night,Private,436,16,ACLS,4.244773133,0,0.1645,0
+1014,ER,Georgia,13,70,1731,Rotating,Government,827,17,BLS,3.684977737,1,0.16,0
+1015,ER,New York,13,79,1397,Rotating,Teaching,147,11,PALS,4.10145549,0,0.1605,1
+1016,Pediatrics,Texas,13,76,1033,Night,Private,394,16,CCRN,4.026064682,1,0.176,0
+1017,ER,Florida,13,75,1401,Rotating,Private,852,13,CCRN,4.659260125,1,0.176,1
+1018,Labor & Delivery,Florida,13,63,1113,Rotating,Government,257,15,ACLS,4.704755767,1,0.1645,0
+1019,Labor & Delivery,Ohio,4,70,1365,Night,Private,563,13,TNCC,3.730119324,1,0.172,0
+1020,Labor & Delivery,Georgia,8,45,1835,Rotating,Community,685,8,CEN,4.049826781,1,0.167,0
+1021,ICU,North Carolina,4,41,1008,Rotating,Community,841,3,BLS,4.060029742,0,0.16,0
+1022,Med-Surg,Illinois,26,59,1837,Day,Teaching,635,10,TNCC,3.727115666,1,0.172,0
+1023,Pediatrics,North Carolina,8,67,2456,Rotating,Government,215,5,ACLS,4.697680258,1,0.1645,1
+1024,Labor & Delivery,Florida,8,50,2241,Day,Private,71,14,PALS,4.560842493,0,0.1605,0
+1025,Labor & Delivery,Illinois,8,43,2260,Night,Teaching,203,4,BLS,3.785572679,0,0.16,0
+1026,ER,Ohio,8,54,2200,Day,Private,988,10,ACLS,4.050082863,1,0.1645,0
+1027,Labor & Delivery,New York,13,45,1843,Night,Community,488,17,CCRN,3.658707537,1,0.176,0
+1028,ER,Ohio,26,88,1386,Day,Private,344,12,BLS,4.442309896,1,0.16,1
+1029,ER,Illinois,8,69,1814,Day,Private,268,10,ACLS,3.682057887,1,0.1645,0
+1030,Med-Surg,Florida,8,77,1893,Day,Private,718,13,CCRN,4.978901253,0,0.176,1
+1031,ICU,California,13,41,2034,Rotating,Community,544,17,CCRN,4.671023112,1,0.176,1
+1032,ER,Illinois,4,54,1924,Rotating,Community,279,18,CEN,4.085357824,1,0.167,0
+1033,ER,Texas,4,50,1497,Rotating,Government,69,14,PALS,4.367845898,0,0.1605,0
+1034,Med-Surg,North Carolina,4,47,931,Rotating,Community,602,8,CEN,4.867012724,1,0.167,0
+1035,ER,California,26,65,2446,Rotating,Teaching,999,7,ACLS,4.331148921,1,0.1645,1
+1036,Pediatrics,Georgia,4,84,2204,Day,Private,197,19,TNCC,3.76174773,1,0.172,1
+1037,ICU,Illinois,8,83,1955,Rotating,Community,157,0,CEN,4.068055033,0,0.167,1
+1038,Pediatrics,Texas,13,44,1843,Night,Teaching,452,3,TNCC,4.764717298,1,0.172,1
+1039,Labor & Delivery,North Carolina,13,45,1335,Day,Community,645,13,CCRN,4.466319524,1,0.176,0
+1040,ICU,Georgia,4,65,1813,Day,Private,532,1,ACLS,4.476086577,1,0.1645,1
+1041,Labor & Delivery,Ohio,13,43,1026,Night,Teaching,416,15,PALS,4.800232229,1,0.1605,0
+1042,ER,California,8,58,1977,Rotating,Community,883,2,TNCC,4.840959586,0,0.172,0
+1043,Med-Surg,Illinois,4,59,2292,Night,Community,463,7,ACLS,4.879688858,1,0.1645,1
+1044,Pediatrics,New York,8,72,1621,Day,Teaching,358,5,TNCC,3.64227379,1,0.172,0
+1045,Labor & Delivery,Ohio,26,59,1670,Day,Government,851,15,CEN,4.316189003,0,0.167,1
+1046,ER,Texas,8,88,1204,Day,Teaching,967,15,ACLS,4.610764282,1,0.1645,1
+1047,Pediatrics,New York,8,51,1001,Night,Teaching,884,6,CEN,4.635390268,1,0.167,0
+1048,Pediatrics,Florida,8,86,837,Rotating,Teaching,183,12,BLS,4.410074303,1,0.16,0
+1049,Labor & Delivery,Ohio,8,40,1741,Day,Teaching,768,12,ACLS,3.750181003,0,0.1645,0
+1050,ER,North Carolina,26,65,987,Rotating,Community,332,4,TNCC,4.696130831,1,0.172,1
+1051,Med-Surg,Ohio,4,53,1880,Day,Teaching,827,19,BLS,4.580167,1,0.16,1
+1052,Labor & Delivery,North Carolina,8,77,1740,Rotating,Teaching,122,17,CEN,3.629203657,1,0.167,1
+1053,Pediatrics,Illinois,4,76,1843,Night,Private,530,14,CEN,4.195714737,1,0.167,1
+1054,Pediatrics,Illinois,13,50,1072,Day,Community,401,17,TNCC,3.760966099,1,0.172,0
+1055,ICU,Texas,8,75,1942,Day,Private,609,1,BLS,4.006215569,0,0.16,1
+1056,ER,Ohio,8,52,1382,Day,Community,375,9,CCRN,3.527121638,1,0.176,0
+1057,ICU,Illinois,13,82,1315,Night,Government,794,12,PALS,4.100494803,1,0.1605,0
+1058,Med-Surg,Florida,4,42,2044,Night,Government,492,17,TNCC,4.324815382,1,0.172,0
+1059,Labor & Delivery,North Carolina,26,72,1325,Rotating,Community,149,14,CEN,4.429373889,0,0.167,1
+1060,Pediatrics,Georgia,8,45,2338,Night,Government,108,11,ACLS,4.495235518,1,0.1645,1
+1061,ER,Georgia,13,89,1135,Day,Government,557,14,BLS,4.75443697,1,0.16,1
+1062,Pediatrics,Georgia,13,49,1497,Rotating,Community,307,12,CCRN,3.823194361,1,0.176,0
+1063,ICU,Illinois,8,44,1878,Night,Teaching,462,17,PALS,3.680722734,0,0.1605,0
+1064,ICU,Ohio,4,62,1299,Rotating,Private,501,14,ACLS,4.777305758,0,0.1645,1
+1065,Labor & Delivery,Georgia,4,49,1699,Rotating,Community,114,10,BLS,3.734919222,1,0.16,0
+1066,ER,California,8,83,1565,Rotating,Community,644,18,CCRN,4.962140122,0,0.176,1
+1067,ER,New York,13,41,1335,Day,Community,203,2,TNCC,4.763807344,1,0.172,0
+1068,Labor & Delivery,Ohio,8,52,961,Day,Private,315,6,CCRN,4.251314909,0,0.176,0
+1069,ICU,North Carolina,26,79,2493,Night,Community,870,13,TNCC,4.972132137,1,0.172,1
+1070,ICU,Florida,26,41,1393,Day,Private,128,13,BLS,3.646065094,1,0.16,0
+1071,ICU,Ohio,4,59,958,Rotating,Private,364,12,CCRN,3.954598642,1,0.176,0
+1072,Pediatrics,Florida,26,40,2011,Rotating,Government,711,11,PALS,4.457336623,1,0.1605,0
+1073,Med-Surg,Ohio,13,76,859,Day,Teaching,996,8,CCRN,4.025010303,1,0.176,0
+1074,ICU,Georgia,26,48,1714,Rotating,Government,609,0,BLS,4.892558828,0,0.16,0
+1075,Med-Surg,New York,8,56,2142,Day,Community,966,18,ACLS,3.598439132,0,0.1645,0
+1076,Med-Surg,New York,13,48,1010,Rotating,Community,940,10,ACLS,4.324117748,1,0.1645,0
+1077,ER,Florida,4,50,1205,Night,Private,297,18,CCRN,4.386299401,1,0.176,0
+1078,Labor & Delivery,Ohio,4,54,1463,Night,Government,839,17,CCRN,4.479092186,1,0.176,0
+1079,Pediatrics,New York,26,63,1932,Day,Private,917,11,TNCC,3.883499335,1,0.172,0
+1080,Med-Surg,Texas,4,77,1899,Day,Government,659,0,BLS,4.046849641,1,0.16,1
+1081,Pediatrics,Ohio,8,74,1341,Day,Government,463,18,TNCC,4.765520794,1,0.172,1
+1082,ER,New York,13,69,2137,Day,Government,74,19,PALS,3.792414153,0,0.1605,1
+1083,ICU,California,8,70,1797,Day,Government,333,16,ACLS,4.740301771,1,0.1645,1
+1084,Med-Surg,California,8,88,1940,Rotating,Government,498,4,CEN,4.343983134,1,0.167,1
+1085,Labor & Delivery,Texas,8,44,1726,Night,Teaching,930,2,CEN,4.643281267,1,0.167,1
+1086,ER,New York,8,83,1667,Rotating,Community,350,1,BLS,4.570411049,1,0.16,1
+1087,Pediatrics,California,13,89,818,Night,Government,117,2,BLS,3.811267243,1,0.16,0
+1088,ICU,Georgia,13,53,1231,Rotating,Government,56,7,CEN,4.353219105,1,0.167,0
+1089,Pediatrics,Ohio,8,50,1539,Rotating,Private,866,15,BLS,4.801584729,1,0.16,1
+1090,Labor & Delivery,Illinois,8,48,2173,Rotating,Community,186,5,ACLS,4.148174355,0,0.1645,0
+1091,Med-Surg,New York,4,73,982,Day,Community,213,12,PALS,4.949886155,0,0.1605,1
+1092,Labor & Delivery,North Carolina,4,51,912,Night,Community,132,15,PALS,4.17832265,1,0.1605,0
+1093,Pediatrics,Texas,13,74,2006,Day,Government,946,15,TNCC,3.714178455,1,0.172,1
+1094,Pediatrics,New York,4,74,1280,Day,Private,699,2,ACLS,4.08415202,1,0.1645,0
+1095,Labor & Delivery,Florida,13,40,1969,Rotating,Community,469,12,BLS,4.92755361,0,0.16,1
+1096,Labor & Delivery,Florida,13,79,1630,Night,Private,122,13,BLS,3.979581274,0,0.16,0
+1097,Labor & Delivery,California,26,61,2451,Night,Teaching,286,7,TNCC,4.80214724,1,0.172,1
+1098,ICU,North Carolina,13,68,1936,Night,Teaching,95,11,TNCC,4.821876023,1,0.172,1
+1099,Pediatrics,Florida,4,47,1562,Night,Private,667,7,BLS,4.025279786,1,0.16,0
+1100,ER,Texas,26,50,1275,Day,Government,977,8,BLS,3.624886487,1,0.16,0
+1101,ICU,North Carolina,4,80,1562,Day,Community,849,0,ACLS,4.586836864,0,0.1645,1
+1102,ICU,California,13,76,2126,Night,Teaching,311,5,TNCC,3.967268449,1,0.172,1
+1103,ICU,Texas,13,53,1770,Day,Teaching,225,18,ACLS,4.674385421,1,0.1645,1
+1104,ER,Ohio,8,69,1819,Night,Private,215,10,CCRN,4.163982272,0,0.176,1
+1105,Labor & Delivery,Texas,13,74,1941,Day,Government,706,10,BLS,4.227900114,1,0.16,1
+1106,Pediatrics,Florida,26,60,960,Rotating,Private,891,12,CEN,4.66686411,0,0.167,0
+1107,Med-Surg,Ohio,13,76,1200,Rotating,Private,419,10,CEN,4.073544997,0,0.167,0
+1108,Med-Surg,Florida,8,44,997,Night,Private,844,17,CCRN,4.164691018,0,0.176,0
+1109,Pediatrics,Texas,13,58,2083,Night,Private,103,14,BLS,4.064285703,0,0.16,0
+1110,ER,Florida,13,53,1459,Day,Private,739,0,TNCC,4.051010773,1,0.172,0
+1111,Med-Surg,North Carolina,13,65,1870,Night,Government,468,6,CEN,4.288919865,1,0.167,0
+1112,ICU,Florida,8,43,1198,Night,Private,805,12,TNCC,4.713199167,1,0.172,0
+1113,Med-Surg,Florida,4,64,2382,Day,Government,556,11,CEN,4.042652468,1,0.167,1
+1114,Pediatrics,New York,13,84,877,Night,Community,390,17,TNCC,4.286382081,0,0.172,1
+1115,ICU,Ohio,26,81,923,Night,Community,176,18,CEN,4.506090988,0,0.167,1
+1116,Med-Surg,North Carolina,8,64,874,Rotating,Community,458,14,TNCC,3.904159169,1,0.172,0
+1117,Pediatrics,Ohio,26,57,936,Rotating,Community,973,7,CCRN,3.916284207,1,0.176,0
+1118,ER,Georgia,13,79,1401,Rotating,Teaching,416,18,ACLS,4.900119691,0,0.1645,1
+1119,Pediatrics,Ohio,8,47,2223,Night,Government,320,9,TNCC,4.58530186,1,0.172,0
+1120,ER,Georgia,13,78,1636,Day,Community,693,6,ACLS,4.365780014,1,0.1645,1
+1121,ICU,Texas,26,79,2328,Rotating,Teaching,654,17,ACLS,4.471580082,1,0.1645,1
+1122,Pediatrics,Georgia,8,53,1299,Night,Government,428,15,BLS,3.543949165,1,0.16,0
+1123,Labor & Delivery,Georgia,4,71,2396,Rotating,Teaching,122,19,CCRN,4.427154448,0,0.176,0
+1124,Labor & Delivery,Illinois,4,77,937,Day,Teaching,972,5,ACLS,4.26426331,1,0.1645,1
+1125,Labor & Delivery,Texas,4,72,849,Day,Private,971,8,PALS,4.31862452,0,0.1605,1
+1126,Labor & Delivery,Ohio,13,62,1772,Day,Teaching,964,12,ACLS,4.03913574,1,0.1645,0
+1127,Labor & Delivery,California,8,54,2442,Day,Teaching,297,7,TNCC,3.622210847,0,0.172,0
+1128,ER,Florida,26,72,2448,Day,Government,909,15,ACLS,3.79000885,1,0.1645,1
+1129,Pediatrics,Florida,26,64,1053,Day,Teaching,834,12,TNCC,4.92611707,0,0.172,1
+1130,ICU,Illinois,13,56,2453,Night,Private,92,12,TNCC,4.113049343,1,0.172,1
+1131,Labor & Delivery,California,13,72,1509,Rotating,Community,426,16,PALS,4.200024734,1,0.1605,0
+1132,Labor & Delivery,New York,26,86,1362,Day,Community,90,19,ACLS,3.579064685,1,0.1645,0
+1133,ICU,Georgia,8,41,1556,Rotating,Government,219,4,ACLS,3.556349344,1,0.1645,0
+1134,ICU,North Carolina,13,53,2249,Rotating,Government,995,16,CEN,4.575772171,1,0.167,1
+1135,Labor & Delivery,Texas,8,79,1346,Night,Teaching,261,8,CEN,4.307141996,1,0.167,0
+1136,ER,New York,26,79,2125,Day,Government,542,1,BLS,4.263058976,1,0.16,1
+1137,ICU,California,8,78,1721,Day,Teaching,729,17,TNCC,3.864686796,1,0.172,1
+1138,Pediatrics,Illinois,4,45,1380,Night,Government,88,8,PALS,4.617126097,1,0.1605,0
+1139,Pediatrics,California,26,45,2172,Night,Community,418,5,CEN,3.752354869,1,0.167,0
+1140,ER,Illinois,4,42,848,Night,Community,806,10,ACLS,3.784902115,1,0.1645,0
+1141,Med-Surg,New York,26,46,1716,Night,Community,200,5,BLS,4.191068257,1,0.16,1
+1142,ER,New York,4,47,1897,Night,Community,160,5,PALS,3.929419793,1,0.1605,0
+1143,Labor & Delivery,North Carolina,8,81,1503,Rotating,Teaching,529,12,CCRN,3.871194472,1,0.176,1
+1144,Med-Surg,California,26,54,1060,Night,Teaching,485,10,ACLS,4.467856467,1,0.1645,0
+1145,Labor & Delivery,California,26,86,1155,Day,Teaching,96,13,ACLS,4.476457618,0,0.1645,1
+1146,Pediatrics,Georgia,4,68,2405,Day,Community,624,1,CCRN,4.736775605,1,0.176,1
+1147,ICU,Florida,8,72,2425,Night,Private,786,7,TNCC,4.12656285,1,0.172,1
+1148,Labor & Delivery,Illinois,26,69,2083,Night,Community,415,2,TNCC,3.609627637,1,0.172,1
+1149,Pediatrics,Florida,13,78,1437,Night,Community,118,2,CEN,3.910499577,1,0.167,1
+1150,ER,Texas,4,66,1542,Night,Private,348,0,CEN,4.970008195,0,0.167,0
+1151,Labor & Delivery,Texas,26,75,2118,Night,Private,993,18,ACLS,4.394387863,1,0.1645,1
+1152,Pediatrics,California,8,68,1809,Day,Government,851,17,ACLS,4.564605627,1,0.1645,1
+1153,ICU,New York,8,77,1730,Rotating,Community,345,16,CEN,3.511036744,1,0.167,1
+1154,Labor & Delivery,Texas,8,72,1440,Night,Private,252,19,CCRN,4.277308598,0,0.176,0
+1155,Pediatrics,Texas,8,76,1591,Night,Government,110,12,CEN,3.556292986,1,0.167,0
+1156,Labor & Delivery,North Carolina,4,66,2136,Night,Private,995,2,ACLS,4.353845318,1,0.1645,1
+1157,ICU,Florida,26,72,1411,Day,Private,879,0,PALS,4.881156274,0,0.1605,1
+1158,Labor & Delivery,North Carolina,4,43,1608,Day,Government,363,3,ACLS,4.952628696,1,0.1645,0
+1159,Labor & Delivery,Florida,4,61,2005,Rotating,Community,210,12,PALS,4.310829013,0,0.1605,0
+1160,Pediatrics,Georgia,8,41,1485,Rotating,Government,380,16,PALS,4.187307208,1,0.1605,0
+1161,Med-Surg,North Carolina,13,49,2187,Rotating,Community,577,10,ACLS,4.917525641,0,0.1645,1
+1162,Labor & Delivery,Georgia,8,44,987,Rotating,Private,387,1,BLS,4.510414748,0,0.16,0
+1163,Med-Surg,Texas,13,49,2392,Day,Government,655,15,CEN,3.597348919,1,0.167,0
+1164,ER,California,4,72,2366,Rotating,Teaching,353,1,TNCC,4.198588367,0,0.172,1
+1165,Labor & Delivery,Florida,8,77,2419,Night,Private,552,18,ACLS,3.860367528,0,0.1645,1
+1166,Med-Surg,Texas,8,52,2487,Day,Government,699,18,PALS,4.204706482,1,0.1605,1
+1167,ER,New York,4,70,1784,Day,Private,387,15,ACLS,4.183198358,1,0.1645,0
+1168,Pediatrics,Florida,8,86,1347,Day,Government,599,18,CEN,4.373217204,1,0.167,1
+1169,Labor & Delivery,Texas,26,75,1524,Night,Community,688,8,CCRN,4.035155736,1,0.176,0
+1170,Pediatrics,Georgia,13,84,1725,Day,Teaching,324,0,PALS,3.746405674,1,0.1605,1
+1171,ER,North Carolina,13,63,2231,Night,Private,213,9,TNCC,4.255579152,1,0.172,0
+1172,Pediatrics,Illinois,13,54,1675,Rotating,Teaching,492,18,TNCC,4.745304327,0,0.172,1
+1173,Pediatrics,Florida,8,68,1417,Day,Community,368,0,TNCC,4.496018342,0,0.172,1
+1174,ICU,Illinois,26,47,1213,Night,Government,638,1,CCRN,4.007551799,1,0.176,0
+1175,ER,Florida,8,44,2165,Day,Teaching,553,15,BLS,4.903284534,1,0.16,1
+1176,Pediatrics,Florida,13,68,2043,Rotating,Government,735,11,PALS,4.868311357,1,0.1605,1
+1177,Med-Surg,North Carolina,8,86,1702,Day,Community,436,7,CCRN,3.814022599,1,0.176,1
+1178,ER,Georgia,13,43,962,Rotating,Private,919,17,PALS,3.559126378,1,0.1605,0
+1179,ICU,Ohio,4,51,2043,Day,Community,882,1,CCRN,4.611963063,0,0.176,0
+1180,Labor & Delivery,Ohio,13,84,1069,Night,Teaching,937,12,CCRN,4.741415392,0,0.176,1
+1181,Pediatrics,Illinois,4,41,1431,Rotating,Teaching,652,5,BLS,4.951796849,1,0.16,0
+1182,Med-Surg,California,4,66,1705,Day,Teaching,799,5,PALS,4.834754591,1,0.1605,0
+1183,ICU,Texas,4,70,2223,Rotating,Government,825,8,CCRN,4.400802152,1,0.176,1
+1184,ER,California,13,75,2005,Rotating,Private,740,15,BLS,4.295078509,0,0.16,1
+1185,Pediatrics,California,26,75,2441,Night,Teaching,543,10,ACLS,3.541761577,1,0.1645,1
+1186,ICU,Ohio,13,65,1004,Night,Teaching,539,6,CEN,3.86998467,1,0.167,0
+1187,ICU,Texas,8,82,1381,Night,Teaching,770,9,CCRN,4.189422128,0,0.176,1
+1188,Med-Surg,Ohio,8,66,2379,Night,Community,122,9,TNCC,4.44275585,1,0.172,1
+1189,Labor & Delivery,North Carolina,26,44,1640,Rotating,Teaching,558,19,BLS,4.33587775,1,0.16,1
+1190,Labor & Delivery,North Carolina,26,59,2051,Rotating,Community,439,17,BLS,4.613953985,1,0.16,1
+1191,Labor & Delivery,Ohio,26,50,2442,Day,Teaching,668,19,CCRN,3.919650396,1,0.176,0
+1192,ER,Georgia,4,49,1395,Day,Community,906,8,BLS,4.347428911,0,0.16,0
+1193,ICU,Ohio,26,79,1049,Day,Government,344,14,ACLS,3.632213365,1,0.1645,0
+1194,ER,New York,26,77,1674,Night,Government,418,3,BLS,4.120498285,0,0.16,1
+1195,ICU,California,26,45,2264,Rotating,Community,845,7,CEN,4.625241249,1,0.167,1
+1196,Med-Surg,Georgia,13,47,2356,Rotating,Private,914,8,CEN,4.54010128,1,0.167,1
+1197,Med-Surg,Georgia,8,62,995,Day,Private,743,12,TNCC,4.985964106,1,0.172,0
+1198,ER,California,8,86,1489,Day,Community,598,8,ACLS,3.916836689,1,0.1645,1
+1199,ER,Georgia,26,65,2342,Rotating,Government,698,3,CEN,4.247283949,1,0.167,1
+1200,Med-Surg,California,8,85,1893,Night,Community,899,16,CCRN,3.994295621,1,0.176,1
+1201,Pediatrics,New York,13,82,1438,Day,Private,617,15,PALS,4.160904671,1,0.1605,0
+1202,Labor & Delivery,Florida,8,51,2222,Day,Community,236,14,PALS,4.785425195,1,0.1605,1
+1203,Labor & Delivery,Georgia,4,65,1471,Rotating,Government,902,2,PALS,4.526313613,1,0.1605,1
+1204,Med-Surg,Illinois,13,52,2026,Rotating,Private,819,19,CCRN,4.823661787,1,0.176,1
+1205,Labor & Delivery,Illinois,8,79,1971,Day,Private,494,4,BLS,3.805266662,1,0.16,1
+1206,Pediatrics,New York,8,57,2295,Day,Teaching,619,4,CCRN,4.810041677,1,0.176,1
+1207,Pediatrics,California,13,64,2478,Night,Teaching,412,19,BLS,3.589643411,1,0.16,0
+1208,ICU,Illinois,8,72,1743,Night,Private,172,14,PALS,4.832898921,0,0.1605,1
+1209,ER,New York,8,86,998,Night,Private,237,17,TNCC,3.993610669,0,0.172,0
+1210,Labor & Delivery,Ohio,26,79,2249,Night,Community,791,14,TNCC,3.97188145,0,0.172,1
+1211,Pediatrics,Texas,4,82,2489,Day,Government,729,1,BLS,4.268132865,1,0.16,1
+1212,ER,Illinois,13,51,1291,Day,Private,469,12,PALS,4.911035282,1,0.1605,0
+1213,ER,North Carolina,26,83,1695,Day,Government,675,3,CCRN,3.571672047,1,0.176,1
+1214,ICU,Texas,8,75,941,Night,Private,301,9,TNCC,4.028346463,1,0.172,0
+1215,ER,North Carolina,13,87,2136,Day,Government,668,12,BLS,4.784857983,1,0.16,1
+1216,ER,California,13,43,964,Rotating,Teaching,598,9,CCRN,4.094081716,1,0.176,0
+1217,Med-Surg,Illinois,4,44,1113,Night,Private,384,8,PALS,3.798735346,0,0.1605,0
+1218,ICU,New York,4,76,820,Rotating,Community,141,7,ACLS,4.137191272,0,0.1645,0
+1219,ICU,Florida,13,47,1905,Night,Government,579,2,PALS,4.078328752,1,0.1605,0
+1220,Labor & Delivery,Illinois,4,81,2404,Day,Private,915,15,PALS,4.873124302,1,0.1605,1
+1221,ER,Illinois,4,88,1954,Night,Teaching,112,13,CCRN,4.642901564,1,0.176,1
+1222,Labor & Delivery,Illinois,8,67,2422,Rotating,Teaching,711,8,CCRN,4.257673334,0,0.176,1
+1223,Pediatrics,Illinois,4,70,1783,Night,Teaching,561,10,CEN,4.98255585,1,0.167,1
+1224,ER,North Carolina,4,48,1104,Rotating,Teaching,188,2,CEN,4.197916297,0,0.167,0
+1225,Pediatrics,New York,26,68,1170,Day,Private,747,4,CCRN,3.587356746,0,0.176,0
+1226,Med-Surg,New York,8,53,1652,Rotating,Community,234,9,CCRN,3.893411483,0,0.176,0
+1227,ER,North Carolina,8,79,1183,Day,Government,254,12,ACLS,4.15410572,0,0.1645,0
+1228,Labor & Delivery,Florida,13,80,1244,Rotating,Community,821,3,ACLS,3.735353936,1,0.1645,0
+1229,Labor & Delivery,New York,4,61,1224,Day,Government,263,12,PALS,4.921347689,0,0.1605,0
+1230,ER,New York,26,50,960,Rotating,Community,305,11,TNCC,4.650273347,1,0.172,0
+1231,Labor & Delivery,California,26,62,2001,Day,Private,184,4,ACLS,3.902430801,1,0.1645,0
+1232,ER,Georgia,8,40,1428,Day,Private,622,9,PALS,4.3862068,0,0.1605,0
+1233,ICU,California,4,85,1694,Day,Government,924,8,BLS,4.582173736,0,0.16,1
+1234,Labor & Delivery,Georgia,26,76,1289,Rotating,Private,871,19,CEN,4.911918393,1,0.167,1
+1235,ER,Texas,13,60,1816,Rotating,Government,137,6,TNCC,4.822453024,0,0.172,0
+1236,ER,Florida,4,65,1126,Day,Community,885,1,PALS,4.272788339,1,0.1605,0
+1237,Labor & Delivery,Georgia,4,85,1397,Night,Private,256,6,CCRN,4.66197893,1,0.176,1
+1238,ICU,California,4,75,1814,Day,Private,178,7,BLS,4.343217131,0,0.16,1
+1239,Labor & Delivery,Florida,26,62,1088,Night,Government,872,6,CEN,4.329055835,1,0.167,0
+1240,ER,Florida,8,40,1392,Day,Government,52,13,BLS,3.672112938,0,0.16,0
+1241,ICU,Illinois,8,79,2487,Rotating,Government,983,18,PALS,3.689206487,1,0.1605,1
+1242,Pediatrics,Ohio,13,54,2396,Night,Government,803,4,ACLS,4.294300423,1,0.1645,0
+1243,Med-Surg,Ohio,26,60,1372,Rotating,Teaching,170,17,CEN,3.903292317,0,0.167,0
+1244,Labor & Delivery,Ohio,4,86,2177,Night,Government,434,19,BLS,3.531555354,0,0.16,1
+1245,ER,Florida,13,48,827,Night,Teaching,663,11,ACLS,4.584258806,1,0.1645,0
+1246,ICU,Illinois,13,48,1753,Night,Community,87,16,TNCC,3.548729895,1,0.172,0
+1247,ICU,Texas,8,49,842,Night,Government,390,12,PALS,4.392915262,0,0.1605,0
+1248,Pediatrics,Texas,4,65,1222,Rotating,Teaching,974,1,PALS,4.308790691,1,0.1605,0
+1249,Labor & Delivery,Ohio,4,80,2421,Night,Teaching,694,12,CEN,4.953222036,1,0.167,1
+1250,ICU,Texas,26,74,976,Day,Teaching,763,6,BLS,4.226319709,1,0.16,1
+1251,Pediatrics,Illinois,26,64,1328,Day,Private,909,9,TNCC,3.595402155,0,0.172,0
+1252,ER,Ohio,26,65,2433,Night,Teaching,70,5,CCRN,4.327531952,1,0.176,1
+1253,Pediatrics,Georgia,13,50,1765,Rotating,Government,291,2,CEN,4.761644256,1,0.167,0
+1254,Labor & Delivery,Georgia,4,77,2317,Rotating,Government,504,2,CCRN,4.995273926,0,0.176,1
+1255,Pediatrics,Illinois,8,41,997,Night,Government,670,17,CEN,4.145514761,1,0.167,0
+1256,ICU,North Carolina,13,46,1409,Rotating,Teaching,352,10,BLS,3.980448114,1,0.16,0
+1257,ICU,Texas,13,57,2400,Rotating,Teaching,645,19,TNCC,4.859979945,1,0.172,1
+1258,Med-Surg,Ohio,8,66,1641,Rotating,Private,644,4,BLS,3.786863194,0,0.16,1
+1259,Pediatrics,Georgia,8,73,1652,Night,Community,852,18,PALS,4.423143373,1,0.1605,1
+1260,ER,Illinois,26,66,2340,Day,Private,118,18,CCRN,4.108571636,1,0.176,0
+1261,Labor & Delivery,New York,8,56,2337,Day,Government,178,14,ACLS,3.561623547,1,0.1645,0
+1262,Med-Surg,Georgia,8,82,821,Day,Government,245,15,PALS,4.020932711,1,0.1605,0
+1263,Pediatrics,New York,8,83,1935,Day,Government,189,8,PALS,3.897842784,1,0.1605,1
+1264,ER,Illinois,8,63,1880,Day,Private,493,3,CCRN,4.529136731,1,0.176,1
+1265,Med-Surg,Illinois,26,64,1889,Rotating,Government,332,14,CEN,4.923185747,0,0.167,1
+1266,ICU,California,13,46,1641,Rotating,Government,361,11,PALS,3.902070781,1,0.1605,0
+1267,Labor & Delivery,Georgia,4,45,897,Rotating,Government,795,2,TNCC,4.717198909,1,0.172,0
+1268,Pediatrics,California,4,63,1967,Night,Teaching,584,13,PALS,3.583039725,0,0.1605,1
+1269,ER,Florida,13,72,1234,Rotating,Community,714,16,TNCC,4.307181515,1,0.172,1
+1270,ICU,Georgia,4,88,1436,Day,Teaching,326,18,BLS,3.605825096,1,0.16,0
+1271,Med-Surg,Ohio,4,68,1909,Rotating,Teaching,110,5,CEN,4.901049487,0,0.167,1
+1272,Labor & Delivery,Florida,13,82,1387,Day,Community,368,3,TNCC,4.649526921,0,0.172,1
+1273,Med-Surg,Florida,4,61,1143,Rotating,Community,939,6,PALS,4.486924867,0,0.1605,0
+1274,Med-Surg,Texas,4,65,2117,Day,Private,101,18,CEN,4.735844572,0,0.167,1
+1275,ER,New York,13,67,1370,Rotating,Community,905,16,CEN,4.471279693,1,0.167,0
+1276,ICU,Texas,4,89,2473,Day,Private,202,15,TNCC,4.953416596,0,0.172,1
+1277,Pediatrics,Ohio,8,60,1410,Day,Private,798,14,TNCC,4.570936922,1,0.172,0
+1278,ER,Illinois,13,88,1042,Night,Teaching,360,7,ACLS,4.886987914,1,0.1645,1
+1279,Labor & Delivery,California,26,46,1360,Rotating,Government,863,18,ACLS,4.275697838,0,0.1645,0
+1280,Med-Surg,Ohio,4,56,1759,Day,Teaching,593,7,CEN,3.675596619,1,0.167,0
+1281,Labor & Delivery,Illinois,26,59,831,Rotating,Teaching,616,17,CCRN,4.292266582,1,0.176,0
+1282,ER,Ohio,4,80,1190,Day,Community,913,15,CCRN,3.690309242,1,0.176,0
+1283,ER,Illinois,8,88,1076,Night,Community,438,19,ACLS,4.388740219,0,0.1645,1
+1284,Pediatrics,Georgia,13,59,1331,Night,Private,597,18,PALS,4.223739591,0,0.1605,0
+1285,Med-Surg,California,26,61,1977,Night,Private,671,9,BLS,4.433863097,1,0.16,1
+1286,ER,Illinois,13,67,1182,Night,Private,226,16,CEN,3.515070472,1,0.167,0
+1287,Labor & Delivery,Florida,26,79,1891,Day,Community,411,12,BLS,3.792260737,1,0.16,1
+1288,Pediatrics,Ohio,4,88,1683,Rotating,Private,363,12,ACLS,4.236995648,1,0.1645,1
+1289,Labor & Delivery,California,8,46,1013,Night,Private,856,6,TNCC,4.925755342,0,0.172,0
+1290,Med-Surg,Illinois,26,40,2478,Night,Community,897,9,CEN,4.075413561,1,0.167,0
+1291,Pediatrics,Florida,26,71,1175,Night,Government,146,1,ACLS,4.136558039,0,0.1645,1
+1292,Pediatrics,Florida,8,52,1543,Rotating,Teaching,930,3,PALS,4.572044134,0,0.1605,0
+1293,Pediatrics,Georgia,8,69,1012,Day,Community,262,5,CEN,4.405689136,1,0.167,1
+1294,ICU,New York,8,62,878,Day,Private,878,17,CEN,3.948389225,0,0.167,0
+1295,Pediatrics,Florida,8,58,1427,Day,Teaching,186,5,CCRN,4.116224593,1,0.176,0
+1296,Labor & Delivery,Texas,8,71,1403,Day,Community,55,16,TNCC,3.826549698,1,0.172,0
+1297,Labor & Delivery,California,13,69,1581,Rotating,Teaching,158,13,CEN,4.949032189,0,0.167,1
+1298,Med-Surg,California,4,68,2204,Rotating,Teaching,596,10,TNCC,3.695951572,1,0.172,0
+1299,ER,North Carolina,4,88,1800,Rotating,Government,88,18,ACLS,4.057755177,1,0.1645,1
+1300,ER,California,26,84,1479,Night,Private,711,1,PALS,3.538758458,1,0.1605,0
+1301,ICU,Illinois,8,68,857,Rotating,Community,474,2,PALS,3.832669238,0,0.1605,0
+1302,Pediatrics,Ohio,13,69,1849,Day,Private,679,10,CEN,4.670706708,1,0.167,1
+1303,ICU,Illinois,13,55,1680,Rotating,Government,310,5,CEN,3.801762848,1,0.167,0
+1304,Med-Surg,Texas,26,79,1246,Night,Government,475,13,ACLS,3.620095104,1,0.1645,0
+1305,Med-Surg,North Carolina,8,58,865,Day,Community,136,18,CCRN,4.21167977,0,0.176,0
+1306,ER,Ohio,4,57,2077,Rotating,Community,514,15,CCRN,3.514953852,1,0.176,0
+1307,Med-Surg,Georgia,8,40,1867,Day,Government,125,6,CCRN,3.627149232,0,0.176,0
+1308,Pediatrics,Florida,13,53,1920,Day,Community,520,7,TNCC,4.711438804,1,0.172,1
+1309,Labor & Delivery,North Carolina,8,86,2377,Rotating,Teaching,463,18,CCRN,4.657210017,0,0.176,1
+1310,Med-Surg,Illinois,4,89,1811,Rotating,Teaching,874,19,PALS,4.872708231,1,0.1605,1
+1311,ICU,Ohio,4,41,1026,Night,Government,944,15,TNCC,4.781773154,1,0.172,0
+1312,Pediatrics,Florida,26,67,1573,Rotating,Private,775,6,ACLS,4.524763345,0,0.1645,1
+1313,Med-Surg,Ohio,13,88,1478,Rotating,Community,506,8,PALS,3.578499286,0,0.1605,0
+1314,Med-Surg,Florida,8,89,2259,Rotating,Community,334,12,PALS,4.674272927,1,0.1605,1
+1315,Pediatrics,Ohio,8,69,1400,Day,Teaching,288,0,BLS,4.768266216,1,0.16,0
+1316,Med-Surg,Illinois,26,77,1178,Night,Community,726,7,ACLS,4.698623219,1,0.1645,1
+1317,Labor & Delivery,North Carolina,26,43,2001,Day,Private,648,3,ACLS,4.262718553,1,0.1645,0
+1318,ER,Illinois,26,40,2250,Rotating,Community,702,2,BLS,3.849352758,0,0.16,0
+1319,Pediatrics,Texas,13,47,1508,Night,Community,721,2,TNCC,4.767994964,1,0.172,0
+1320,ICU,Georgia,8,68,1106,Rotating,Teaching,607,12,CCRN,4.590744215,1,0.176,1
+1321,Med-Surg,Georgia,26,78,1578,Day,Community,421,7,CCRN,4.971141762,1,0.176,1
+1322,ER,New York,13,42,1303,Day,Government,544,6,CCRN,3.733538897,1,0.176,0
+1323,ICU,California,8,71,1067,Rotating,Government,673,0,CCRN,3.838496875,1,0.176,0
+1324,ICU,Illinois,4,49,2409,Night,Private,968,15,CCRN,3.817697225,1,0.176,0
+1325,Labor & Delivery,Illinois,26,49,807,Day,Private,94,5,BLS,4.688809651,0,0.16,0
+1326,ER,Florida,13,58,1307,Rotating,Private,450,6,ACLS,3.780360945,1,0.1645,0
+1327,Pediatrics,New York,8,85,1275,Rotating,Private,296,11,TNCC,3.599989745,1,0.172,0
+1328,ER,Georgia,8,73,2120,Rotating,Teaching,665,8,PALS,4.99784121,0,0.1605,1
+1329,ER,Illinois,26,72,963,Night,Community,646,10,CCRN,3.537225817,1,0.176,0
+1330,ICU,Ohio,26,62,1284,Rotating,Teaching,499,9,BLS,4.75286609,1,0.16,1
+1331,Labor & Delivery,Georgia,8,67,2420,Rotating,Private,534,0,TNCC,4.048050262,1,0.172,0
+1332,Labor & Delivery,New York,13,71,1895,Day,Community,695,17,TNCC,4.76242319,1,0.172,1
+1333,ER,California,4,89,1366,Rotating,Government,669,3,TNCC,4.331930737,1,0.172,0
+1334,ER,Ohio,8,46,1704,Night,Teaching,67,4,BLS,4.852446844,0,0.16,1
+1335,Med-Surg,Florida,13,68,1358,Rotating,Community,655,8,PALS,4.88928948,1,0.1605,0
+1336,ICU,Texas,26,47,1037,Night,Government,711,16,CCRN,3.513647272,1,0.176,0
+1337,Pediatrics,Ohio,8,40,1927,Rotating,Government,807,2,TNCC,3.613118264,1,0.172,0
+1338,Pediatrics,North Carolina,26,42,2033,Rotating,Private,338,15,BLS,3.875538094,1,0.16,0
+1339,Labor & Delivery,Georgia,4,63,1353,Rotating,Government,463,4,ACLS,4.503973125,0,0.1645,0
+1340,ICU,North Carolina,26,62,1627,Night,Government,770,15,BLS,4.832408295,1,0.16,0
+1341,Labor & Delivery,California,4,47,1267,Day,Private,687,2,BLS,4.189912927,1,0.16,0
+1342,Pediatrics,Ohio,26,86,2277,Night,Community,284,19,BLS,4.410459674,1,0.16,1
+1343,ER,New York,26,76,2091,Day,Community,465,14,TNCC,3.782749779,1,0.172,1
+1344,ICU,New York,4,42,1185,Night,Private,987,2,BLS,4.707450251,1,0.16,0
+1345,ICU,California,26,72,1574,Rotating,Teaching,548,19,ACLS,4.950992167,1,0.1645,1
+1346,Med-Surg,Georgia,13,67,1647,Rotating,Private,683,13,TNCC,3.902898399,1,0.172,1
+1347,ER,New York,26,86,1186,Day,Community,699,15,ACLS,4.242238927,1,0.1645,0
+1348,ER,Ohio,8,47,1676,Day,Teaching,164,16,CEN,3.629174166,1,0.167,0
+1349,Labor & Delivery,Texas,26,73,1058,Night,Private,981,19,BLS,4.338704985,1,0.16,1
+1350,ICU,Ohio,13,74,1082,Night,Community,723,17,CCRN,4.254175163,1,0.176,1
+1351,Labor & Delivery,Texas,8,71,2449,Day,Community,762,17,CCRN,3.716654726,1,0.176,1
+1352,ER,New York,13,63,839,Day,Community,283,13,TNCC,4.16309932,0,0.172,1
+1353,Med-Surg,Ohio,8,53,1285,Night,Government,589,17,CCRN,4.001156978,1,0.176,0
+1354,ICU,New York,26,71,1728,Day,Government,60,14,TNCC,4.282746313,0,0.172,0
+1355,ER,Georgia,13,85,1019,Day,Teaching,255,14,BLS,4.378481503,1,0.16,0
+1356,Med-Surg,Texas,26,82,1952,Day,Teaching,728,5,PALS,3.512743368,1,0.1605,1
+1357,Pediatrics,Georgia,8,55,1814,Day,Teaching,296,14,PALS,4.641508974,1,0.1605,1
+1358,ER,New York,13,43,1823,Rotating,Government,608,17,ACLS,4.569521438,1,0.1645,0
+1359,Pediatrics,Illinois,4,76,2343,Rotating,Teaching,807,3,BLS,4.049429579,0,0.16,1
+1360,Labor & Delivery,Florida,13,60,1412,Day,Community,176,7,CCRN,3.579403903,1,0.176,0
+1361,Pediatrics,Ohio,26,53,1727,Night,Community,196,14,BLS,4.63239881,1,0.16,1
+1362,ER,Illinois,4,70,1487,Rotating,Teaching,167,2,CEN,4.932762741,1,0.167,1
+1363,Pediatrics,Georgia,4,87,2442,Night,Teaching,960,14,PALS,3.860227394,0,0.1605,1
+1364,ICU,North Carolina,8,57,1412,Night,Government,431,12,CCRN,3.985286921,1,0.176,0
+1365,ER,New York,4,46,1059,Rotating,Community,461,8,PALS,3.775719334,1,0.1605,0
+1366,Med-Surg,New York,4,49,1789,Night,Private,713,1,BLS,4.365404185,1,0.16,0
+1367,Pediatrics,Florida,8,46,1765,Night,Private,633,7,CCRN,3.732262092,1,0.176,0
+1368,ICU,New York,13,72,1165,Day,Government,412,19,ACLS,4.034290915,1,0.1645,0
+1369,Labor & Delivery,Florida,26,62,1343,Day,Government,558,16,BLS,4.545519521,1,0.16,0
+1370,Labor & Delivery,Ohio,13,60,1448,Day,Government,186,12,ACLS,4.340173975,1,0.1645,0
+1371,Pediatrics,Texas,4,58,2347,Rotating,Community,224,0,CCRN,4.079693846,1,0.176,0
+1372,Labor & Delivery,Florida,26,87,1613,Day,Teaching,338,1,PALS,4.130374403,0,0.1605,1
+1373,Med-Surg,Florida,13,58,1839,Night,Teaching,530,14,CEN,4.343166324,1,0.167,0
+1374,ER,Illinois,26,75,1952,Night,Government,68,11,TNCC,3.508797092,1,0.172,1
+1375,ICU,New York,4,68,1374,Night,Community,244,13,PALS,3.617764803,0,0.1605,0
+1376,Pediatrics,Ohio,13,57,1932,Night,Private,379,1,ACLS,4.821887102,0,0.1645,0
+1377,Labor & Delivery,Texas,26,41,1812,Night,Government,985,17,BLS,3.616818484,1,0.16,0
+1378,ER,California,26,40,2356,Rotating,Community,224,6,CCRN,4.560205394,0,0.176,1
+1379,Med-Surg,Georgia,13,86,1469,Night,Government,498,5,PALS,4.880057246,1,0.1605,1
+1380,Labor & Delivery,Florida,13,44,1068,Rotating,Community,974,13,CEN,3.906025406,0,0.167,0
+1381,Labor & Delivery,California,4,59,1985,Night,Community,995,7,CCRN,4.055737156,1,0.176,0
+1382,ICU,New York,8,50,2083,Rotating,Government,403,1,ACLS,4.353382109,0,0.1645,0
+1383,Med-Surg,Georgia,26,81,1723,Rotating,Teaching,548,16,CCRN,4.822563454,0,0.176,1
+1384,Med-Surg,Florida,13,41,1925,Night,Government,190,4,CCRN,4.912858381,1,0.176,1
+1385,Pediatrics,North Carolina,13,42,2329,Night,Teaching,807,13,BLS,4.609344872,1,0.16,1
+1386,ICU,North Carolina,13,62,2394,Night,Teaching,946,19,TNCC,3.629929641,0,0.172,1
+1387,Pediatrics,California,26,51,1046,Night,Private,979,2,ACLS,4.503731233,1,0.1645,0
+1388,ICU,Illinois,4,59,2463,Day,Community,142,4,BLS,4.115455583,1,0.16,1
+1389,Med-Surg,California,8,44,2360,Day,Government,993,15,TNCC,4.206051499,1,0.172,0
+1390,ICU,Georgia,26,76,930,Rotating,Community,288,17,BLS,3.573722586,1,0.16,0
+1391,ICU,Illinois,4,77,1152,Rotating,Private,254,16,TNCC,3.786593209,1,0.172,0
+1392,ICU,Georgia,26,69,995,Day,Teaching,609,10,TNCC,4.685770411,1,0.172,0
+1393,ER,Texas,26,48,1729,Rotating,Government,482,16,TNCC,4.18093825,1,0.172,0
+1394,ER,New York,13,73,2489,Night,Community,294,15,BLS,3.952493362,0,0.16,1
+1395,Med-Surg,North Carolina,4,83,2205,Rotating,Private,881,1,CCRN,4.076028611,1,0.176,1
+1396,ICU,Ohio,13,74,1821,Rotating,Teaching,366,3,TNCC,4.78159927,1,0.172,1
+1397,Med-Surg,California,13,61,1444,Rotating,Teaching,974,6,CCRN,4.623498526,1,0.176,0
+1398,ER,Florida,4,83,1026,Day,Community,344,1,ACLS,3.908473096,1,0.1645,0
+1399,ICU,Georgia,13,63,1500,Day,Teaching,689,5,CEN,3.67625276,1,0.167,0
+1400,Pediatrics,Georgia,13,56,2299,Rotating,Private,905,16,CCRN,3.877997332,1,0.176,0
+1401,ER,New York,8,49,2300,Night,Teaching,331,6,CEN,4.881134677,1,0.167,1
+1402,ER,California,4,69,1064,Rotating,Government,66,4,TNCC,4.372383257,1,0.172,1
+1403,ER,Florida,4,85,2195,Day,Government,120,4,CEN,4.300220313,1,0.167,1
+1404,ICU,Florida,13,62,2309,Night,Community,318,19,CEN,4.3945904,1,0.167,1
+1405,Labor & Delivery,Georgia,13,71,2257,Rotating,Private,374,15,TNCC,4.049042399,1,0.172,1
+1406,Pediatrics,Ohio,4,56,1445,Day,Teaching,843,18,CCRN,4.71066053,0,0.176,0
+1407,Pediatrics,Georgia,4,89,1010,Night,Teaching,354,8,TNCC,4.284929374,1,0.172,1
+1408,Med-Surg,Ohio,26,56,2395,Rotating,Teaching,500,4,ACLS,3.675121854,1,0.1645,0
+1409,ICU,Georgia,4,53,2200,Day,Government,56,7,PALS,3.693597687,1,0.1605,0
+1410,ER,Georgia,26,48,2218,Night,Private,363,8,BLS,4.30528872,0,0.16,0
+1411,Labor & Delivery,Florida,13,79,2273,Rotating,Teaching,866,4,TNCC,4.904855327,1,0.172,1
+1412,ICU,Ohio,8,41,1742,Night,Community,152,9,TNCC,3.962528183,1,0.172,1
+1413,ICU,Florida,8,84,2187,Night,Private,870,1,CEN,4.804311753,1,0.167,1
+1414,Labor & Delivery,California,26,64,1256,Night,Private,242,8,ACLS,4.64614338,1,0.1645,0
+1415,ER,Georgia,13,78,1524,Day,Teaching,802,10,CEN,3.871718664,1,0.167,0
+1416,ICU,Texas,13,48,2049,Rotating,Government,623,3,CCRN,3.554511122,0,0.176,0
+1417,Pediatrics,Ohio,13,61,1781,Night,Private,578,1,TNCC,3.652770898,0,0.172,1
+1418,Pediatrics,Illinois,4,82,1954,Night,Community,220,5,TNCC,4.592740901,1,0.172,1
+1419,Labor & Delivery,North Carolina,13,85,1387,Night,Private,586,13,CEN,3.799504607,1,0.167,0
+1420,ER,Illinois,4,43,1275,Day,Government,300,0,TNCC,4.056906381,0,0.172,0
+1421,Labor & Delivery,Illinois,26,65,1785,Night,Community,814,17,CCRN,4.252548749,0,0.176,0
+1422,ICU,Texas,8,68,2100,Day,Government,436,6,PALS,4.588202253,0,0.1605,0
+1423,Pediatrics,Florida,26,84,955,Day,Teaching,256,0,BLS,3.669846835,1,0.16,0
+1424,Med-Surg,Florida,13,73,2041,Night,Private,590,0,BLS,4.109549608,0,0.16,1
+1425,Labor & Delivery,North Carolina,13,62,989,Night,Community,678,0,BLS,4.227609364,1,0.16,1
+1426,Med-Surg,North Carolina,26,76,2240,Day,Government,465,3,PALS,4.311240596,1,0.1605,1
+1427,Med-Surg,New York,4,50,1780,Day,Teaching,843,3,TNCC,4.727540962,0,0.172,0
+1428,Pediatrics,North Carolina,4,45,2498,Night,Community,429,17,CEN,3.757517293,1,0.167,0
+1429,Labor & Delivery,Illinois,4,57,1345,Day,Private,193,10,ACLS,4.711747178,0,0.1645,0
+1430,Med-Surg,Illinois,8,60,840,Day,Private,74,0,TNCC,4.539317642,1,0.172,0
+1431,ICU,Florida,8,81,1106,Night,Government,871,9,PALS,4.333806221,0,0.1605,1
+1432,ER,Illinois,13,75,1742,Night,Community,717,8,CCRN,4.549291806,1,0.176,1
+1433,ER,Florida,26,80,1137,Rotating,Teaching,122,3,PALS,4.118026608,1,0.1605,1
+1434,Pediatrics,Georgia,26,77,2137,Night,Teaching,681,5,BLS,3.707596379,0,0.16,1
+1435,Labor & Delivery,Georgia,13,73,1898,Night,Teaching,873,15,TNCC,4.49864786,0,0.172,1
+1436,Labor & Delivery,Florida,4,56,1752,Night,Government,882,1,BLS,4.28700846,1,0.16,1
+1437,ER,Ohio,8,76,1078,Rotating,Teaching,142,17,ACLS,4.459062201,0,0.1645,0
+1438,ICU,Florida,26,64,1999,Day,Community,554,9,CCRN,4.006998172,1,0.176,0
+1439,ER,California,13,77,1695,Night,Government,647,16,BLS,4.860299866,1,0.16,1
+1440,ER,California,4,51,2485,Night,Private,385,12,ACLS,4.381054803,1,0.1645,1
+1441,Labor & Delivery,California,4,62,1072,Rotating,Government,474,17,PALS,3.628103726,1,0.1605,0
+1442,Med-Surg,California,8,81,1636,Rotating,Government,548,12,BLS,4.174705986,1,0.16,1
+1443,ICU,Texas,8,61,1419,Rotating,Government,413,16,BLS,4.634534082,1,0.16,0
+1444,Labor & Delivery,New York,13,60,2474,Day,Community,996,4,CEN,4.691201843,1,0.167,1
+1445,ER,New York,13,66,1661,Rotating,Private,679,10,CCRN,4.241895579,0,0.176,1
+1446,Med-Surg,Florida,4,70,1730,Day,Private,794,6,CCRN,4.842121356,0,0.176,1
+1447,ICU,Georgia,4,45,1088,Night,Government,248,9,PALS,3.901502656,1,0.1605,0
+1448,Pediatrics,Illinois,26,66,1523,Night,Government,767,16,CEN,4.115898046,1,0.167,0
+1449,ICU,California,4,79,1692,Night,Government,462,14,ACLS,4.847895366,1,0.1645,1
+1450,ICU,New York,13,73,1071,Rotating,Community,388,17,ACLS,4.844385075,0,0.1645,1
+1451,ER,New York,8,51,1889,Night,Community,708,18,PALS,4.528569153,1,0.1605,1
+1452,ER,California,13,84,1282,Rotating,Teaching,986,1,CCRN,4.788470821,0,0.176,1
+1453,Pediatrics,Georgia,26,46,1735,Day,Private,478,3,ACLS,3.6331599,0,0.1645,0
+1454,Pediatrics,Texas,26,49,1047,Night,Teaching,832,2,PALS,4.797492464,1,0.1605,0
+1455,Pediatrics,Texas,8,84,955,Day,Teaching,948,6,ACLS,3.98092986,0,0.1645,0
+1456,Labor & Delivery,North Carolina,13,56,1870,Rotating,Government,188,17,TNCC,3.767497269,1,0.172,0
+1457,Labor & Delivery,New York,26,65,1253,Rotating,Community,742,9,BLS,3.859054755,1,0.16,0
+1458,ER,North Carolina,13,60,1000,Night,Teaching,991,6,CCRN,4.126952762,1,0.176,0
+1459,ER,Texas,26,67,2483,Night,Teaching,591,7,TNCC,3.876788007,1,0.172,1
+1460,Pediatrics,Ohio,8,85,923,Rotating,Teaching,106,5,PALS,3.980851379,0,0.1605,0
+1461,Labor & Delivery,California,26,41,800,Night,Government,281,0,PALS,3.702467729,0,0.1605,0
+1462,Med-Surg,Georgia,13,82,1767,Night,Government,707,3,TNCC,3.944265148,1,0.172,1
+1463,Labor & Delivery,New York,13,40,1654,Day,Community,484,13,BLS,4.358425722,1,0.16,1
+1464,ER,California,26,75,1439,Rotating,Teaching,433,16,BLS,4.162780562,1,0.16,1
+1465,Labor & Delivery,Texas,4,65,990,Day,Teaching,609,19,CEN,4.020078142,0,0.167,0
+1466,ER,California,8,68,2402,Night,Community,243,17,ACLS,4.619678193,1,0.1645,1
+1467,Pediatrics,Texas,8,60,1315,Day,Community,785,10,CEN,4.840264957,1,0.167,0
+1468,Pediatrics,Georgia,26,50,1241,Rotating,Community,697,13,BLS,4.635183834,1,0.16,0
+1469,Pediatrics,Texas,26,79,942,Day,Private,583,8,TNCC,3.998001053,1,0.172,1
+1470,Med-Surg,California,4,50,2014,Day,Community,567,14,ACLS,4.616663252,0,0.1645,1
+1471,Med-Surg,Georgia,8,75,1332,Night,Government,765,11,TNCC,3.727970274,0,0.172,0
+1472,ER,Texas,4,88,1026,Rotating,Private,800,9,CEN,3.695476982,1,0.167,0
+1473,ICU,North Carolina,8,78,2136,Night,Community,234,18,PALS,4.018440556,1,0.1605,1
+1474,Med-Surg,Ohio,26,79,2452,Night,Government,921,18,TNCC,4.711553554,0,0.172,1
+1475,ER,Florida,8,74,1748,Rotating,Community,341,5,CEN,3.869522371,1,0.167,1
+1476,Labor & Delivery,California,8,73,2125,Day,Community,384,19,CEN,3.594880113,0,0.167,1
+1477,Pediatrics,Florida,8,86,2477,Night,Private,781,5,CEN,3.697564303,0,0.167,1
+1478,Pediatrics,California,4,63,1259,Day,Government,165,7,PALS,4.788117453,1,0.1605,1
+1479,Pediatrics,Texas,4,61,2224,Rotating,Teaching,874,0,PALS,4.450674927,0,0.1605,0
+1480,ER,Texas,8,44,1350,Night,Community,98,16,PALS,3.879801745,1,0.1605,0
+1481,Pediatrics,Georgia,13,72,1192,Day,Private,734,16,ACLS,4.332943738,1,0.1645,0
+1482,Med-Surg,New York,4,75,1644,Day,Government,131,14,PALS,4.291369434,0,0.1605,0
+1483,Labor & Delivery,Ohio,26,86,2030,Night,Community,883,6,PALS,4.483153968,0,0.1605,1
+1484,Pediatrics,North Carolina,26,59,1009,Rotating,Teaching,382,18,PALS,3.849781332,1,0.1605,0
+1485,ER,New York,8,58,1938,Day,Government,606,2,TNCC,4.796604481,0,0.172,1
+1486,Labor & Delivery,Florida,26,74,1445,Rotating,Government,384,10,PALS,3.964052843,1,0.1605,0
+1487,Pediatrics,Texas,4,82,2074,Night,Private,581,19,ACLS,4.541197481,1,0.1645,1
+1488,ICU,New York,13,56,1018,Day,Community,270,18,CEN,3.52418697,1,0.167,0
+1489,Pediatrics,Texas,13,84,1206,Day,Community,684,8,TNCC,4.058985695,1,0.172,0
+1490,Med-Surg,California,13,82,2266,Day,Government,795,9,BLS,4.027564727,0,0.16,1
+1491,Labor & Delivery,New York,26,73,2426,Rotating,Community,782,1,PALS,4.315226643,0,0.1605,1
+1492,Med-Surg,Florida,8,48,2177,Day,Government,372,0,CEN,3.609104393,0,0.167,0
+1493,ICU,Georgia,26,65,1687,Day,Teaching,900,15,CEN,4.685197061,1,0.167,1
+1494,ICU,New York,8,41,1357,Night,Private,52,17,TNCC,3.826671203,1,0.172,0
+1495,Med-Surg,Texas,13,48,1349,Day,Community,743,16,BLS,4.515556722,0,0.16,0
+1496,Labor & Delivery,Illinois,4,48,941,Rotating,Community,255,5,CCRN,4.704818185,0,0.176,0
+1497,ICU,Illinois,26,79,1411,Night,Private,881,13,ACLS,4.342815434,1,0.1645,1
+1498,ICU,Georgia,4,56,1300,Night,Teaching,89,14,CCRN,4.61132481,1,0.176,0
+1499,Pediatrics,Georgia,13,40,1639,Day,Teaching,108,13,CEN,4.492790468,1,0.167,1
+1500,ER,Ohio,8,64,1501,Night,Teaching,623,2,CCRN,4.033294696,1,0.176,0
+1501,ICU,Georgia,4,82,2370,Day,Teaching,693,18,CEN,4.713287809,1,0.167,1
+1502,Labor & Delivery,Texas,26,79,2482,Night,Teaching,556,11,CCRN,3.942052055,1,0.176,1
+1503,Labor & Delivery,North Carolina,4,81,2365,Rotating,Government,621,1,CEN,4.356819377,1,0.167,1
+1504,Pediatrics,California,4,64,2330,Day,Community,933,2,CEN,4.618096609,1,0.167,1
+1505,Labor & Delivery,New York,26,78,1395,Rotating,Community,892,17,TNCC,4.068433865,1,0.172,0
+1506,Pediatrics,Georgia,8,74,1080,Day,Community,171,0,BLS,3.954151411,0,0.16,0
+1507,ICU,Illinois,26,42,1223,Rotating,Government,528,19,CEN,4.189019015,0,0.167,0
+1508,ICU,California,13,89,1655,Rotating,Private,668,5,ACLS,4.726945242,1,0.1645,1
+1509,ICU,North Carolina,8,76,1069,Night,Teaching,145,4,ACLS,4.894882645,1,0.1645,1
+1510,ICU,Texas,4,83,953,Day,Private,908,0,PALS,4.317625119,1,0.1605,1
+1511,ER,California,26,83,1413,Night,Teaching,463,18,CEN,4.492199308,0,0.167,1
+1512,ER,Texas,13,69,1461,Rotating,Teaching,284,0,CEN,4.854910433,1,0.167,1
+1513,ICU,North Carolina,26,77,882,Day,Private,947,15,CEN,3.647820277,1,0.167,0
+1514,Labor & Delivery,North Carolina,8,73,2445,Rotating,Community,111,11,CCRN,3.848117867,0,0.176,1
+1515,Pediatrics,Ohio,13,51,1746,Rotating,Government,305,7,CEN,4.563350009,1,0.167,1
+1516,Med-Surg,New York,4,58,1698,Rotating,Private,610,15,CEN,4.735616693,1,0.167,1
+1517,Pediatrics,California,8,76,2249,Rotating,Community,954,0,ACLS,4.785543542,1,0.1645,1
+1518,Med-Surg,North Carolina,13,83,2098,Night,Teaching,397,3,BLS,4.122660765,1,0.16,1
+1519,Med-Surg,New York,8,88,1083,Rotating,Community,720,9,BLS,3.634009853,1,0.16,0
+1520,ICU,California,4,56,1779,Night,Teaching,173,10,PALS,4.156672216,1,0.1605,0
+1521,Med-Surg,Texas,13,49,972,Rotating,Teaching,531,16,ACLS,3.846101885,1,0.1645,0
+1522,ICU,North Carolina,26,88,2150,Day,Community,366,6,CEN,3.936794682,1,0.167,1
+1523,ER,Texas,26,86,1886,Rotating,Teaching,553,11,BLS,4.658401335,1,0.16,1
+1524,Labor & Delivery,California,4,51,1896,Rotating,Government,768,6,TNCC,3.613290629,1,0.172,0
+1525,Med-Surg,Ohio,13,55,1562,Day,Community,97,11,TNCC,4.741371826,0,0.172,0
+1526,Labor & Delivery,Texas,4,63,2459,Day,Private,458,14,TNCC,4.141503629,1,0.172,0
+1527,ICU,Florida,4,58,2198,Rotating,Teaching,981,1,CEN,4.394095897,1,0.167,1
+1528,Med-Surg,Florida,8,47,1432,Rotating,Teaching,185,13,CEN,3.634478347,1,0.167,0
+1529,Pediatrics,New York,26,70,2331,Night,Government,250,12,PALS,4.006038618,1,0.1605,1
+1530,ER,Georgia,4,60,1586,Day,Government,299,3,PALS,3.634551379,0,0.1605,0
+1531,ER,Florida,8,56,1742,Day,Private,363,13,PALS,4.942315584,1,0.1605,1
+1532,Med-Surg,Florida,4,62,1811,Night,Teaching,918,13,CCRN,4.710892474,0,0.176,1
+1533,ER,Ohio,4,76,1197,Rotating,Private,417,15,TNCC,4.189449132,0,0.172,0
+1534,Pediatrics,Ohio,4,55,1943,Rotating,Private,478,6,CEN,3.835403822,1,0.167,0
+1535,Labor & Delivery,Georgia,26,45,1733,Day,Teaching,879,18,TNCC,4.900182658,0,0.172,1
+1536,Pediatrics,Illinois,13,47,2260,Night,Private,856,1,PALS,4.016894894,1,0.1605,0
+1537,ER,Georgia,26,64,1475,Rotating,Private,529,9,CEN,3.741476648,1,0.167,0
+1538,Labor & Delivery,Illinois,8,57,1735,Day,Government,363,17,ACLS,4.344746583,1,0.1645,1
+1539,Pediatrics,Ohio,13,64,1264,Rotating,Government,549,16,BLS,4.915661181,1,0.16,1
+1540,ICU,Illinois,8,51,1085,Rotating,Private,770,4,BLS,3.505745436,0,0.16,0
+1541,ICU,Ohio,4,54,1064,Rotating,Teaching,404,11,PALS,3.857187265,0,0.1605,0
+1542,Labor & Delivery,Illinois,13,65,1119,Day,Government,534,5,TNCC,4.907671461,1,0.172,1
+1543,Labor & Delivery,Texas,8,80,1472,Night,Private,260,8,ACLS,3.75662895,1,0.1645,0
+1544,Labor & Delivery,Ohio,4,84,2199,Night,Community,753,19,CEN,3.669865177,1,0.167,1
+1545,ICU,Georgia,8,65,1619,Rotating,Community,93,0,TNCC,4.355280824,1,0.172,1
+1546,Pediatrics,New York,8,86,888,Night,Private,590,14,PALS,4.792765735,0,0.1605,1
+1547,Labor & Delivery,New York,26,71,2477,Rotating,Community,620,5,TNCC,4.215664727,1,0.172,1
+1548,ICU,Ohio,4,49,2026,Day,Government,632,18,PALS,4.991846385,1,0.1605,1
+1549,Labor & Delivery,Florida,26,55,1620,Day,Teaching,141,17,CCRN,4.518757549,0,0.176,0
+1550,Labor & Delivery,North Carolina,13,46,1800,Day,Private,314,5,BLS,3.611112361,0,0.16,0
+1551,Labor & Delivery,New York,4,56,1133,Rotating,Government,944,12,BLS,4.989248198,0,0.16,0
+1552,ICU,Georgia,26,62,1021,Night,Teaching,269,0,TNCC,4.111841355,0,0.172,1
+1553,Pediatrics,Florida,26,65,840,Day,Community,951,12,ACLS,3.931103801,1,0.1645,0
+1554,ICU,New York,13,60,867,Rotating,Community,974,6,CEN,4.336818775,0,0.167,0
+1555,ICU,North Carolina,8,61,1787,Night,Community,491,14,PALS,3.956461388,0,0.1605,0
+1556,Labor & Delivery,California,8,46,1313,Night,Community,450,11,CEN,3.629686261,0,0.167,0
+1557,Med-Surg,California,8,53,2460,Night,Government,449,0,BLS,3.502142515,1,0.16,0
+1558,Med-Surg,Ohio,13,54,2445,Rotating,Government,776,14,ACLS,4.174375029,1,0.1645,1
+1559,Med-Surg,North Carolina,26,46,2421,Rotating,Teaching,948,3,ACLS,4.755295133,0,0.1645,0
+1560,ICU,Georgia,4,48,2455,Rotating,Private,838,12,CEN,4.358472778,1,0.167,0
+1561,Labor & Delivery,Georgia,13,87,1950,Day,Teaching,625,4,BLS,4.998810948,0,0.16,1
+1562,Med-Surg,New York,8,47,2078,Rotating,Private,907,1,CEN,3.930269968,1,0.167,0
+1563,ER,Texas,8,89,1494,Day,Community,853,0,TNCC,3.920682597,0,0.172,0
+1564,ER,Florida,4,62,1839,Day,Community,539,15,ACLS,3.73962419,1,0.1645,0
+1565,ER,North Carolina,13,68,1276,Day,Community,534,5,ACLS,3.746095382,1,0.1645,0
+1566,Pediatrics,New York,8,57,1885,Rotating,Community,806,15,TNCC,3.927779894,1,0.172,0
+1567,Labor & Delivery,Ohio,13,70,1680,Day,Government,519,13,BLS,4.689260068,0,0.16,1
+1568,ICU,North Carolina,26,69,1231,Rotating,Teaching,623,2,ACLS,4.858635186,1,0.1645,1
+1569,ICU,Florida,13,78,2493,Rotating,Private,987,14,CCRN,4.962630755,1,0.176,1
+1570,Labor & Delivery,Illinois,26,74,1067,Day,Private,893,2,CCRN,3.848434481,0,0.176,0
+1571,Pediatrics,Ohio,4,57,1858,Day,Government,731,1,CCRN,4.821946318,1,0.176,1
+1572,Labor & Delivery,New York,26,81,1578,Day,Community,494,0,PALS,3.992382634,0,0.1605,1
+1573,Pediatrics,Texas,26,78,2399,Rotating,Teaching,318,8,PALS,3.669260817,0,0.1605,1
+1574,Med-Surg,North Carolina,4,56,1293,Rotating,Community,316,8,BLS,4.805037388,0,0.16,0
+1575,Med-Surg,Illinois,8,53,2385,Day,Government,103,6,TNCC,4.454158452,1,0.172,0
+1576,Pediatrics,Ohio,4,70,2292,Day,Private,577,2,CEN,3.747096344,1,0.167,1
+1577,Labor & Delivery,New York,13,63,1460,Night,Government,569,17,BLS,4.144746886,1,0.16,1
+1578,Med-Surg,California,4,74,2148,Day,Private,665,10,CEN,3.930886542,0,0.167,1
+1579,Labor & Delivery,Georgia,13,83,2127,Night,Teaching,108,6,BLS,4.605191853,1,0.16,1
+1580,Med-Surg,New York,8,84,2099,Night,Private,874,8,PALS,4.180124346,0,0.1605,1
+1581,Labor & Delivery,California,13,73,1812,Rotating,Teaching,89,0,CCRN,4.983919918,1,0.176,1
+1582,Labor & Delivery,California,4,42,2024,Rotating,Community,286,13,TNCC,3.582117473,1,0.172,0
+1583,ER,Ohio,4,76,2268,Night,Community,435,19,PALS,4.032522899,0,0.1605,1
+1584,Pediatrics,New York,8,82,2147,Night,Government,655,5,TNCC,4.222850251,1,0.172,1
+1585,ICU,Georgia,4,79,1858,Day,Teaching,783,6,CEN,4.254700332,1,0.167,1
+1586,Pediatrics,New York,8,65,1776,Night,Community,765,9,BLS,3.973903734,1,0.16,1
+1587,Labor & Delivery,California,8,62,1281,Day,Teaching,699,6,ACLS,4.593860374,1,0.1645,1
+1588,Labor & Delivery,Florida,4,83,1527,Rotating,Community,349,1,ACLS,4.81212061,1,0.1645,1
+1589,Pediatrics,Illinois,26,78,1279,Day,Community,444,3,TNCC,4.908078953,1,0.172,1
+1590,Labor & Delivery,Texas,13,54,1888,Rotating,Private,256,16,CCRN,4.707640065,1,0.176,1
+1591,Med-Surg,New York,26,88,1831,Night,Government,385,0,CCRN,4.775870296,0,0.176,1
+1592,Labor & Delivery,Illinois,8,43,2124,Night,Private,642,9,TNCC,4.325817951,1,0.172,0
+1593,Pediatrics,Illinois,13,68,1142,Night,Teaching,779,18,PALS,4.73883234,1,0.1605,1
+1594,Pediatrics,North Carolina,26,61,2254,Day,Community,563,14,ACLS,3.955255864,0,0.1645,1
+1595,Pediatrics,Florida,4,64,2247,Rotating,Government,227,9,PALS,4.097718143,0,0.1605,0
+1596,ER,Illinois,26,52,1131,Rotating,Community,445,18,CEN,3.975369521,1,0.167,0
+1597,ER,New York,13,57,1237,Rotating,Community,420,11,ACLS,4.201081003,1,0.1645,0
+1598,ER,Ohio,13,72,2411,Rotating,Private,907,15,CEN,3.928369424,1,0.167,1
+1599,ER,Ohio,13,55,973,Rotating,Teaching,840,8,BLS,4.942417163,0,0.16,0
+1600,ER,North Carolina,13,84,1358,Day,Government,707,14,PALS,3.969266942,1,0.1605,1
+1601,ER,Illinois,26,81,1326,Rotating,Government,367,16,TNCC,3.647066807,0,0.172,0
+1602,ER,New York,4,83,1458,Night,Government,785,13,ACLS,4.290225749,1,0.1645,0
+1603,Pediatrics,New York,4,41,825,Rotating,Teaching,418,17,PALS,3.585648618,1,0.1605,0
+1604,ICU,California,13,74,1619,Night,Government,433,1,TNCC,3.665814749,0,0.172,1
+1605,ER,Florida,4,81,1404,Day,Teaching,111,3,BLS,3.829084084,1,0.16,0
+1606,Pediatrics,Georgia,26,73,1205,Day,Government,855,17,ACLS,4.196525375,1,0.1645,1
+1607,ICU,Texas,4,69,1031,Night,Community,554,6,CEN,4.149876398,1,0.167,0
+1608,ER,Georgia,8,52,1332,Rotating,Teaching,288,12,BLS,4.699537793,1,0.16,0
+1609,ICU,North Carolina,4,52,2373,Day,Private,244,14,CCRN,4.609211981,1,0.176,1
+1610,ICU,California,13,57,1304,Day,Government,727,0,TNCC,4.139477441,1,0.172,0
+1611,Med-Surg,Texas,4,71,2492,Day,Private,271,10,ACLS,4.000556311,0,0.1645,1
+1612,Labor & Delivery,Georgia,4,71,978,Rotating,Teaching,110,9,ACLS,3.974703176,0,0.1645,0
+1613,Med-Surg,New York,4,74,931,Night,Community,178,4,BLS,4.660992631,0,0.16,1
+1614,ICU,Ohio,4,78,2278,Night,Private,734,15,ACLS,3.578108609,1,0.1645,1
+1615,Pediatrics,California,8,85,1147,Rotating,Private,205,10,TNCC,3.519232474,1,0.172,0
+1616,ER,Georgia,26,68,1339,Day,Community,966,5,BLS,4.693316588,1,0.16,1
+1617,Labor & Delivery,North Carolina,13,88,1571,Rotating,Community,427,8,CEN,4.215719564,1,0.167,1
+1618,ER,Illinois,13,68,2229,Rotating,Teaching,671,12,BLS,3.696321708,1,0.16,1
+1619,Pediatrics,North Carolina,4,83,875,Night,Government,830,7,BLS,3.853348902,1,0.16,1
+1620,Labor & Delivery,North Carolina,26,55,1378,Rotating,Private,972,13,CEN,4.89875593,1,0.167,0
+1621,Med-Surg,North Carolina,4,83,1653,Rotating,Private,917,0,CCRN,4.789254463,1,0.176,1
+1622,ICU,Illinois,8,86,2315,Day,Teaching,952,16,TNCC,4.564677575,1,0.172,1
+1623,Pediatrics,Texas,26,49,993,Day,Government,839,4,CCRN,4.223337846,0,0.176,0
+1624,ICU,New York,26,69,1985,Night,Teaching,635,1,CCRN,4.280485439,1,0.176,1
+1625,ICU,Ohio,26,64,1146,Day,Private,486,8,CCRN,4.962866803,0,0.176,0
+1626,ER,Texas,26,78,1750,Rotating,Private,256,3,PALS,4.948655666,0,0.1605,1
+1627,Pediatrics,Georgia,4,59,2184,Rotating,Community,437,16,CCRN,3.822903569,1,0.176,0
+1628,ICU,Georgia,8,44,2407,Rotating,Community,529,16,PALS,4.716656849,1,0.1605,1
+1629,Med-Surg,Ohio,26,40,1910,Night,Government,840,17,CEN,3.795863999,1,0.167,0
+1630,Labor & Delivery,Georgia,13,69,2085,Day,Private,936,15,TNCC,3.820306217,1,0.172,1
+1631,Pediatrics,Florida,13,88,1013,Rotating,Private,887,7,CCRN,4.514139551,1,0.176,0
+1632,ER,Ohio,8,42,2488,Day,Community,389,10,ACLS,4.107501648,0,0.1645,0
+1633,Pediatrics,Illinois,13,84,1372,Day,Teaching,918,17,CEN,4.897316611,1,0.167,1
+1634,ER,Georgia,4,53,1579,Day,Teaching,389,9,PALS,3.633514602,1,0.1605,0
+1635,Labor & Delivery,Georgia,4,69,1061,Day,Private,253,12,TNCC,4.267288461,1,0.172,0
+1636,Med-Surg,California,8,89,1529,Night,Private,210,16,BLS,4.877782296,1,0.16,1
+1637,ICU,California,26,43,1082,Night,Government,589,17,TNCC,4.856170491,1,0.172,0
+1638,Pediatrics,California,13,57,2471,Night,Government,441,9,TNCC,3.73479382,0,0.172,0
+1639,ER,Ohio,13,76,2290,Rotating,Community,818,15,CCRN,4.04995655,1,0.176,1
+1640,Labor & Delivery,Illinois,8,64,2203,Rotating,Private,726,19,CCRN,4.4286821,1,0.176,0
+1641,ICU,Ohio,8,87,1161,Rotating,Teaching,624,4,PALS,3.739092327,1,0.1605,0
+1642,Labor & Delivery,North Carolina,13,40,2272,Night,Government,583,12,PALS,4.952033258,0,0.1605,1
+1643,Med-Surg,New York,26,85,1240,Day,Community,119,17,CCRN,4.872123993,1,0.176,1
+1644,ICU,Illinois,8,54,892,Night,Community,942,16,CCRN,3.750425269,1,0.176,0
+1645,ICU,Illinois,4,48,2444,Rotating,Teaching,454,8,ACLS,3.681733192,0,0.1645,0
+1646,ICU,North Carolina,13,54,1552,Rotating,Government,657,13,ACLS,3.628112724,1,0.1645,0
+1647,ER,Ohio,8,88,1666,Day,Teaching,724,16,CEN,4.864165496,0,0.167,1
+1648,ICU,Ohio,8,63,2247,Night,Community,640,3,CCRN,3.790435715,1,0.176,1
+1649,Labor & Delivery,California,8,43,941,Day,Private,566,17,BLS,4.124427393,1,0.16,0
+1650,ER,Illinois,13,51,2114,Night,Teaching,877,19,ACLS,4.173277048,1,0.1645,0
+1651,ICU,California,4,76,2255,Rotating,Community,169,14,PALS,4.398516566,1,0.1605,1
+1652,Labor & Delivery,New York,4,76,1548,Day,Private,863,10,TNCC,3.607603016,0,0.172,0
+1653,Labor & Delivery,Florida,13,82,1452,Day,Private,739,11,CEN,3.840137926,1,0.167,0
+1654,Pediatrics,California,8,45,1500,Night,Government,737,8,ACLS,4.89723558,1,0.1645,0
+1655,Labor & Delivery,Ohio,13,78,1797,Night,Government,951,12,TNCC,4.862615161,0,0.172,1
+1656,Med-Surg,Georgia,13,85,848,Night,Community,266,14,TNCC,4.671935971,1,0.172,1
+1657,ICU,Texas,8,63,2125,Rotating,Teaching,105,14,ACLS,3.529101868,1,0.1645,0
+1658,ICU,Florida,13,50,1680,Night,Private,415,4,BLS,3.990510153,0,0.16,0
+1659,ICU,New York,26,52,2013,Rotating,Government,748,18,BLS,4.441938103,0,0.16,1
+1660,Labor & Delivery,Georgia,4,73,1959,Night,Government,553,19,CEN,3.912785318,0,0.167,1
+1661,Labor & Delivery,Ohio,26,64,1354,Night,Teaching,793,13,BLS,4.864380043,1,0.16,0
+1662,ICU,Florida,26,46,1203,Rotating,Government,816,16,CEN,4.450834193,1,0.167,0
+1663,ER,North Carolina,26,43,1691,Night,Community,974,17,PALS,3.607860076,1,0.1605,0
+1664,ER,Ohio,13,47,1664,Rotating,Teaching,504,2,ACLS,4.863508383,1,0.1645,0
+1665,Med-Surg,California,8,59,1401,Rotating,Private,153,1,TNCC,4.936649987,1,0.172,0
+1666,Pediatrics,Georgia,13,68,1140,Night,Community,126,0,CEN,3.616568628,1,0.167,0
+1667,Med-Surg,Ohio,4,84,1503,Night,Private,279,9,BLS,4.298540352,0,0.16,1
+1668,ICU,Georgia,13,85,1117,Day,Private,963,18,CEN,3.955046423,1,0.167,0
+1669,ICU,New York,13,49,1417,Night,Government,307,16,CCRN,4.089258615,1,0.176,0
+1670,ICU,Texas,13,82,2186,Day,Community,313,11,CEN,3.769476827,1,0.167,1
+1671,Pediatrics,California,13,73,1181,Night,Community,380,0,BLS,4.367108153,1,0.16,1
+1672,Labor & Delivery,California,26,65,1032,Rotating,Teaching,231,11,CCRN,4.93696903,1,0.176,0
+1673,Pediatrics,Georgia,8,80,2167,Rotating,Community,942,16,CCRN,4.2546089,1,0.176,1
+1674,Med-Surg,New York,4,88,2372,Day,Teaching,817,2,BLS,3.624371872,0,0.16,1
+1675,Labor & Delivery,New York,4,42,1616,Night,Community,599,10,CCRN,4.430002,1,0.176,1
+1676,Labor & Delivery,Florida,4,45,1352,Day,Private,737,16,ACLS,4.010334492,0,0.1645,0
+1677,Med-Surg,Texas,13,44,2352,Night,Teaching,76,2,TNCC,4.783887784,1,0.172,1
+1678,Labor & Delivery,Ohio,4,44,1655,Night,Community,325,7,ACLS,4.152017222,0,0.1645,0
+1679,ER,Florida,26,86,1618,Rotating,Teaching,701,19,ACLS,3.789259413,0,0.1645,0
+1680,Med-Surg,Ohio,8,62,2394,Day,Government,348,3,BLS,3.786658434,1,0.16,0
+1681,Med-Surg,Ohio,13,88,982,Rotating,Government,848,6,BLS,4.653146271,1,0.16,1
+1682,ER,Ohio,13,48,1864,Rotating,Teaching,140,13,TNCC,3.898381397,0,0.172,0
+1683,Pediatrics,Florida,26,74,2374,Rotating,Teaching,529,13,CEN,4.650850091,1,0.167,1
+1684,Pediatrics,California,4,59,1196,Day,Private,622,3,ACLS,3.808830966,1,0.1645,0
+1685,Pediatrics,New York,13,88,1578,Night,Community,507,15,CCRN,3.982529553,0,0.176,1
+1686,Labor & Delivery,California,13,81,2317,Night,Government,500,0,TNCC,4.198230459,1,0.172,1
+1687,ER,Texas,26,74,2482,Day,Government,414,16,ACLS,4.914793775,1,0.1645,1
+1688,Med-Surg,Florida,26,89,1706,Night,Community,908,9,CEN,4.897597137,1,0.167,1
+1689,Med-Surg,North Carolina,4,57,2156,Day,Government,724,15,CCRN,3.810307813,1,0.176,0
+1690,Med-Surg,Texas,8,56,926,Day,Government,400,15,ACLS,4.037328562,1,0.1645,0
+1691,Labor & Delivery,New York,8,63,2381,Night,Teaching,704,7,PALS,3.724099083,1,0.1605,1
+1692,Labor & Delivery,New York,4,42,2380,Rotating,Government,449,6,TNCC,4.264977619,0,0.172,1
+1693,Pediatrics,Illinois,8,71,800,Day,Government,302,5,BLS,4.190873826,0,0.16,0
+1694,Labor & Delivery,Texas,26,74,1991,Day,Government,830,15,ACLS,4.851140244,1,0.1645,1
+1695,Pediatrics,North Carolina,26,77,2443,Day,Community,930,19,CCRN,4.895008067,1,0.176,1
+1696,Pediatrics,California,26,52,818,Day,Private,852,15,CCRN,4.075351087,1,0.176,0
+1697,Med-Surg,Georgia,8,86,2155,Night,Teaching,508,6,TNCC,4.237606915,0,0.172,1
+1698,Labor & Delivery,North Carolina,8,64,1383,Night,Private,748,8,TNCC,4.844354374,0,0.172,0
+1699,Pediatrics,Texas,13,48,1255,Day,Government,966,13,CCRN,4.710061712,1,0.176,0
+1700,ER,Florida,13,43,1756,Rotating,Government,548,10,CCRN,3.505484467,1,0.176,0
+1701,ER,New York,13,53,1932,Night,Government,999,13,CCRN,3.980089346,0,0.176,0
+1702,Labor & Delivery,New York,8,76,2091,Rotating,Private,975,6,ACLS,4.132661363,1,0.1645,1
+1703,Med-Surg,Texas,13,73,1244,Rotating,Community,557,0,CCRN,3.844574426,1,0.176,0
+1704,Med-Surg,North Carolina,26,50,2063,Day,Community,353,12,BLS,3.799357424,1,0.16,0
+1705,Pediatrics,Texas,8,80,2124,Night,Teaching,550,19,CCRN,3.55667676,1,0.176,1
+1706,Labor & Delivery,Ohio,4,42,1401,Day,Private,852,2,BLS,4.465054588,1,0.16,0
+1707,ER,Texas,8,67,902,Day,Community,647,19,ACLS,3.893765436,1,0.1645,0
+1708,Pediatrics,Ohio,13,68,1787,Rotating,Teaching,215,3,TNCC,3.578520768,1,0.172,1
+1709,Pediatrics,North Carolina,8,48,2073,Rotating,Government,464,10,BLS,3.846468966,1,0.16,0
+1710,ICU,Florida,13,42,2276,Rotating,Government,511,1,ACLS,4.702870929,1,0.1645,1
+1711,Labor & Delivery,Florida,13,64,1319,Day,Teaching,969,13,CCRN,4.777233772,1,0.176,1
+1712,Pediatrics,California,4,73,1976,Day,Community,163,11,ACLS,4.224599368,1,0.1645,1
+1713,ER,Texas,4,51,1658,Day,Private,482,16,CCRN,4.124106006,1,0.176,0
+1714,ICU,North Carolina,26,81,973,Day,Teaching,405,11,ACLS,4.96678054,1,0.1645,1
+1715,ER,North Carolina,13,48,2166,Day,Community,977,11,TNCC,3.800846989,1,0.172,0
+1716,Med-Surg,California,8,54,2493,Day,Teaching,744,0,BLS,3.823038924,0,0.16,0
+1717,ICU,Georgia,4,79,1804,Day,Community,256,12,TNCC,3.937800766,0,0.172,1
+1718,ICU,North Carolina,4,64,1230,Day,Government,817,13,PALS,3.759135977,1,0.1605,0
+1719,Pediatrics,Illinois,13,44,1526,Night,Teaching,284,1,CCRN,4.069048397,1,0.176,0
+1720,Med-Surg,Florida,8,50,1649,Night,Private,491,11,BLS,4.86625134,1,0.16,0
+1721,Pediatrics,New York,4,73,2481,Night,Teaching,404,15,TNCC,4.423021761,1,0.172,1
+1722,Labor & Delivery,Ohio,4,63,2147,Night,Government,564,3,BLS,4.117919823,1,0.16,0
+1723,ER,Illinois,8,54,1789,Day,Government,257,7,PALS,4.901616192,1,0.1605,1
+1724,ER,New York,4,77,2496,Day,Community,758,1,CEN,3.572696349,0,0.167,1
+1725,Pediatrics,Illinois,8,47,1438,Rotating,Government,902,9,CCRN,3.815414267,1,0.176,0
+1726,ER,California,13,44,1219,Rotating,Community,174,8,CCRN,4.348832908,1,0.176,0
+1727,ER,California,4,87,1393,Night,Government,187,14,ACLS,4.423328935,0,0.1645,1
+1728,Labor & Delivery,Ohio,13,65,1284,Rotating,Community,388,12,CCRN,3.55933626,1,0.176,0
+1729,Med-Surg,Florida,8,57,2482,Night,Private,586,16,CCRN,4.104558137,1,0.176,0
+1730,ICU,Georgia,13,45,1211,Day,Community,117,15,TNCC,4.473730947,0,0.172,0
+1731,Pediatrics,North Carolina,13,76,1735,Day,Community,622,1,CCRN,4.54710582,0,0.176,1
+1732,Pediatrics,Ohio,13,87,1907,Rotating,Private,590,19,CCRN,4.457209854,1,0.176,1
+1733,Labor & Delivery,Georgia,26,52,1936,Day,Community,432,19,PALS,3.980844837,1,0.1605,0
+1734,Labor & Delivery,New York,8,67,1131,Day,Community,68,13,PALS,3.640280185,0,0.1605,0
+1735,ICU,North Carolina,8,44,2201,Night,Private,732,2,BLS,4.14066867,0,0.16,0
+1736,Med-Surg,Illinois,8,52,1454,Rotating,Government,499,11,BLS,3.693131656,1,0.16,0
+1737,Pediatrics,Ohio,8,56,840,Day,Teaching,123,7,CCRN,4.921435488,1,0.176,0
+1738,Labor & Delivery,Georgia,8,89,1758,Rotating,Community,622,1,CCRN,4.212756299,1,0.176,1
+1739,Pediatrics,Texas,4,79,904,Day,Government,988,3,ACLS,3.975888762,0,0.1645,0
+1740,ER,Texas,4,84,1001,Night,Teaching,714,13,BLS,4.649456107,1,0.16,1
+1741,Pediatrics,Florida,4,71,1249,Day,Private,325,15,TNCC,4.246922889,1,0.172,1
+1742,Med-Surg,Georgia,13,68,2089,Rotating,Community,97,18,CCRN,3.965051036,1,0.176,0
+1743,Med-Surg,Ohio,13,42,1709,Rotating,Community,260,1,TNCC,4.717951614,1,0.172,0
+1744,Pediatrics,New York,8,79,1009,Night,Private,904,11,CCRN,4.800728227,1,0.176,1
+1745,ER,Texas,26,73,1362,Day,Community,969,13,TNCC,4.509512249,1,0.172,1
+1746,Med-Surg,Florida,8,79,1941,Night,Teaching,700,5,CEN,3.570446634,1,0.167,1
+1747,Labor & Delivery,Ohio,4,66,1512,Rotating,Teaching,671,12,TNCC,4.34948432,1,0.172,1
+1748,Pediatrics,Florida,8,52,2200,Night,Private,744,3,BLS,4.644942368,1,0.16,1
+1749,ER,New York,13,84,2374,Day,Community,589,17,CCRN,3.704754518,1,0.176,1
+1750,Labor & Delivery,Texas,8,72,2363,Day,Government,758,11,BLS,3.843006127,1,0.16,1
+1751,Pediatrics,North Carolina,4,45,1570,Night,Community,240,19,TNCC,4.823742658,0,0.172,0
+1752,ER,Texas,8,63,1907,Rotating,Private,364,18,PALS,3.530182583,1,0.1605,1
+1753,Labor & Delivery,Texas,13,58,1253,Rotating,Government,950,7,PALS,4.629090707,0,0.1605,0
+1754,Med-Surg,Georgia,26,55,1466,Night,Teaching,612,6,PALS,4.210659939,1,0.1605,0
+1755,Pediatrics,California,4,79,1428,Day,Teaching,710,15,CCRN,4.170158238,0,0.176,1
+1756,Pediatrics,Georgia,8,67,2337,Day,Government,829,18,ACLS,3.510644799,1,0.1645,1
+1757,Med-Surg,Texas,13,72,2428,Day,Government,611,5,CEN,4.729097346,1,0.167,1
+1758,ICU,Illinois,4,87,1186,Day,Private,949,19,TNCC,4.039737351,1,0.172,0
+1759,Labor & Delivery,California,4,80,2173,Rotating,Community,807,10,ACLS,4.311148447,1,0.1645,1
+1760,Med-Surg,North Carolina,13,52,1095,Day,Teaching,162,4,PALS,4.51595103,1,0.1605,0
+1761,Pediatrics,Ohio,8,82,1057,Night,Community,219,15,TNCC,4.553944365,1,0.172,1
+1762,Labor & Delivery,Georgia,8,84,1904,Night,Teaching,517,6,ACLS,4.933970088,1,0.1645,1
+1763,Labor & Delivery,California,8,64,1067,Night,Community,727,4,BLS,4.29700993,0,0.16,0
+1764,ICU,California,4,81,1218,Night,Teaching,970,10,PALS,4.099579326,1,0.1605,0
+1765,Pediatrics,Georgia,26,75,1034,Day,Community,63,14,ACLS,4.93055544,1,0.1645,1
+1766,ER,Georgia,4,66,2134,Rotating,Private,764,2,CCRN,4.463165353,0,0.176,1
+1767,ICU,California,8,77,1785,Day,Teaching,337,4,BLS,3.947225534,1,0.16,1
+1768,ICU,Florida,4,46,2180,Rotating,Private,956,4,PALS,3.689696368,1,0.1605,0
+1769,ER,North Carolina,26,44,2036,Day,Teaching,238,8,CEN,4.763831752,1,0.167,1
+1770,ER,Illinois,4,82,1373,Rotating,Teaching,963,14,PALS,4.043272404,1,0.1605,0
+1771,ICU,New York,13,84,848,Night,Teaching,204,2,CCRN,4.490704582,1,0.176,1
+1772,Labor & Delivery,Texas,8,70,1950,Night,Community,616,5,CEN,4.206224629,0,0.167,1
+1773,Med-Surg,North Carolina,8,62,1022,Rotating,Teaching,743,16,CEN,3.79839467,0,0.167,0
+1774,Med-Surg,Georgia,8,81,1720,Rotating,Private,771,7,CEN,4.402529913,1,0.167,1
+1775,ICU,California,4,49,2102,Rotating,Community,937,10,TNCC,3.591024603,0,0.172,0
+1776,Labor & Delivery,New York,4,71,2231,Night,Community,520,5,TNCC,4.12001369,0,0.172,1
+1777,ER,Georgia,4,82,2328,Night,Teaching,124,7,CEN,4.319922409,1,0.167,1
+1778,ICU,Florida,8,69,2117,Day,Government,326,9,BLS,4.154070461,1,0.16,1
+1779,Pediatrics,New York,4,78,1076,Rotating,Community,989,2,CEN,4.623008263,1,0.167,1
+1780,Labor & Delivery,California,8,70,2261,Rotating,Teaching,694,13,ACLS,4.741887432,1,0.1645,1
+1781,Pediatrics,North Carolina,4,57,1930,Rotating,Private,392,13,CEN,4.656864611,1,0.167,1
+1782,Pediatrics,Ohio,8,75,2481,Night,Government,474,9,TNCC,3.558219422,1,0.172,1
+1783,ICU,North Carolina,13,41,1219,Rotating,Community,620,11,TNCC,3.791193156,1,0.172,0
+1784,Labor & Delivery,North Carolina,4,53,1410,Rotating,Government,560,5,ACLS,4.304911264,1,0.1645,0
+1785,Pediatrics,Illinois,8,52,2252,Night,Community,906,11,ACLS,4.902233061,1,0.1645,1
+1786,Labor & Delivery,New York,13,68,1174,Rotating,Government,231,13,PALS,4.752435163,1,0.1605,1
+1787,Med-Surg,Georgia,13,51,872,Day,Government,507,1,BLS,4.763801763,0,0.16,0
+1788,Pediatrics,California,26,78,2457,Night,Private,967,8,BLS,3.954812291,1,0.16,1
+1789,Pediatrics,Georgia,4,41,1853,Night,Government,900,9,BLS,4.144171846,1,0.16,0
+1790,Labor & Delivery,California,8,71,2011,Night,Private,882,16,CCRN,4.206058921,1,0.176,1
+1791,Med-Surg,Texas,26,52,2187,Day,Teaching,113,16,TNCC,3.736057375,1,0.172,0
+1792,Pediatrics,Ohio,4,85,2274,Night,Community,888,2,BLS,3.546602195,1,0.16,1
+1793,ICU,Texas,13,66,994,Night,Private,309,18,PALS,4.920354349,0,0.1605,1
+1794,Labor & Delivery,North Carolina,4,88,1979,Night,Community,242,0,PALS,3.861068878,0,0.1605,1
+1795,Labor & Delivery,Ohio,8,80,1995,Night,Private,704,11,BLS,3.859923356,1,0.16,1
+1796,Pediatrics,Illinois,13,56,1646,Day,Community,665,6,ACLS,3.625068581,1,0.1645,0
+1797,Med-Surg,Texas,26,79,1864,Rotating,Private,455,3,PALS,4.892761628,0,0.1605,1
+1798,Pediatrics,Illinois,4,70,1886,Rotating,Community,775,9,ACLS,4.369605672,1,0.1645,0
+1799,ER,Georgia,4,73,822,Night,Teaching,803,12,TNCC,4.500555286,0,0.172,1
+1800,Pediatrics,North Carolina,26,63,1159,Day,Community,992,1,CCRN,4.867365331,1,0.176,1
+1801,ER,Florida,4,84,1898,Night,Teaching,770,9,PALS,4.018430253,0,0.1605,1
+1802,ICU,Florida,4,74,1359,Rotating,Teaching,142,3,ACLS,4.432260967,1,0.1645,1
+1803,Labor & Delivery,Ohio,4,87,1471,Rotating,Teaching,479,17,BLS,3.558199182,1,0.16,0
+1804,Labor & Delivery,Ohio,13,45,1941,Day,Government,703,4,TNCC,3.780158792,1,0.172,0
+1805,Med-Surg,Texas,13,58,2435,Rotating,Community,483,18,CEN,4.746868708,1,0.167,1
+1806,Pediatrics,Florida,8,69,2203,Night,Government,453,1,CEN,4.650152535,1,0.167,1
+1807,ICU,New York,4,46,1478,Day,Government,483,11,BLS,4.025964037,1,0.16,0
+1808,ER,New York,8,49,2113,Rotating,Community,161,16,TNCC,4.065215942,1,0.172,0
+1809,Med-Surg,Georgia,13,80,1239,Night,Teaching,978,9,TNCC,4.30033165,1,0.172,0
+1810,ICU,New York,4,71,2491,Day,Government,424,1,TNCC,3.500361507,1,0.172,1
+1811,ICU,Georgia,8,73,1732,Night,Government,108,5,TNCC,3.861866504,1,0.172,0
+1812,ER,Florida,4,67,806,Rotating,Private,92,7,CEN,3.812347713,1,0.167,0
+1813,ER,New York,4,54,2019,Night,Community,256,18,ACLS,3.87572442,0,0.1645,0
+1814,Labor & Delivery,Illinois,26,69,1220,Day,Government,829,10,TNCC,4.708858764,1,0.172,1
+1815,Pediatrics,California,8,76,2391,Night,Community,345,11,ACLS,3.919510785,0,0.1645,1
+1816,Med-Surg,Ohio,13,68,1632,Rotating,Community,167,8,TNCC,3.787281983,0,0.172,0
+1817,Pediatrics,North Carolina,8,61,2016,Day,Government,581,1,PALS,4.256395191,0,0.1605,1
+1818,Med-Surg,Texas,8,43,1358,Day,Community,271,7,CCRN,4.798467555,0,0.176,0
+1819,ICU,Georgia,8,59,1971,Rotating,Teaching,215,10,PALS,3.862024556,0,0.1605,0
+1820,ER,Illinois,26,71,2492,Night,Government,692,3,CCRN,3.617804364,1,0.176,1
+1821,ER,New York,4,75,2025,Night,Government,205,9,PALS,4.034607104,0,0.1605,1
+1822,ICU,North Carolina,13,89,2267,Rotating,Government,233,19,TNCC,4.621477737,1,0.172,1
+1823,ICU,North Carolina,26,43,1713,Day,Private,139,15,ACLS,4.326035817,0,0.1645,1
+1824,Med-Surg,California,13,66,2242,Rotating,Private,143,7,CCRN,4.725190054,1,0.176,1
+1825,ICU,Texas,26,56,2250,Day,Private,62,3,CEN,4.939388221,1,0.167,1
+1826,Med-Surg,Illinois,4,51,1806,Day,Private,883,9,BLS,4.688993715,1,0.16,1
+1827,Pediatrics,Texas,13,61,2302,Night,Government,854,11,CCRN,4.405704618,1,0.176,1
+1828,ER,Georgia,8,56,2298,Rotating,Teaching,994,13,CCRN,4.240012382,1,0.176,0
+1829,ER,Georgia,26,49,925,Day,Community,791,15,CEN,3.56010363,1,0.167,0
+1830,ER,Ohio,13,40,1194,Night,Community,883,17,TNCC,4.976482968,0,0.172,0
+1831,Pediatrics,Florida,4,61,1616,Rotating,Government,853,11,PALS,4.075221684,1,0.1605,0
+1832,Pediatrics,Georgia,13,65,1680,Rotating,Teaching,487,17,PALS,3.728342321,1,0.1605,0
+1833,Labor & Delivery,New York,26,57,1375,Day,Community,587,6,ACLS,4.500063283,1,0.1645,0
+1834,Med-Surg,North Carolina,4,89,1124,Day,Teaching,636,19,TNCC,3.926432434,1,0.172,0
+1835,Med-Surg,Illinois,8,53,2215,Day,Government,925,6,CEN,4.378667406,1,0.167,1
+1836,Labor & Delivery,Illinois,26,86,1729,Rotating,Private,985,8,TNCC,4.380151862,1,0.172,1
+1837,ER,California,26,68,2451,Day,Teaching,860,0,TNCC,4.168594731,1,0.172,0
+1838,Med-Surg,North Carolina,4,51,2263,Rotating,Community,199,5,PALS,4.754177923,1,0.1605,1
+1839,Med-Surg,California,26,75,2027,Night,Community,709,5,CEN,3.897450592,0,0.167,1
+1840,ER,California,13,74,2309,Rotating,Community,57,11,BLS,4.172948887,1,0.16,1
+1841,ICU,North Carolina,8,51,1632,Day,Private,78,11,CCRN,4.306538193,1,0.176,0
+1842,ICU,Texas,13,46,1854,Rotating,Teaching,345,9,PALS,4.495437081,0,0.1605,0
+1843,Labor & Delivery,New York,4,68,2211,Day,Teaching,975,5,CEN,4.675957776,0,0.167,1
+1844,Pediatrics,Texas,26,50,2448,Night,Community,770,16,ACLS,4.092210924,1,0.1645,0
+1845,Med-Surg,New York,8,72,2257,Day,Teaching,689,18,CCRN,4.469070416,1,0.176,1
+1846,Med-Surg,Illinois,4,45,1636,Day,Community,389,17,CCRN,3.72591643,0,0.176,0
+1847,Labor & Delivery,Georgia,13,86,1725,Day,Teaching,677,5,PALS,4.898972151,1,0.1605,1
+1848,Labor & Delivery,Georgia,26,54,2199,Day,Private,488,18,ACLS,4.07458821,0,0.1645,0
+1849,Med-Surg,Texas,26,71,2167,Day,Private,193,9,PALS,4.594282133,1,0.1605,1
+1850,ER,Texas,4,50,1242,Day,Government,991,7,TNCC,3.530511623,1,0.172,0
+1851,ER,Texas,13,62,2402,Night,Government,879,5,CEN,3.807780714,1,0.167,0
+1852,Pediatrics,Florida,26,65,874,Night,Government,796,6,ACLS,4.230623816,1,0.1645,1
+1853,Med-Surg,Ohio,13,73,1356,Rotating,Teaching,568,0,CCRN,4.817378702,1,0.176,1
+1854,Med-Surg,North Carolina,8,85,2489,Day,Private,94,17,PALS,4.290882725,1,0.1605,1
+1855,Med-Surg,New York,26,73,1978,Rotating,Private,288,19,CCRN,4.894805723,0,0.176,1
+1856,Med-Surg,Georgia,8,68,2253,Night,Private,993,11,ACLS,4.225695345,1,0.1645,0
+1857,Labor & Delivery,New York,26,43,1162,Night,Community,204,15,CCRN,4.235673645,1,0.176,0
+1858,ICU,Texas,4,56,1247,Day,Teaching,230,9,PALS,3.679620183,1,0.1605,0
+1859,Med-Surg,Florida,26,74,2057,Day,Teaching,264,9,PALS,4.703984366,1,0.1605,1
+1860,ICU,Texas,26,52,2386,Rotating,Government,137,13,BLS,3.870448119,0,0.16,0
+1861,ER,New York,13,80,1061,Night,Community,305,19,CCRN,4.849418734,0,0.176,1
+1862,Pediatrics,Ohio,13,78,924,Rotating,Community,560,9,BLS,4.86623633,0,0.16,1
+1863,ER,Georgia,8,54,1710,Rotating,Private,122,9,BLS,4.914965168,1,0.16,0
+1864,Med-Surg,Ohio,8,68,1044,Rotating,Government,980,10,CCRN,4.280345734,1,0.176,0
+1865,ER,North Carolina,8,68,1341,Day,Teaching,228,1,ACLS,4.515640677,1,0.1645,1
+1866,Labor & Delivery,Illinois,26,50,1284,Night,Community,261,19,TNCC,4.66777382,1,0.172,0
+1867,ICU,Florida,26,71,921,Rotating,Private,854,7,PALS,3.696521928,1,0.1605,0
+1868,Med-Surg,Ohio,8,41,924,Night,Teaching,283,6,CEN,4.401435792,1,0.167,0
+1869,Labor & Delivery,Florida,4,86,2372,Night,Private,514,7,BLS,3.551446852,0,0.16,1
+1870,ICU,Texas,4,53,969,Rotating,Teaching,800,0,ACLS,4.246349125,1,0.1645,0
+1871,Labor & Delivery,Illinois,26,59,923,Rotating,Private,272,1,CCRN,3.732264022,0,0.176,0
+1872,ER,New York,4,61,1858,Day,Teaching,680,17,ACLS,3.774384389,0,0.1645,0
+1873,Med-Surg,Ohio,4,50,1910,Night,Government,874,14,ACLS,4.04757135,1,0.1645,0
+1874,ER,Ohio,8,66,1445,Rotating,Teaching,313,0,CCRN,4.14865575,1,0.176,0
+1875,Pediatrics,California,4,42,1585,Rotating,Teaching,256,4,CEN,4.434758637,1,0.167,0
+1876,Med-Surg,Georgia,4,56,1000,Night,Teaching,656,1,CCRN,3.611642628,1,0.176,0
+1877,ER,New York,26,83,1168,Rotating,Private,934,19,CEN,4.255537642,1,0.167,1
+1878,Med-Surg,Ohio,26,67,1596,Night,Community,783,2,CCRN,3.773937695,1,0.176,0
+1879,ICU,Ohio,26,68,876,Rotating,Teaching,415,18,BLS,4.360962763,1,0.16,0
+1880,Med-Surg,New York,4,60,858,Night,Teaching,325,17,CEN,4.456106918,1,0.167,0
+1881,Med-Surg,Illinois,8,86,1230,Rotating,Government,429,17,BLS,4.335063885,1,0.16,0
+1882,ICU,Florida,13,55,1437,Rotating,Teaching,792,13,CEN,4.607443266,0,0.167,0
+1883,ER,New York,26,76,2323,Day,Government,358,7,CEN,4.003413866,1,0.167,1
+1884,Med-Surg,Florida,26,59,908,Night,Teaching,680,11,CCRN,4.647659887,1,0.176,0
+1885,Labor & Delivery,Illinois,26,45,1807,Day,Private,317,9,CEN,4.149150623,1,0.167,1
+1886,Med-Surg,Illinois,8,58,2101,Rotating,Community,994,19,BLS,4.226276747,1,0.16,0
+1887,ER,North Carolina,13,44,867,Night,Community,834,16,CCRN,4.472153191,1,0.176,0
+1888,ICU,Texas,13,42,1892,Night,Community,113,10,PALS,3.527537576,0,0.1605,0
+1889,ER,California,26,40,1988,Rotating,Private,859,1,BLS,4.480991332,1,0.16,0
+1890,Pediatrics,Illinois,4,77,2312,Rotating,Government,399,3,PALS,4.427877724,1,0.1605,1
+1891,Med-Surg,North Carolina,26,54,1104,Rotating,Community,974,0,ACLS,3.964770675,0,0.1645,0
+1892,Med-Surg,North Carolina,26,73,1473,Rotating,Private,964,14,CCRN,3.628691427,1,0.176,0
+1893,ICU,North Carolina,4,74,1164,Night,Private,543,12,ACLS,3.636403175,1,0.1645,0
+1894,Med-Surg,Illinois,4,88,1620,Day,Teaching,572,7,CCRN,4.88483562,0,0.176,1
+1895,Labor & Delivery,Florida,26,64,2202,Night,Government,147,3,CCRN,4.533918982,1,0.176,1
+1896,Labor & Delivery,Illinois,8,63,1142,Night,Private,995,9,BLS,3.690653921,1,0.16,0
+1897,ER,New York,8,51,1746,Night,Government,120,18,PALS,4.035084754,1,0.1605,0
+1898,ICU,Texas,4,57,1698,Night,Community,413,17,CCRN,4.388724491,1,0.176,1
+1899,Pediatrics,Texas,26,54,2377,Rotating,Community,619,4,PALS,4.753357558,0,0.1605,1
+1900,ER,New York,8,83,2177,Day,Community,851,18,CCRN,3.565491393,0,0.176,1
+1901,ICU,Ohio,26,55,2239,Night,Teaching,812,15,PALS,3.854949697,1,0.1605,0
+1902,ICU,Illinois,26,66,1932,Night,Teaching,325,0,ACLS,4.834623485,1,0.1645,1
+1903,ER,Georgia,26,47,2386,Day,Government,99,11,BLS,3.513748325,1,0.16,0
+1904,ER,California,8,85,1561,Rotating,Government,407,1,CCRN,3.802098654,1,0.176,0
+1905,Med-Surg,North Carolina,13,64,2320,Night,Teaching,777,7,TNCC,4.938536264,1,0.172,1
+1906,Pediatrics,Illinois,26,56,1140,Rotating,Private,955,17,PALS,4.42010277,1,0.1605,0
+1907,Labor & Delivery,Texas,8,68,1741,Night,Government,977,15,PALS,3.89250705,0,0.1605,0
+1908,Med-Surg,California,13,47,1182,Night,Government,613,4,TNCC,3.600486642,0,0.172,0
+1909,ICU,Georgia,4,54,1803,Day,Community,832,12,BLS,3.542287011,0,0.16,0
+1910,Pediatrics,Ohio,8,66,2356,Day,Government,534,18,PALS,3.867117619,1,0.1605,1
+1911,Pediatrics,Florida,13,85,1099,Rotating,Government,133,2,BLS,4.822228729,0,0.16,1
+1912,ER,Florida,8,89,938,Night,Private,948,7,PALS,4.123870481,1,0.1605,0
+1913,Pediatrics,Georgia,13,46,1158,Rotating,Government,854,11,CEN,4.580500054,1,0.167,0
+1914,Pediatrics,Illinois,13,42,1635,Day,Private,687,1,PALS,4.877427553,1,0.1605,1
+1915,ICU,Illinois,8,68,2322,Day,Community,857,10,CEN,4.112060692,1,0.167,1
+1916,Med-Surg,California,4,83,2208,Day,Teaching,633,11,CCRN,3.786916057,1,0.176,1
+1917,Pediatrics,California,26,63,2427,Day,Community,345,17,BLS,4.275676896,1,0.16,0
+1918,ER,Ohio,13,42,2103,Day,Private,285,12,PALS,4.862125531,1,0.1605,1
+1919,Med-Surg,Illinois,26,59,2460,Rotating,Private,105,4,ACLS,4.706561621,1,0.1645,1
+1920,ER,Texas,4,85,1282,Rotating,Government,968,11,ACLS,3.598744765,1,0.1645,0
+1921,Pediatrics,Florida,26,54,1708,Day,Government,409,1,TNCC,4.5388592,1,0.172,1
+1922,Med-Surg,Ohio,26,64,1934,Night,Teaching,956,4,ACLS,4.357846284,1,0.1645,1
+1923,Pediatrics,North Carolina,8,69,1665,Night,Private,159,6,CEN,4.861194765,1,0.167,1
+1924,ICU,California,8,53,938,Night,Private,241,11,ACLS,3.683722125,1,0.1645,0
+1925,Med-Surg,North Carolina,4,46,1795,Night,Community,953,15,ACLS,4.30105417,1,0.1645,0
+1926,ER,Texas,8,56,1234,Night,Teaching,142,7,ACLS,4.81919404,1,0.1645,0
+1927,ICU,Illinois,13,83,1308,Day,Community,911,8,PALS,4.11503568,1,0.1605,0
+1928,Labor & Delivery,New York,4,59,1072,Rotating,Government,617,14,TNCC,4.222992377,1,0.172,0
+1929,ER,California,8,75,1922,Day,Government,109,4,BLS,3.605691017,1,0.16,1
+1930,Pediatrics,Ohio,8,48,903,Night,Community,699,12,TNCC,3.917215461,1,0.172,0
+1931,ER,New York,4,77,2037,Night,Government,88,4,CEN,3.986759974,1,0.167,1
+1932,Labor & Delivery,Texas,13,87,2487,Rotating,Community,589,10,PALS,4.917683673,1,0.1605,1
+1933,ER,North Carolina,4,61,1561,Day,Private,98,9,CCRN,3.924001041,0,0.176,0
+1934,ICU,Georgia,8,41,1586,Rotating,Private,469,19,PALS,4.191303103,1,0.1605,1
+1935,ER,Florida,8,63,964,Night,Government,686,12,ACLS,4.506956635,1,0.1645,1
+1936,Med-Surg,Georgia,4,47,1798,Night,Teaching,62,8,ACLS,3.743275059,0,0.1645,0
+1937,Labor & Delivery,Georgia,13,50,1319,Rotating,Private,85,13,CEN,4.229663581,1,0.167,0
+1938,ER,Georgia,13,52,2107,Night,Government,150,17,CCRN,4.607808559,1,0.176,1
+1939,Labor & Delivery,Texas,26,56,1316,Day,Teaching,843,14,PALS,4.80028282,1,0.1605,0
+1940,ICU,Florida,13,47,1456,Night,Government,135,9,CCRN,4.439388912,1,0.176,0
+1941,Med-Surg,Texas,4,60,1412,Night,Community,565,6,BLS,4.503580273,1,0.16,0
+1942,Pediatrics,Georgia,13,57,963,Day,Government,272,7,TNCC,3.689425209,1,0.172,0
+1943,ER,California,13,69,2482,Night,Community,387,2,PALS,4.918664746,1,0.1605,1
+1944,ICU,Georgia,26,57,863,Rotating,Private,215,14,CCRN,3.698861116,0,0.176,0
+1945,Labor & Delivery,California,13,85,1914,Rotating,Private,432,15,BLS,4.662009406,1,0.16,1
+1946,Labor & Delivery,Ohio,26,86,1940,Night,Government,905,3,BLS,3.897224483,1,0.16,1
+1947,ICU,Georgia,26,70,1066,Day,Teaching,944,5,TNCC,4.900389716,1,0.172,1
+1948,ER,New York,13,77,2382,Day,Government,425,0,BLS,4.579939309,1,0.16,1
+1949,Pediatrics,Texas,8,71,1963,Rotating,Government,520,3,CEN,4.630720569,1,0.167,1
+1950,ER,Georgia,4,50,1045,Night,Private,839,10,BLS,3.82858876,1,0.16,0
+1951,Med-Surg,Texas,4,84,2484,Day,Private,691,11,CCRN,4.164559965,1,0.176,1
+1952,ER,North Carolina,13,64,1194,Day,Government,80,4,CEN,4.426719792,1,0.167,0
+1953,Med-Surg,Georgia,4,72,2310,Rotating,Private,424,15,BLS,4.654960427,1,0.16,1
+1954,Labor & Delivery,New York,4,77,1275,Rotating,Community,60,12,ACLS,3.655939064,1,0.1645,0
+1955,Med-Surg,Georgia,26,80,2340,Day,Government,351,12,BLS,4.943547975,0,0.16,1
+1956,Pediatrics,Illinois,8,47,1776,Rotating,Private,145,16,CEN,4.835331006,1,0.167,1
+1957,ICU,Ohio,4,50,2007,Day,Government,239,6,BLS,3.905522886,0,0.16,0
+1958,Med-Surg,North Carolina,8,61,1843,Night,Private,502,7,BLS,4.734140365,0,0.16,1
+1959,ER,Texas,4,63,1357,Rotating,Community,241,12,BLS,4.277485885,1,0.16,1
+1960,Med-Surg,North Carolina,8,80,1817,Rotating,Community,535,15,CEN,4.192709722,1,0.167,1
+1961,Labor & Delivery,Ohio,8,56,2347,Night,Government,315,3,BLS,3.971651159,1,0.16,0
+1962,Med-Surg,Texas,4,51,2405,Day,Community,473,7,TNCC,4.37145288,1,0.172,1
+1963,Pediatrics,Texas,26,85,2352,Day,Community,177,15,CCRN,4.594833677,1,0.176,1
+1964,Med-Surg,Illinois,8,71,1682,Rotating,Private,287,9,TNCC,4.116399357,1,0.172,0
+1965,Pediatrics,Georgia,8,54,946,Day,Government,969,11,CEN,4.44382879,1,0.167,0
+1966,ER,California,4,55,1465,Day,Private,404,11,ACLS,4.548969382,1,0.1645,0
+1967,Labor & Delivery,Ohio,8,61,2127,Night,Private,989,4,TNCC,4.566682726,1,0.172,1
+1968,ICU,New York,8,67,1419,Night,Teaching,161,15,CCRN,3.577949147,1,0.176,0
+1969,ER,Ohio,26,59,1619,Night,Community,877,0,PALS,4.789621709,1,0.1605,0
+1970,ER,Georgia,8,72,1663,Rotating,Private,495,8,CCRN,4.187379972,0,0.176,1
+1971,ICU,Illinois,26,49,1381,Night,Private,392,11,TNCC,3.893624123,0,0.172,0
+1972,Med-Surg,Florida,8,79,1822,Night,Private,194,4,PALS,3.862646761,0,0.1605,1
+1973,Med-Surg,North Carolina,8,71,1494,Day,Community,114,19,CEN,4.224521169,0,0.167,1
+1974,Med-Surg,Florida,26,89,2051,Night,Community,296,2,CCRN,4.830247309,1,0.176,1
+1975,Labor & Delivery,Illinois,26,72,1925,Rotating,Community,784,4,ACLS,4.067521373,0,0.1645,1
+1976,ER,North Carolina,13,41,2410,Night,Government,539,1,PALS,4.62458862,0,0.1605,0
+1977,Pediatrics,Georgia,8,72,2240,Rotating,Private,874,13,PALS,3.645228096,0,0.1605,1
+1978,ICU,Illinois,26,72,2039,Day,Community,488,1,CCRN,4.214085053,0,0.176,1
+1979,ER,California,8,80,1206,Day,Private,155,12,TNCC,4.987529211,0,0.172,1
+1980,Med-Surg,Ohio,8,52,1198,Night,Government,230,6,PALS,4.655656704,1,0.1605,0
+1981,ICU,Georgia,8,69,1514,Day,Teaching,233,9,CEN,3.815792733,1,0.167,0
+1982,Pediatrics,North Carolina,4,72,1503,Night,Government,275,12,CCRN,4.252162211,0,0.176,1
+1983,ER,Ohio,13,52,1560,Day,Community,826,15,CEN,3.850437145,1,0.167,0
+1984,ER,Florida,4,65,1298,Rotating,Community,839,13,CCRN,4.114341391,1,0.176,1
+1985,Labor & Delivery,Georgia,13,61,2288,Day,Government,958,10,CEN,4.670126036,0,0.167,1
+1986,ER,New York,8,78,1773,Night,Private,138,9,TNCC,4.656837223,1,0.172,1
+1987,ER,Ohio,8,41,881,Night,Community,737,5,CCRN,3.842150567,1,0.176,0
+1988,Pediatrics,Texas,26,77,1403,Night,Community,579,3,ACLS,4.883334977,1,0.1645,1
+1989,Pediatrics,North Carolina,13,78,1571,Rotating,Government,420,0,TNCC,4.388852274,1,0.172,0
+1990,ICU,Texas,13,65,1702,Day,Private,985,6,CEN,4.069886436,0,0.167,1
+1991,Med-Surg,California,4,85,1164,Night,Government,962,8,CCRN,4.252903371,1,0.176,1
+1992,Pediatrics,North Carolina,13,89,962,Rotating,Government,448,7,TNCC,4.40760688,1,0.172,1
+1993,ICU,Georgia,8,54,1871,Rotating,Private,155,4,CEN,4.339835798,1,0.167,1
+1994,ER,North Carolina,26,73,1310,Rotating,Private,320,18,BLS,4.229607553,0,0.16,1
+1995,ICU,California,4,81,2152,Day,Teaching,880,9,BLS,4.257399206,1,0.16,1
+1996,ICU,North Carolina,26,83,915,Day,Government,552,10,PALS,3.764617866,1,0.1605,0
+1997,ICU,Georgia,13,88,1740,Day,Private,728,14,ACLS,4.719099356,1,0.1645,1
+1998,ICU,Florida,13,79,1136,Rotating,Community,574,5,BLS,4.31264048,0,0.16,1
+1999,Pediatrics,New York,4,50,1680,Day,Teaching,898,14,CEN,3.696619793,1,0.167,0
